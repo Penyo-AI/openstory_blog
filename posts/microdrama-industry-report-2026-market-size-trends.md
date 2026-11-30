@@ -1,5 +1,6 @@
 ---
 title: "Microdrama Industry Report 2026: Market Size, ReelShort & Trends"
+seoTitle: "Microdrama Industry Report 2026: Market Size | Plot Party"
 description: "The microdrama industry in 2026 by the numbers: market size and growth, regional breakdown, top platforms like ReelShort and DramaBox, monetization shifts, and where AI production fits into the shakeout."
 date: 2026-07-25
 author: "Sophia Xing"

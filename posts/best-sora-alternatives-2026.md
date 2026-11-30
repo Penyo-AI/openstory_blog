@@ -1,5 +1,6 @@
 ---
 title: "7 Best OpenAI Sora Alternatives in 2026 (30s & Multi-Shot AI)"
+seoTitle: "7 Best Sora Alternatives (2026): 30s AI Video | Plot Party"
 description: "Sora's app closed in April and its API ends September 24, 2026. Here are the best Sora alternatives for every job it did: Veo 3.1, Kling 3.0, Seedance 2.5, MiniMax H3, Runway, Higgsfield, and a story-first option for creators who used Sora's storyboard and cameos."
 date: 2026-09-12
 author: "Sophia Xing"

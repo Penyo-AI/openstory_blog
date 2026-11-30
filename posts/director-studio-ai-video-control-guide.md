@@ -1,5 +1,6 @@
 ---
 title: "AI Video Camera Control Guide: Angles, Cuts & Multi-Shot Blocking"
+seoTitle: "AI Video Camera Control Guide (2026) | Plot Party"
 description: "Learn how Plot Party's Director Studio helps creators control character blocking, poses, props, scenes, and camera movement so AI video models generate closer to your creative intent."
 date: 2026-07-09
 author: "Sophia Xing"

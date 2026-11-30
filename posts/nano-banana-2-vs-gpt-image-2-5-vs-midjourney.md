@@ -1,5 +1,6 @@
 ---
 title: "Nano Banana 2 vs GPT Image 2.5 vs Midjourney: 4K AI Image Test"
+seoTitle: "Nano Banana 2 vs GPT Image 2.5 vs Midjourney: 4K Test"
 description: "Compare Google Nano Banana 2 (Gemini 3.1 Flash Image), OpenAI GPT Image 2.5 (Flare & Sunburst), and Midjourney on character consistency, 16-ref editing, alpha PNGs, and 4K key art."
 date: 2026-10-26
 lastUpdated: 2026-11-04
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["AI Video", "Creators", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "What is the difference between Nano Banana 2 and GPT Image 2.5?"

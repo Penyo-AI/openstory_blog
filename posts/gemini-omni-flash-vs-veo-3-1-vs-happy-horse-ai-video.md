@@ -1,5 +1,6 @@
 ---
 title: "Gemini Omni Flash vs Veo 3.1 vs Happy Horse: AI Video Guide"
+seoTitle: "Gemini Omni Flash vs Veo 3.1 vs Happy Horse (2026)"
 description: "Compare Google Gemini Omni 1.2 Flash, Veo 3.1 and Alibaba's Happy Horse on clip length, references, editing and audio, and see where Seedance 2.5 fits."
 date: 2026-11-18
 lastUpdated: 2026-11-18
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 9
 tags: ["AI Video", "Comparison", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "Did Gemini Omni Flash replace Veo 3.1?"

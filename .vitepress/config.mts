@@ -7,7 +7,8 @@ const siteUrl = 'https://plotparty.ai'
 function canonicalUrl(relativePath: string): string {
   const slug = relativePath.replace(/\.md$/, '')
   if (slug === 'index') return `${siteUrl}/blog`
-  if (slug === 'seedance-2-5') return `${siteUrl}/page/seedance-2-5`
+  // /page/seedance-2-5 now 301s to the main-site model page.
+  if (slug === 'seedance-2-5') return `${siteUrl}/seedance/2.5`
   if (slug === 'news') return `${siteUrl}/page/news`
   if (slug.startsWith('news/')) return `${siteUrl}/page/${slug}`
   return `${siteUrl}/blog/${slug.replace(/^posts\//, '')}`
@@ -45,6 +46,10 @@ export default defineConfig({
     // runtime explicitly on the blog hub and articles, including direct visits.
     if (isPost || pageData.relativePath === 'index.md') {
       fm.head.push(['script', { src: '/blog/blog-analytics.js', defer: '' }])
+      // First-party openstory_analytics tracker shared with the main site
+      // (visitor id, session, first touch). Cookie-free apart from the shared
+      // pp_first_touch attribution cookie, so it is not gated on GA consent.
+      fm.head.push(['script', { src: '/blog/pp-analytics.js', defer: '' }])
     }
     fm.head = fm.head.filter(([tag, attrs]: [string, Record<string, string>]) =>
       !(tag === 'link' && attrs.rel === 'canonical') &&
@@ -117,12 +122,14 @@ export default defineConfig({
       '$1<span class="visually-hidden">$2</span></a>'
     )
   },
-  // Serve the analytics runtime minified; public/blog-analytics.js stays readable.
+  // Serve the analytics runtimes minified; the public/ sources stay readable.
   async buildEnd(siteConfig) {
-    const file = path.join(siteConfig.outDir, 'blog-analytics.js')
-    const source = await fs.readFile(file, 'utf8')
-    const { code } = await transformWithEsbuild(source, file, { minify: true, legalComments: 'none' })
-    await fs.writeFile(file, code)
+    for (const name of ['blog-analytics.js', 'pp-analytics.js']) {
+      const file = path.join(siteConfig.outDir, name)
+      const source = await fs.readFile(file, 'utf8')
+      const { code } = await transformWithEsbuild(source, file, { minify: true, legalComments: 'none' })
+      await fs.writeFile(file, code)
+    }
   },
   themeConfig: {
     logo: '/images/logo/logo-black-1.png', nav: [], socialLinks: [],

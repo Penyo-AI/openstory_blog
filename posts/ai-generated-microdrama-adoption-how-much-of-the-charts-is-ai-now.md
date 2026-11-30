@@ -1,5 +1,6 @@
 ---
 title: "AI Microdrama Statistics 2026: 38% of Top Manju Charts Are AI"
+seoTitle: "AI Microdrama Statistics 2026: How Much of the Charts Is AI"
 description: "A data-backed look at how much of the microdrama chart is already AI-generated, where the 38% number comes from, and what adoption means for creators, studios, and platforms."
 date: 2026-07-24
 author: "Sophia Xing"

@@ -1,5 +1,6 @@
 ---
 title: "AI Microdrama Monetization Playbook 2026: ReelShort, DramaBox & TikTok ROI"
+seoTitle: "AI Microdrama Monetization Playbook 2026 | Plot Party"
 description: "Plan AI microdrama monetization with 60-episode budget scenarios, coin-unlock economics, branded short dramas, localization costs and transparent break-even calculations."
 date: 2026-11-10
 author: "Sophia Xing"
@@ -7,7 +8,7 @@ readingTime: 9
 tags: ["Industry", "Monetization", "Microdrama"]
 keywords: ["ai microdrama monetization", "short drama production cost roi", "how to make money with ai microdramas", "reelshort dramabox tiktok series production guide"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "How much does an AI microdrama season cost?"
@@ -133,7 +134,7 @@ Evaluate each market on incremental economics. If a localized edition costs $2,0
 5. **Master the accepted version.** Use [AI Image & Video Upscaler](https://plotparty.ai/tools/ai-image-upscaler) or the [SeedVR 2 guide](./how-to-upscale-ai-video-to-4k-seedvr-2-guide.md) where appropriate. Follow the destination's actual delivery specification.
 6. **Measure before expanding.** Record completion, next-episode viewing, paid conversion where available, cost per approved minute and the distribution terms you can secure.
 
-Set the expansion decision before running the pilot. A studio might require an acceptable production cost, repeatable cast continuity and a distribution agreement before commissioning a season. Choose thresholds from your own budget and channel; there is no universal retention number that guarantees a hit.
+Set the expansion decision before running the pilot. A studio might require an acceptable production cost, repeatable cast continuity and a distribution agreement before commissioning a season; an [AI microdrama studio](https://plotparty.ai/enterprise/ai-microdrama-studio) workflow keeps those pilot costs and cast references in one place. Choose thresholds from your own budget and channel; there is no universal retention number that guarantees a hit.
 
 For a hybrid approach, [Hybrid AI Virtual Production](https://plotparty.ai/enterprise/hybrid-ai-production) can keep live actors central while using AI for selected production tasks. For a larger rights-cleared catalog, discuss repeatable asset generation and review stages through the [enterprise API and MCP pipeline](https://plotparty.ai/enterprise/api-mcp-pipeline).
 

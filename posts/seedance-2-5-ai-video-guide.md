@@ -1,5 +1,6 @@
 ---
-title: "Seedance 2.5 Guide: 30s Takes, 50 Refs & Region Edit | PlotParty"
+title: "Seedance 2.5 Guide: 30-Second Takes, 50 References & Region Edit"
+seoTitle: "Seedance 2.5 Guide (2026): 30s Takes & 50 Refs | Plot Party"
 description: "Seedance 2.5 is ByteDance's newest AI video model, officially unveiled with native 30-second single-shot generation, 50 full-modal references, and region-level editing. Here's what's confirmed, what's still unclear, and how creators should prepare."
 date: 2026-07-27
 author: "Sophia Xing"

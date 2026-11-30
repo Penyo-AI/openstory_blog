@@ -1,5 +1,6 @@
 ---
 title: "Plot Party vs Runway Gen-4.5 (2026): AI Story & VFX Compared"
+seoTitle: "Plot Party vs Runway Gen-4.5 Comparison (2026)"
 description: "Compare Plot Party and Runway for AI video creation. See how a story-first microdrama workspace differs from Runway's professional video generation and editing platform, and which one fits your workflow."
 date: 2026-07-28
 author: "Sophia Xing"

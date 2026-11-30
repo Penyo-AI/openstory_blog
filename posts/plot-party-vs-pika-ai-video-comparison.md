@@ -1,5 +1,6 @@
 ---
 title: "Plot Party vs Pika AI (2026): Episodic Drama vs Social Clips"
+seoTitle: "Plot Party vs Pika AI Comparison (2026)"
 description: "Compare Plot Party and Pika for AI video creation. See how a story-first microdrama workspace differs from Pika's fast, prompt-driven social video generator, and which one fits your workflow."
 date: 2026-07-28
 author: "Sophia Xing"

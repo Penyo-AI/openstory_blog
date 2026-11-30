@@ -1,5 +1,6 @@
 ---
 title: "Best AI Microdrama Generators 2026: Plot Party vs InVideo vs Picsart"
+seoTitle: "Plot Party vs InVideo vs Picsart: AI Microdrama Tools 2026"
 description: "Compare Plot Party, InVideo and Picsart for a three-episode 9:16 AI microdrama: recurring characters, storyboards, dialogue, revision control and production cost."
 date: 2026-11-10
 author: "Sophia Xing"
@@ -7,7 +8,7 @@ readingTime: 8
 tags: ["Comparison", "AI Drama", "Creators"]
 keywords: ["ai microdrama generator", "best ai microdrama maker 2026", "plot party vs invideo vs picsart", "ai short drama studio"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "What is the best AI microdrama generator in 2026?"

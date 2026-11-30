@@ -1,5 +1,6 @@
 ---
 title: "Image-to-Video vs Text-to-Video AI: Pro Filmmaking Workflow"
+seoTitle: "Image-to-Video vs Text-to-Video AI Workflow | Plot Party"
 description: "Why AI filmmakers lock character sheets and keyframes before animating. Compare text-to-video, image-to-video and reference video in Seedance 2.5 and H3."
 date: 2026-11-18
 lastUpdated: 2026-11-18
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 9
 tags: ["AI Video", "Workflow", "Creators"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "Is image-to-video better than text-to-video?"

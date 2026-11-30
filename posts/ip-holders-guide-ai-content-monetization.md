@@ -1,5 +1,6 @@
 ---
 title: "Webnovel & IP Holders Guide: Adapt Books into AI Microdramas"
+seoTitle: "IP Holders Guide: Webnovels to AI Microdramas | Plot Party"
 description: "A comprehensive guide for IP holders on leveraging AI content creation tools to monetize characters, worlds, and stories. Learn about licensing, fan engagement, and revenue strategies with Plot Party."
 date: 2026-03-10
 author: "Sophia Xing"

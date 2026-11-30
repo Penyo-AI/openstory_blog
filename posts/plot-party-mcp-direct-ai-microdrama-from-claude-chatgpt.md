@@ -1,5 +1,6 @@
 ---
 title: "Plot Party MCP: Generate AI Video & Dramas in Claude & ChatGPT"
+seoTitle: "Plot Party MCP for Claude & ChatGPT: AI Video & Drama"
 description: "Plot Party MCP turns your AI agent into a director. Connect one URL to Claude, ChatGPT, Cursor, or Codex and generate character sheets, nine-grid variations, Seedance 2.5 and Kling 3.0 clips, dialogue, and music without leaving the chat. Setup, tools, a step-by-step episode workflow, and FAQ."
 date: 2026-09-12
 author: "Sophia Xing"

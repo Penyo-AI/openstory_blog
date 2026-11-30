@@ -1,5 +1,6 @@
 ---
 title: "Kling 4.0 vs Seedance 2.5 vs Veo 3.1: 30s AI Video Test"
+seoTitle: "Kling 4.0 vs Seedance 2.5 vs Veo 3.1: 30s Test | Plot Party"
 description: "Compare Kling 4.0, Seedance 2.5 and Google Veo 3.1 on clip length, keyframes, reference limits, audio and 4K output, with copyable prompts for each shot type."
 date: 2026-11-18
 lastUpdated: 2026-11-18
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["AI Video", "Comparison", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "Is Kling 4.0 better than Seedance 2.5?"

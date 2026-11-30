@@ -1,5 +1,6 @@
 ---
 title: "Higgsfield vs HyperFrames vs LiblibAI vs Plot Party (2026)"
+seoTitle: "Higgsfield vs HyperFrames vs LiblibAI Compared (2026)"
 description: "Compare Higgsfield, HeyGen HyperFrames, LiblibAI, and Plot Party for AI video creation, product videos, open-source rendering, image-to-video workflows, and AI microdrama production."
 date: 2026-07-21
 author: "Sophia Xing"

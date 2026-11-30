@@ -1,5 +1,6 @@
 ---
 title: "Microdrama 101: Complete Guide to the $20B Vertical Drama Market"
+seoTitle: "Microdrama 101 (2026): The $20B Vertical Drama Market"
 description: "The complete guide to the microdrama industry — market size, top platforms, revenue models, production costs, audience demographics, and how AI is transforming short-form drama creation."
 date: 2026-03-22
 author: "Sophia Xing"

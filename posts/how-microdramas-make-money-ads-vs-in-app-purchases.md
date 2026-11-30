@@ -1,5 +1,6 @@
 ---
 title: "How Microdramas Make Money (2026): Coin IAP, Ads & Creator ROI"
+seoTitle: "How Microdramas Make Money in 2026: IAP vs Ads | Plot Party"
 description: "A practical guide to microdrama monetization models, comparing ad-supported viewing and coin-based in-app purchases so creators can match revenue strategy to story genre, audience, and market."
 date: 2026-07-22
 author: "Sophia Xing"

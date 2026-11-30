@@ -1,5 +1,6 @@
 ---
 title: "Best AI Video Models 2026: Seedance 2.5 vs Kling 3 vs Veo 3.1"
+seoTitle: "Best AI Video Models 2026: Seedance, Kling, Veo | Plot Party"
 description: "A creator's guide to the best AI video generators in 2026. Compare Seedance 2.5, Kling 3.0, Veo 3.1, MiniMax H3, and Wan 2.6 on clip length, references, audio, and cost, then learn why the platform you run them in matters more than any single model."
 date: 2026-09-12
 author: "Sophia Xing"

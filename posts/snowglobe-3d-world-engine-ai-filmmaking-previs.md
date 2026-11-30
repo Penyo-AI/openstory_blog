@@ -1,6 +1,6 @@
 ---
 title: "Snowglobe: Turn One Line or One Image into a 3D Film Set"
-seoTitle: "Snowglobe: 3D World Engine for AI Filmmaking & Previs | Plot Party"
+seoTitle: "Snowglobe 3D World Engine for AI Filmmaking | Plot Party"
 description: "Snowglobe turns one sentence or one image into a full 3D set you can step inside. Change the time of day, weather, terrain and layout, block actors, place cameras, and send every shot straight into AI video generation."
 date: 2026-11-21
 author: "Sophia Xing"
@@ -123,6 +123,8 @@ When the blocking reads right, pick a person or a camera, enter its view, and pr
 Above, on the left, is *Frontier Junction*, a railroad town built in Snowglobe, seen from Free view. On the right is the final shot from Main Street at golden hour. Same town, same street, same light direction. Shoot the next angle and it will still be the same town.
 
 New to it? The first time you open a world, a short tutorial called *Shoot your first video* walks you through it in four steps: get someone walking, pick a view, record it, and send it to Canvas. It takes about two minutes, and the graduation-cap button at the bottom left replays it any time.
+
+<InlineStudioCallout href="/canvas" title="Turn your Snowglobe takes into shots on Canvas" />
 
 ## Two Ways to Use It
 

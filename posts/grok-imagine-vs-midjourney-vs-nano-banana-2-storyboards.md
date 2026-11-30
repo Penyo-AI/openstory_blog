@@ -1,5 +1,6 @@
 ---
 title: "Grok Imagine vs Midjourney vs Nano Banana 2: Storyboard Test"
+seoTitle: "Grok Imagine vs Midjourney vs Nano Banana 2 Storyboards"
 description: "Compare xAI Grok Imagine, Midjourney and Google Nano Banana 2 for mood boards, 9-grid storyboards and key art, and see which fits each pre-production stage."
 date: 2026-11-18
 lastUpdated: 2026-11-18
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 8
 tags: ["AI Image", "Comparison", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "Can Grok Imagine replace Midjourney for film pre-production?"

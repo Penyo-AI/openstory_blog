@@ -30,7 +30,7 @@ faq:
 The benchmarks are clear at the top end:
 
 - A US live-action vertical drama runs **$150,000 to $300,000** per series according to TheWrap, while Variety puts typical spend at $150,000 to $200,000, as summarized by [Filmustage](https://filmustage.com/blog/how-to-produce-a-vertical-drama-on-a-budget/). SAG-AFTRA's Verticals Agreement treats $300,000 as the line for low-budget union work.
-- On the AI side, [Axis AI Studios estimates savings of 60% to 70%](https://www.mediapost.com/publications/article/418870/microdramas-are-on-the-rise-will-market-forces-d.html) for professional AI productions of a 60-to-80-episode season. In China, studios report AI short dramas at [about 10% of the cost of a live-action project](https://www.caixinglobal.com/2026-03-17/chinas-short-drama-makers-rush-to-ride-ai-boom-as-production-costs-plunge-102423944.html).
+- On the AI side, Axis AI Studios estimates savings of 60% to 70% for professional AI productions of a 60-to-80-episode season; [The Hollywood Reporter cites its range](https://www.hollywoodreporter.com/business/business-news/ai-hollywood-microdramas-1236694483/) of $60,000 to $100,000 for a pro-looking AI microdrama versus $100,000 to $300,000 for live action. In China, studios report AI short dramas at [about 10% of the cost of a live-action project](https://www.caixinglobal.com/2026-03-17/chinas-short-drama-makers-rush-to-ride-ai-boom-as-production-costs-plunge-102423944.html).
 
 ::: tip TL;DR
 For a 60-episode, 90-second-per-episode contemporary season, our model comes to **$180,000** for an LA live-action shoot, **$69,000** for a turnkey AI agency, and **$30,000** for an in-house team on Plot Party, before localization. Adding Spanish and Portuguese dubbing widens the gap: **$234,000 vs. $78,600 vs. $31,440**. Run your own numbers in the [Microdrama Budget Calculator](https://plotparty.ai/tools/microdrama-budget-calculator).
@@ -74,7 +74,7 @@ A live-action concept test or three-episode pilot shot on location needs crew, e
 
 ### 4. Localization and Global Revenue
 
-Growth outside China is spread across markets. Media Partners Asia projects US microdrama revenue growing from $1.5 billion to $3.7 billion over its forecast period, with Asia-Pacific outside China tripling to $2.4 billion, [as reported by Indian Television](https://indiantelevision.com/iworld/reelshort-set-to-cross-1-bn-as-micro-drama-market-gathers-pace/). Human dubbing of a 60-episode series for several territories can add $50,000 or more in post. Batch processing with [AI Subtitles & Dubbing](https://plotparty.ai/tools/ai-subtitles-and-dubbing) localizes the whole season at once and keeps the original background audio.
+Growth outside China is spread across markets. Media Partners Asia projects US microdrama revenue growing from $1.5 billion to $3.7 billion over its forecast period, with Asia-Pacific outside China tripling to $2.4 billion, [as reported by ScreenMDM](https://screenmdm.com/news/digital-first/vertical-video/ex-china-microdrama-revenues-projected-to-reach-9-5-billion-in-2031/). Human dubbing of a 60-episode series for several territories can add $50,000 or more in post. Batch processing with [AI Subtitles & Dubbing](https://plotparty.ai/tools/ai-subtitles-and-dubbing) localizes the whole season at once and keeps the original background audio.
 
 <InlineStudioCallout href="/tools/ai-microdrama-generator" title="Test three pilot hooks in the AI Microdrama Generator" />
 
@@ -102,10 +102,10 @@ The right method depends on the project's goals, its creative needs and where it
 ## Sources and Further Reading
 
 - [Filmustage: How to produce a vertical drama on a budget (TheWrap, Variety and SAG-AFTRA figures)](https://filmustage.com/blog/how-to-produce-a-vertical-drama-on-a-budget/)
-- [MediaPost: Microdramas are on the rise (Axis AI Studios savings estimate)](https://www.mediapost.com/publications/article/418870/microdramas-are-on-the-rise-will-market-forces-d.html)
+- [The Hollywood Reporter: AI is deflating Hollywood's microdramas scene (Axis AI Studios cost range)](https://www.hollywoodreporter.com/business/business-news/ai-hollywood-microdramas-1236694483/)
 - [Caixin Global: China's short-drama makers ride the AI boom](https://www.caixinglobal.com/2026-03-17/chinas-short-drama-makers-rush-to-ride-ai-boom-as-production-costs-plunge-102423944.html)
 - [Screen Daily: Microdrama revenue outside China to hit $3.6bn in 2026](https://www.screendaily.com/news/microdrama-revenue-outside-china-to-hit-36bn-in-2026-says-report/5219165.article)
-- [Indian Television: ReelShort set to cross $1bn (Media Partners Asia regional forecast)](https://indiantelevision.com/iworld/reelshort-set-to-cross-1-bn-as-micro-drama-market-gathers-pace/)
+- [ScreenMDM: Ex-China microdrama revenues projected to reach $9.5 billion in 2031 (Media Partners Asia)](https://screenmdm.com/news/digital-first/vertical-video/ex-china-microdrama-revenues-projected-to-reach-9-5-billion-in-2031/)
 - [Plot Party Enterprise Microdrama Studio](https://plotparty.ai/enterprise/ai-microdrama-studio)
 - [Plot Party Seedance 2.5 4K](https://plotparty.ai/seedance/2.5-4k)
 - [3D Snowglobe: 3D world engine for AI filmmaking](./snowglobe-3d-world-engine-ai-filmmaking-previs.md)

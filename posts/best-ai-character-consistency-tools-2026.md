@@ -1,5 +1,6 @@
 ---
 title: "Best AI Character Consistency Tools 2026 (Video & Image Guide)"
+seoTitle: "Best AI Character Consistency Tools 2026 | Plot Party"
 description: "Compare the best AI character consistency tools for creators in 2026, including Plot Party, Runway, Kling AI, Higgsfield, Midjourney, ComfyUI, Adobe Firefly, and Pika."
 date: 2026-07-23
 author: "Sophia Xing"

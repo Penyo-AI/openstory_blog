@@ -1,5 +1,6 @@
 ---
 title: "Best AI Video Generation Platforms 2026: Studio Comparison"
+seoTitle: "Best AI Video Generation Platforms (2026) | Plot Party"
 description: "Compare the top AI video generation tools of 2026 including Plot Party, Runway, Pika, and more. Discover which tool is best for microdramas, short films, and creative storytelling projects."
 date: 2026-03-15
 author: "Sophia Xing"

@@ -1,5 +1,6 @@
 ---
 title: "Plot Party vs Midjourney (2026): Key Art to AI Video Workflow"
+seoTitle: "Plot Party vs Midjourney: Key Art to AI Video (2026)"
 description: "Compare Plot Party and Midjourney for AI creative work. See how a story-first AI microdrama platform differs from Midjourney's image-generation-first approach, and which one fits your project."
 date: 2026-07-29
 author: "Sophia Xing"

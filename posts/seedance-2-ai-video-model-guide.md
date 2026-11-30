@@ -1,5 +1,6 @@
 ---
-title: "Seedance 2.0 vs 2.5 Multimodal AI Video Prompt Guide | PlotParty"
+title: "Seedance 2.0 vs 2.5: How to Prompt Multimodal AI Video"
+seoTitle: "Seedance 2.0 vs 2.5 AI Video Prompt Guide | Plot Party"
 description: "Explore Seedance 2.0's multimodal video generation — combine images, video, audio, and text references for cinematic AI content. Best practices, prompting tips, and creative examples."
 date: 2026-03-22
 author: "Sophia Xing"
@@ -172,7 +173,7 @@ Want to compare Seedance 2.0 with other models? Check out our [AI video generati
 
 ## What's Next: Seedance 2.5
 
-ByteDance officially announced [Seedance 2.5](https://plotparty.ai/page/seedance-2-5) in June 2026, adding native 30-second single-shot generation, up to 50 full-modal references, and region-level editing. It's rolling out in staged beta now — read our [complete Seedance 2.5 guide](./seedance-2-5-ai-video-guide.md) for what's confirmed, what's still unclear, and how to prepare.
+ByteDance officially announced [Seedance 2.5](https://plotparty.ai/seedance/2.5) in June 2026, adding native 30-second single-shot generation, up to 50 full-modal references, and region-level editing. It's rolling out in staged beta now — read our [complete Seedance 2.5 guide](./seedance-2-5-ai-video-guide.md) for what's confirmed, what's still unclear, and how to prepare.
 
 ## FAQ
 

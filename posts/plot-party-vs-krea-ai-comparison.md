@@ -1,5 +1,6 @@
 ---
 title: "Plot Party vs Krea AI (2026): Story Studio vs Model Canvas"
+seoTitle: "Plot Party vs Krea AI Comparison (2026)"
 description: "Compare Plot Party and Krea AI for AI content creation. See how a story-first AI microdrama workspace differs from Krea's real-time, multi-model creative canvas, and which one fits your workflow."
 date: 2026-07-29
 author: "Sophia Xing"

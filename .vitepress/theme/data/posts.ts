@@ -572,7 +572,7 @@ export const blogPosts: BlogPostItem[] = [
   },
   {
     slug: 'seedance-2-5-ai-video-guide',
-    title: "Seedance 2.5 Guide: 30s Takes, 50 Refs & Region Edit | PlotParty",
+    title: "Seedance 2.5 Guide: 30-Second Takes, 50 References & Region Edit",
     description: "Seedance 2.5 is ByteDance's newest AI video model, officially unveiled with native 30-second single-shot generation, 50 full-modal references, and region-level editing. Here's what's confirmed, what's still unclear, and how creators should prepare.",
     publishedAt: '2026-07-27',
     author: 'Sophia Xing',
@@ -725,7 +725,7 @@ export const blogPosts: BlogPostItem[] = [
   },
   {
     slug: 'seedance-2-ai-video-model-guide',
-    title: "Seedance 2.0 vs 2.5 Multimodal AI Video Prompt Guide | PlotParty",
+    title: "Seedance 2.0 vs 2.5: How to Prompt Multimodal AI Video",
     description: "Explore Seedance 2.0's multimodal video generation — combine images, video, audio, and text references for cinematic AI content. Best practices, prompting tips, and creative examples.",
     publishedAt: '2026-03-22',
     author: 'Sophia Xing',

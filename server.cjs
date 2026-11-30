@@ -23,15 +23,6 @@ const contentTypes = new Map([
 function resolveFile(urlPath) {
   const cleanPath = decodeURIComponent(urlPath.split("?")[0] || "/");
 
-  // Unified sitemap for the whole /page/* site (generated into dist/sitemap.xml).
-  if (cleanPath === "/page/sitemap.xml") {
-    return path.join(distDir, "sitemap.xml");
-  }
-
-  if (cleanPath === "/page/seedance-2-5" || cleanPath === "/page/seedance-2-5/") {
-    return path.join(distDir, "seedance-2-5.html");
-  }
-
   if (cleanPath === "/blog" || cleanPath === "/blog/") {
     return path.join(distDir, "index.html");
   }
@@ -74,6 +65,18 @@ function resolveFile(urlPath) {
 function redirectTarget(urlPath) {
   const cleanPath = decodeURIComponent(urlPath.split("?")[0] || "/");
   const query = urlPath.includes("?") ? `?${urlPath.split("?").slice(1).join("?")}` : "";
+
+  // The blog sitemap (dist/sitemap.xml) is served at /blog/sitemap.xml and lists
+  // only /blog URLs. The retired /page/sitemap.xml and /page/blog/sitemap.xml
+  // point there instead of advertising legacy /page/* routes.
+  if (cleanPath === "/page/sitemap.xml" || cleanPath === "/page/blog/sitemap.xml") {
+    return "/blog/sitemap.xml";
+  }
+
+  // The Seedance 2.5 landing page moved to the main site.
+  if (cleanPath === "/page/seedance-2-5" || cleanPath === "/page/seedance-2-5/") {
+    return `/seedance/2.5${query}`;
+  }
 
   if (cleanPath === "/page/blog/news" || cleanPath === "/page/blog/news/") {
     return `/page/news${query}`;

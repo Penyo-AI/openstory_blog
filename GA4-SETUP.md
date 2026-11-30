@@ -72,3 +72,16 @@ npx eslint src/lib/google-analytics.ts src/components/tracking/consented-scripts
 5. 主站已有 GTM 容器的远端配置不在这两个仓库中。若实站出现重复 GA page view，应检查容器是否另外发送了 page view；博客本身不加载该容器。
 
 本地测试验证逻辑和构建产物，不会向 Google 发送测试事件。GA4 后台是否实际收数，需要部署后在真实站点验收。
+
+## 自建统计（openstory_analytics）
+
+`/admin/reports/seo` 读的是自建统计，不是 GA4。博客此前只接了 GA4，所以 `/blog/*` 在报表里一直是 0。
+
+- 博客首页和所有文章额外加载 `public/pp-analytics.js`（构建时压缩），与主站 `src/lib/plotparty-analytics.ts` 保持同一协议：
+  `POST https://plotparty.ai/openstory_analytics/v1/track`，`text/plain` JSON，`context` 带 `visitor_id`、`session`（`landing_url`/`referrer`）、`first_touch`，事件带 `url`/`path`。
+- 与主站同源，直接共用 localStorage 里的 `os_visitor_uuid`、`pp_session`、`pp_first_touch`、`pp_seen`、`pp_user_id`，所以从博客进主站是同一个访客、同一场会话。
+- 和主站一样是第一方统计，不等 GA 的 Cookie 选择。唯一写的 Cookie 是首次来源 `pp_first_touch`（`.plotparty.ai`、30 天、仅缺失时写、登录/OAuth 路径不写），结构与主站完全一致；改格式时两边一起改。
+- 发送前去掉 URL 里的 `token`/`code`/`state` 等凭据参数；非 plotparty.ai 域名（本地预览）不发送。
+- 采集：`session_start`、`page_view`、`page_leave`（停留/前台时长、滚动深度）、链接点击。
+
+本地测试：`node --test scripts/test-pp-analytics.cjs`。部署后在浏览器请求面板确认 `/openstory_analytics/v1/track` 返回 2xx，再看报表里 `/blog/*` 是否出现。

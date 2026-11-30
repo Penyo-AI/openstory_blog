@@ -28,12 +28,18 @@ async function main() {
     for (const label of ['Product &amp; Tools', 'Models', 'Templates', 'Resources', 'Pricing', 'Contact Sales', 'Start Creating']) assert(header.includes(label), `${filename}: shared navigation ${label}`);
     assert(header.includes('/ip?contact=sales'), `${filename}: existing sales dialog destination`);
     assert.equal((html.match(/src="\/blog\/blog-analytics\.js"/g) || []).length, 1, `${filename}: one MPA analytics runtime`);
+    assert.equal((html.match(/src="\/blog\/pp-analytics\.js"/g) || []).length, 1, `${filename}: one first-party analytics tracker`);
     assert.equal((html.match(/id="blog-tracking-consent"/g) || []).length, 1, `${filename}: shared cookie preference controls`);
     assert(!/<script[^>]+src="https:\/\/www\.googletagmanager\.com\//.test(html), `${filename}: no Google script before consent`);
   }
   const builtAnalytics = fs.readFileSync(path.join(dist, 'blog-analytics.js'), 'utf8');
   assert(builtAnalytics.length < fs.readFileSync('public/blog-analytics.js', 'utf8').length * 0.8, 'built analytics runtime is minified');
   assert(!builtAnalytics.includes('/*') && builtAnalytics.includes('G-RM2QS8V0LE'), 'built analytics runtime is minified and current');
+  const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
+  const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+  assert(sitemapUrls.every(url => /^https:\/\/plotparty\.ai\/blog(\/|$)/.test(url)), 'sitemap lists only /blog URLs');
+  for (const slug of slugs) assert(sitemapUrls.includes(`https://plotparty.ai/blog/${slug}`), `sitemap includes ${slug}`);
+  assert(fs.readFileSync(path.join(dist, 'pp-analytics.js'), 'utf8').includes('/openstory_analytics'), 'first-party tracker built');
   for (const filename of ['news', 'seedance-2-5']) {
     const html = fs.readFileSync(path.join(dist, `${filename}.html`), 'utf8');
     assert(!html.includes('src="/blog/blog-analytics.js"'), `${filename}: blog tracking stays scoped to /blog`);
@@ -99,8 +105,13 @@ async function main() {
       const response = await fetch(`${origin}${route}`, { redirect: 'manual' });
       assert.equal(response.status, 301); assert.equal(response.headers.get('location'), '/blog');
     }
-    for (const route of ['/blog', '/page/news', '/page/news/names-on-the-marquee', '/page/seedance-2-5', '/page/sitemap.xml']) {
+    for (const route of ['/blog', '/blog/sitemap.xml', '/page/news', '/page/news/names-on-the-marquee']) {
       assert.equal((await fetch(`${origin}${route}`)).status, 200, route);
+    }
+    for (const [route, location] of [['/page/seedance-2-5', '/seedance/2.5'], ['/page/sitemap.xml', '/blog/sitemap.xml']]) {
+      const response = await fetch(`${origin}${route}`, { redirect: 'manual' });
+      assert.equal(response.status, 301, route);
+      assert.equal(new URL(response.headers.get('location'), origin).pathname, location, route);
     }
   }
   console.log(`SEO audit passed: ${slugs.length} articles${origin ? ', live redirects and section routes' : ''}.`);

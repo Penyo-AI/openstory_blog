@@ -1,5 +1,6 @@
 ---
 title: "GPT Image 2.5 Flare vs Sunburst: 16-Ref Character Sheets & Alpha PNGs"
+seoTitle: "GPT Image 2.5 Flare vs Sunburst: Character Sheets (2026)"
 description: "Master OpenAI GPT Image 2.5 Flare and Sunburst modes on Plot Party. Combine up to 16 reference images, build 4-angle 4K character turnaround sheets, and export native transparent PNG props."
 date: 2026-10-26
 lastUpdated: 2026-11-04
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 8
 tags: ["AI Video", "Creators", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "What is the difference between GPT Image 2.5 Flare and Sunburst?"

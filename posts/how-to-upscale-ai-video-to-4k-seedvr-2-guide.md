@@ -1,5 +1,6 @@
 ---
 title: "How to Upscale 480p AI Video to 4K with SeedVR 2 (No Local GPU)"
+seoTitle: "Upscale 480p AI Video to 4K with SeedVR 2 | Plot Party"
 description: "Upscale 480p and 720p AI videos to crisp 4K Ultra HD online in your browser using ByteDance SeedVR 2 on Plot Party. One-step diffusion restoration with temporal face de-flickering."
 date: 2026-10-26
 lastUpdated: 2026-11-04
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 8
 tags: ["AI Video", "Creators", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "What is SeedVR 2 and how does it upscale AI video to 4K?"

@@ -1,5 +1,6 @@
 ---
 title: "GPT Image 2.6 vs Nano Banana Pro (Gemini 3 Pro): 4K AI Test"
+seoTitle: "GPT Image 2.6 vs Nano Banana Pro: 4K AI Test | Plot Party"
 description: "Compare OpenAI GPT Image 2.6 and 2.5 markup edits, SVG and GIF output with Google Nano Banana Pro (Gemini 3 Pro Image) and Nano Banana 2 for pre-production."
 date: 2026-11-18
 lastUpdated: 2026-11-18
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["AI Image", "Comparison", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "What is the difference between Nano Banana 2 and Nano Banana Pro?"

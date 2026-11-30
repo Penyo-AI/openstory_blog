@@ -1,5 +1,6 @@
 ---
 title: "MiniMax H3 (Hailuo 03) vs Seedance 2.5: Which AI Video Model Wins?"
+seoTitle: "MiniMax H3 vs Seedance 2.5: AI Video Compared | Plot Party"
 description: "Compare MiniMax H3 (Hailuo 03) and Seedance 2.5 side by side on clip length (15s vs 30s), reference limits (12 vs 50), 11-language lip-sync, millisecond shot cuts, and 1080p motion."
 date: 2026-10-26
 lastUpdated: 2026-11-04
@@ -7,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 9
 tags: ["AI Video", "Creators", "Model Guides"]
 layout: blog-post
-titleTemplate: ":title | Plot Party"
+titleTemplate: false
 outline: deep
 faq:
   - question: "Which is better for AI microdramas: MiniMax H3 or Seedance 2.5?"

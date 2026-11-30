@@ -1,11 +1,13 @@
 ---
 title: "How to Create an AI Microdrama: Step-by-Step Producer Guide"
+seoTitle: "How to Create an AI Micro Drama (2026 Guide) | Plot Party"
 description: "Learn how to create compelling AI-generated microdramas from scratch. Step-by-step guide covering story structure, AI video generation, character design, and publishing your first microdrama on Plot Party."
 date: 2026-03-20
+lastUpdated: 2026-11-30
 author: "Sophia Xing"
 readingTime: 8
 tags: ["AI Video", "AI Drama", "Creators"]
-keywords: ["AI microdrama", "how to create AI video", "AI storytelling tutorial", "microdrama creation", "AI video generation guide", "short-form AI content", "Plot Party tutorial"]
+keywords: ["AI microdrama", "AI micro drama", "what is a micro drama", "how to create AI video", "AI storytelling tutorial", "microdrama creation", "AI video generation guide", "short-form AI content", "Plot Party tutorial"]
 coverImage: "https://storage.googleapis.com/plotparty-storage-public/blogs/cover-microdrama-how-to-create-v2.png"
 outline: deep
 layout: blog-post
@@ -15,6 +17,8 @@ titleTemplate: false
 ## What Is an AI Microdrama?
 
 AI microdramas are short, cinematic stories — typically 1 to 5 minutes — created using artificial intelligence tools for video generation, character design, and scene composition. They combine the emotional punch of short films with the accessibility of AI-powered creation tools.
+
+So what is a micro drama in the first place? A micro drama (also written microdrama) is a serialized vertical story told in one- to three-minute episodes, built around a hook, a cliffhanger and a reason to tap "next episode." An AI micro drama keeps that format but swaps the camera crew for AI: you write and direct, and the models generate the characters, shots and voices.
 
 Unlike traditional filmmaking, you don't need a camera, actors, or a studio. With platforms like [Plot Party](https://app.plotparty.ai), you direct the story while AI handles the visual production.
 
@@ -31,9 +35,16 @@ The microdrama format has seen **300% growth** in viewership across platforms li
 
 ## Step-by-Step: Creating Your First AI Microdrama
 
+Here is the whole Plot Party workflow in one short clip — script, scenes and shots on the story canvas — before we break each step down:
+
+<video width="100%" controls muted playsinline preload="metadata" aria-label="Plot Party workflow demo: building an AI micro drama on the story canvas">
+  <source src="https://storage.googleapis.com/plotparty-storage-public/website/canvas.webm" type="video/webm">
+  <a href="https://plotparty.ai/canvas">Open the Plot Party story canvas</a>
+</video>
+
 ### 1. Start With a Strong Concept
 
-Every great microdrama starts with a clear premise. Think of it as your "elevator pitch":
+Every great micro drama starts with a clear premise. Think of it as your "elevator pitch":
 
 - **Who** is the main character?
 - **What** do they want?
@@ -125,6 +136,14 @@ An AI microdrama is a short, cinematic story created with AI tools for writing, 
 ### How many scenes should an AI microdrama have?
 
 For a beginner project, 5-8 scenes is usually enough. That gives you room for a hook, conflict, escalation, and ending without making the episode too expensive or difficult to revise.
+
+### What is a micro drama?
+
+A micro drama is a short-form, usually vertical (9:16) series whose episodes run about one to three minutes. Each episode ends on a cliffhanger, and apps such as ReelShort and DramaBox release seasons of 60 or more episodes. "Micro drama" and "microdrama" mean the same thing; the spelling just varies by platform and region.
+
+### What is the difference between a micro drama and an AI micro drama?
+
+The format is identical: short serialized episodes with fast hooks. The difference is production. A traditional micro drama is shot with actors, sets and a crew, while an AI micro drama is generated, with AI handling character design, shots, voices and editing under a human director.
 
 ### Can one person create an AI microdrama?
 

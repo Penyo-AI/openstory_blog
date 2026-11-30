@@ -1,5 +1,6 @@
 ---
 title: "Creating a Drama Episode in Plot Party: 10-Min Studio Tutorial"
+seoTitle: "Plot Party Tutorial: Create a Drama Episode in 10 Minutes"
 description: "Learn how to create a 1-2 minute AI drama episode on Plot Party. From writing your script to generating videos and publishing — a complete walkthrough of the agentic canvas."
 date: 2026-03-21
 author: "Sophia Xing"

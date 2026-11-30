@@ -25,7 +25,7 @@ faq:
     answer: "Keep your generation logs, character reference bibles and likeness checks for every lead. Plot Party AI Character Casting runs a similarity check on each cast card, and Plot Party IP Solutions helps rights holders document where each asset came from."
 ---
 
-Global microdrama revenue reached roughly $11 billion in 2025, according to [Omdia figures summarized by Vitrina](https://vitrina.ai/blog/micro-drama-production-guide/), and most of the growth outside China is still ahead. Media Partners Asia expects revenue outside China to climb from $2.7 billion to [$3.6 billion in 2026 and $9.5 billion by 2031](https://www.screendaily.com/news/microdrama-revenue-outside-china-to-hit-36bn-in-2026-says-report/5219165.article). The apps are commissioning to match: ReelShort's library of 200+ originals has a target of 400, according to [Filmustage's ReelShort vs DramaBox comparison](https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/).
+Global microdrama revenue reached roughly $11 billion in 2025, according to [Omdia's microdrama market report](https://omdia.tech.informa.com/-/media/tech/omdia/assetfamily/2025/10/20/microdramas-to-generate-%2411bn-in-global-revenue-in-2025/exported/microdramas-to-generate-%2411bn-in-global-revenue-in-2025-pdf.pdf), and most of the growth outside China is still ahead. Media Partners Asia expects revenue outside China to climb from $2.7 billion to [$3.6 billion in 2026 and $9.5 billion by 2031](https://www.screendaily.com/news/microdrama-revenue-outside-china-to-hit-36bn-in-2026-says-report/5219165.article). The apps are commissioning to match: ReelShort's library of 200+ originals has a target of 400, according to [Filmustage's ReelShort vs DramaBox comparison](https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/).
 
 For independent US producers, studio executives and web-novel authors with original IP, that is a real opening. Landing a license or a co-production deal still means working inside a very specific acquisition model. Buyers at ReelShort, DramaBox and ShortMax do not reject a project because AI helped make it. They look at four things: how hard episode 1 hooks, how the season is built around the paywall, whether every shot is composed for a 9:16 phone screen, and whether the chain of title is clean.
 
@@ -88,7 +88,7 @@ Platform executives want franchises that travel. Add a one-page budget from the 
 | Week 5 | Social retention test and pitch deck | TikTok / Shorts retention report for episodes 1–3, unit economics sheet, IP binder | [Microdrama Budget Calculator](https://plotparty.ai/tools/microdrama-budget-calculator) |
 | Week 6 | Submission and outreach | Competition entries, creator program applications, buyer meetings | Your finished pitch package |
 
-Competitions are a useful second route. Besides the Stage 32 + DramaBox program, AI film competitions now run microdrama tracks; the [Chroma Awards list a Micro-Drama Series category](https://aifilmcontests.com/topics/chroma-awards-season-2-2026) for Season 2. Start from a proven trope, too: the [Plot Party templates](https://plotparty.ai/templates) are a fast way to prototype a hook before you write the full season.
+Competitions are a useful second route. Besides the Stage 32 + DramaBox program, AI film competitions now run microdrama tracks; the [Chroma Awards list a Micro-Drama Series category](https://aifilmcontests.com/topics/chroma-awards-season-2-2026) for Season 2. Start from a proven trope, too: the [Plot Party templates](https://plotparty.ai/templates) are a fast way to prototype a hook before you write the full season. Teams producing several pilots at once can run the whole package through Plot Party's [AI microdrama studio](https://plotparty.ai/enterprise/ai-microdrama-studio).
 
 <InlineStudioCallout href="/tools/ai-microdrama-generator" title="Render your three-episode pilot in Plot Party" />
 
@@ -98,7 +98,7 @@ Competitions are a useful second route. Besides the Stage 32 + DramaBox program,
 
 ## Sources and Further Reading
 
-- [Vitrina: Micro-drama production guide (Omdia market figures)](https://vitrina.ai/blog/micro-drama-production-guide/)
+- [Omdia: Microdramas to generate $11bn in global revenue in 2025](https://omdia.tech.informa.com/-/media/tech/omdia/assetfamily/2025/10/20/microdramas-to-generate-%2411bn-in-global-revenue-in-2025/exported/microdramas-to-generate-%2411bn-in-global-revenue-in-2025-pdf.pdf)
 - [Screen Daily: Microdrama revenue outside China to hit $3.6bn in 2026 (Media Partners Asia)](https://www.screendaily.com/news/microdrama-revenue-outside-china-to-hit-36bn-in-2026-says-report/5219165.article)
 - [Filmustage: ReelShort vs DramaBox in 2026](https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/)
 - [Filmustage: How to break down a vertical drama script for production](https://filmustage.com/blog/how-to-break-down-a-vertical-drama-script-for-production/)
