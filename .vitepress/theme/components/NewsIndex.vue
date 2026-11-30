@@ -4,6 +4,20 @@ import MarketingFooter from './MarketingFooter.vue'
 
 const issues = [
   {
+    title: 'The Receipts Came In',
+    href: '/page/news/the-receipts-came-in',
+    date: 'Week of November 23 - November 29, 2026',
+    dek: 'U.S. short-drama apps are attracting more viewers but earning less in-app. Hollywood is moving in anyway, and Toyota is testing another way to pay for a series.',
+    image: withBase('/images/news/the-receipts-came-in-banner-2026-w48.webp'),
+    alt: 'The Receipts Came In — Plot Party Weekly, November 23–29, 2026. Two people examine long receipts as papers float around them.',
+    signals: [
+      'Sensor Tower finds U.S. monthly users up 93% across eight apps, even as in-app revenue fell year over year in all three quarters.',
+      'Media Partners Asia projects a $20 billion global market; outside China, marketing takes 56 cents of every revenue dollar.',
+      'CNBC reports that Hollywood is moving into vertical video even as major apps work toward durable profits.',
+      'Toyota’s DramaBox wedding series offers a test of what brand-funded originals can add to the business.'
+    ]
+  },
+  {
     title: 'The Long Table',
     href: '/page/news/the-long-table',
     date: 'Week of November 16 - November 22, 2026',

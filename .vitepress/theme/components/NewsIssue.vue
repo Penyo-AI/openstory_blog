@@ -6,6 +6,64 @@ import MarketingFooter from './MarketingFooter.vue'
 const route = useRoute()
 
 const issues = {
+  '/news/the-receipts-came-in': {
+    date: 'Week of November 23 - November 29, 2026',
+    title: 'The Receipts Came In',
+    image: withBase('/images/news/the-receipts-came-in-banner-2026-w48.webp'),
+    alt: 'The Receipts Came In — Plot Party Weekly, November 23–29, 2026. Two people examine long receipts as papers float around them.',
+    deck: 'Two research firms opened the books on vertical drama this week. In the U.S., eight short-drama apps drew more viewers and spent more on ads, even as their in-app revenue fell. Hollywood is moving in anyway.',
+    quickReads: [
+      'Sensor Tower: U.S. monthly active users rose 93% year over year through Q3 across eight apps. Net in-app revenue fell year over year in all three quarters.',
+      'Media Partners Asia: The global market is on track for $20 billion in 2026. Outside China, 56 cents of every revenue dollar goes to marketing.',
+      'CNBC: Fox, NBCUniversal and other Hollywood players are betting on vertical video despite thin margins.',
+      'Toyota’s DramaBox wedding series shows what it looks like when a brand commissions the story instead of buying the pre-roll.'
+    ],
+    stories: [
+      {
+        date: 'NOVEMBER 23, 2026',
+        title: 'Sensor Tower: U.S. audiences grow as in-app revenue falls',
+        body: 'Across eight U.S. short-drama apps, including ReelShort, DramaBox, NetShort and ByteDance’s PineDrama, monthly active users rose 93% year over year through Q3, according to Sensor Tower data reported by Net Influencer. Daily time spent reached 20 minutes in Q3. Paid channels accounted for 68% of downloads, and U.S. ad spend rose 42% from Q1 to Q2, then another 61% from Q2 to Q3. DramaBox and ReelShort accounted for 39% and 30% of the group’s ad spend, respectively.',
+        context: 'Net in-app revenue fell 7%, 33% and 28% year over year across the first three quarters. ReelShort’s net in-app revenue fell 48% in Q3, and churn averaged nearly 60% across the group. Those figures don’t capture purchases outside the app stores.',
+        why: 'It’s hard to know how much growth would hold if apps pulled back on advertising. Paid channels bring in most new downloads, while high churn makes it hard to build a returning audience.',
+        source: 'Net Influencer (Sensor Tower)',
+        sourceTitle: 'Short Drama Apps Grow US Users 93% on Ad Spend as In-App Revenue Falls, Sensor Tower Finds',
+        href: 'https://www.netinfluencer.com/short-drama-apps-grow-us-users-93-on-ad-spend-as-in-app-revenue-falls-sensor-tower-finds/'
+      },
+      {
+        date: 'NOVEMBER 26, 2026',
+        title: 'Media Partners Asia sees a $20 billion market, but thin margins outside China',
+        body: 'Media Partners Asia projects global microdrama revenue of $20 billion in 2026, up 24%, and $32 billion by 2031. China accounts for about $15.2 billion, or 76% of the total, and ByteDance’s Hongguo and Douyin account for 56% of revenue in China.',
+        context: 'Outside China, marketing takes 56 cents of every revenue dollar, with another 18 cents going to app stores and payment processors. ReelShort, DramaBox–GoodShort, Kunlun and NetShort together account for 65% of revenue outside China. India’s revenue more than tripled to $322 million. ReelShort, meanwhile, went from a $12 million loss in 2025 to about $8 million in profit in Q1 2026.',
+        why: 'Market growth alone won’t ease the pressure. For platforms outside China, keeping viewers and getting them to pay directly could matter as much as signing up more of them.',
+        source: 'Media Partners Asia',
+        sourceTitle: 'The Micro-Drama Economy 2026: Findings and forecasts',
+        href: 'https://avia.org/micro-drama-revenue-reaches-us20-0-billion-in-2026-profit-margins-outside-china-remain-thin-media-partners-asia-report-finds/'
+      },
+      {
+        date: 'NOVEMBER 26, 2026',
+        title: 'CNBC: Hollywood keeps moving in, margins and all',
+        body: 'CNBC’s feature follows Hollywood’s moves into vertical video, from Fox’s equity stake in Holywater and commitment to at least 200 vertical titles to experiments by established streaming services, including NBCUniversal’s Peacock. CNBC cited a $1.5 billion estimate for the 2026 U.S. market; Media Partners Asia’s public November release puts it at $1.71 billion.',
+        context: 'CNBC reported that ReelShort posted $785 million in revenue in 2025 but still lost $12 million. The company spent about 55% of revenue on marketing.',
+        why: 'The big studios are securing a foothold before the business has proved it can turn audience growth into steady profit. An existing audience gives them a different starting point from apps that have to pay for most downloads.',
+        source: 'CNBC',
+        sourceTitle: 'Microdrama apps chase profits as Hollywood moves into short-form, vertical video',
+        href: 'https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html'
+      },
+      {
+        date: 'NOVEMBER 23, 2026',
+        title: 'Toyota buys a storyline in a DramaBox wedding series',
+        body: 'As we covered in The Long Table, Toyota commissioned 3 Days Till I Do, a DramaBox original set during an Asian Indian wedding. The series premiered November 19, and this week’s coverage looked at how Toyota and its agency, Intertrend Communications, worked with DramaBox to write the cars into the story rather than buying a conventional ad slot.',
+        why: 'A brand can pay for the story without asking viewers to spend more in the app. The deal terms weren’t disclosed, so it’s a test of a different revenue model, not proof that sponsorship can close the gap.',
+        source: 'DramaBox via GlobeNewswire',
+        sourceTitle: 'Toyota partners with DramaBox to launch 3 Days Till I Do',
+        href: 'https://www.globenewswire.com/news-release/2026/11/20/3407712/0/en/toyota-partners-with-dramabox-to-launch-3-days-till-i-do-an-original-microdrama-celebrating-asian-indian-culture.html',
+        additionalSources: [
+          { source: 'Net Influencer', sourceTitle: 'Toyota commissions a microdrama from DramaBox', href: 'https://www.netinfluencer.com/toyota-commissions-microdrama-from-dramabox-to-reach-asian-indian-audiences/' }
+        ]
+      }
+    ],
+    sources: 'Net Influencer (Sensor Tower) · Media Partners Asia · CNBC · DramaBox via GlobeNewswire'
+  },
   '/news/the-long-table': {
     date: 'Week of November 16 - November 22, 2026',
     title: 'The Long Table',
