@@ -21,6 +21,54 @@ export type BlogPostItem = {
 
 export const blogPosts: BlogPostItem[] = [
   {
+    "slug": "plot-party-vs-imagineart-morphic-topview-ai-microdrama-studio",
+    "title": "Plot Party vs. ImagineArt vs. Morphic vs. Topview (2026): Which AI Microdrama Studio Fits Full-Season Production?",
+    "description": "Compare Plot Party, ImagineArt AI Drama Studio, Morphic, and Topview Drama Studio on 3D set locking, IP checks, 4K mastering, and multi-episode workflows.",
+    "publishedAt": "2026-12-01",
+    "author": "Sophia Xing",
+    "role": "Founder, Plot Party",
+    "coverImage": "",
+    "tags": [
+      "Comparison",
+      "AI Drama",
+      "Creators"
+    ],
+    "readingTime": 10,
+    "featured": true
+  },
+  {
+    "slug": "plot-party-vs-pollo-ai-domoai-xelta-microdrama-2026",
+    "title": "Plot Party vs. Pollo AI vs. DomoAI vs. Xelta (2026): Which Multi-Model Studio Wins for Vertical & Anime Microdramas?",
+    "description": "Compare Plot Party, Pollo AI Director, DomoAI Omni Reference, and Xelta for 2026 AI microdramas: credit pricing, 3D sets, 4K mastering, and MCP workflows.",
+    "publishedAt": "2026-12-01",
+    "author": "Sophia Xing",
+    "role": "Founder, Plot Party",
+    "coverImage": "",
+    "tags": [
+      "Comparison",
+      "AI Drama",
+      "Anime"
+    ],
+    "readingTime": 8,
+    "featured": true
+  },
+  {
+    "slug": "runway-mcp-vs-higgsfield-mcp-vs-plot-party-microdrama-2026",
+    "title": "Runway MCP vs. Higgsfield MCP vs. Plot Party (2026): Remote AI Microdrama Studio & 13-Model Routing",
+    "description": "Compare Runway MCP, Higgsfield MCP, Pine Drama Studio and Plot Party for AI microdramas: agent setup, credit billing, episode workflows, 3D sets and 4K.",
+    "publishedAt": "2026-12-01",
+    "author": "Sophia Xing",
+    "role": "Founder, Plot Party",
+    "coverImage": "",
+    "tags": [
+      "Comparison",
+      "AI Drama",
+      "MCP"
+    ],
+    "readingTime": 7,
+    "featured": true
+  },
+  {
     slug: 'plot-party-vs-character-app-mootion-agent-media-vertical-drama',
     title: 'Plot Party vs. Character App vs. Mootion vs. agent-media (2026): Which AI Vertical Drama Maker Fits 60-Episode Production?',
     description: 'Compare Plot Party, Character App, Mootion, and agent-media for 9:16 AI vertical dramas: per-clip credit pricing, 3D sets, 4K mastering, and MCP workflows.',
