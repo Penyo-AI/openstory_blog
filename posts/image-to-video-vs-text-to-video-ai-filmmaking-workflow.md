@@ -21,7 +21,7 @@ faq:
     answer: "Use GPT Image 2.5 for four-angle character sheets and precise edits, Nano Banana 2 for fast storyboards and panoramic location plates, and Midjourney for cinematic key art and world-building."
   - question: "How do I storyboard before generating video?"
     answer: "Write a shot list, then generate a 9-grid storyboard per scene in Plot Party's AI Storyboard Generator using your approved character sheets. Approve framing on the stills, and only then send each frame to a video model as a start frame or reference."
-coverImage: "/blog/images/blog/image-to-video-vs-text-to-video-ai-filmmaking-workflow.webp"
+coverImage: "/blog/images/blog/image-to-video-vs-text-to-video-ai-filmmaking-workflow-cinema-v2.webp"
 ---
 
 ## Why Blank-Prompt Video Burns Credits

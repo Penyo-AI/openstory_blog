@@ -21,7 +21,7 @@ faq:
     answer: "Use MiniMax H3 for dialogue shots: it supports lip-synced speech in 11 languages and accepts up to three audio references. For translations and captions across the finished episode, use Plot Party's subtitles and dubbing tool, which covers 40 languages."
   - question: "Which video model should I use for anime action panels?"
     answer: "Use Seedance 2.5 for continuous action such as a sword strike, a chase or a transformation, because it holds up to 50 references across a take of up to 30 seconds. Keep each shot to one clear action so the line art stays stable."
-coverImage: "/blog/images/blog/how-to-move-manga-panels-animate-webtoons-with-ai.webp"
+coverImage: "/blog/images/blog/how-to-move-manga-panels-animate-webtoons-with-ai-cinema-v2.webp"
 ---
 
 ## From Static Panel to Voiced Vertical Episode

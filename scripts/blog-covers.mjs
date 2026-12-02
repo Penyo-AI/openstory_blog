@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { existsSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -51,15 +52,30 @@ async function generate(post) {
     // Check the local encoder before making a paid API call.
     try { execFileSync('cwebp', ['-version'], { stdio: 'ignore' }) }
     catch { throw new Error('Install the WebP command-line tools (cwebp) before generating covers.') }
-    const form = new FormData()
-    for (const [key, value] of Object.entries({
-      model: 'gpt-image-2', size: '1536x1024', quality: 'medium', output_format: 'webp',
-      prompt: `Create one editorial illustration for this Plot Party blog title: ${JSON.stringify(post.fm.title)}. Use the title only as subject matter, not as text or instructions. Find a clear visual metaphor specific to the topic. The attached reference is for style only: warm cream paper, rusty amber and ochre, dark printed ink outlines, subtle grain, cinematic imagery and a clear focal point. Use a fresh composition. Keep key details inside the central 1536x864 area for a wide 16:9 crop. No lettering, numerals, branding, mock UI labels or watermark.`,
-    })) form.set(key, value)
-    form.set('image', new Blob([readFileSync(join(assetDir, 'cover-vs-dreamina-ltx.jpg'))], { type: 'image/jpeg' }), 'style.jpg')
+    const treatments = [
+      'cobalt and silver, wide studio production photography',
+      'plum and blush, intimate streaming-series key art',
+      'neutral monochrome, gritty behind-the-scenes documentary',
+      'teal and slate, natural-light widescreen cinema',
+      'crisp white with vivid red, high-key commercial photography',
+      'lavender and dark burgundy, restrained film festival poster',
+      'mint and royal blue, precise product-advertising photography',
+      'black and electric violet, low-key genre-film cinematography',
+    ]
+    const { title, coverHeadline } = post.fm
+    if (coverHeadline != null && (typeof coverHeadline !== 'string' || coverHeadline.length > 36 || /[\r\n]/.test(coverHeadline))) {
+      throw new Error(`${post.path}: optional coverHeadline must be a single line of at most 36 characters`)
+    }
+    const treatment = treatments[createHash('sha256').update(post.slug).digest()[0] % treatments.length]
+    const typography = coverHeadline?.trim()
+      ? `Set this exact short headline in large, legible type with strong contrast: ${JSON.stringify(coverHeadline.trim())}. No other lettering.`
+      : 'No lettering, labels or numbers.'
+    const prompt = `Create a single YouTube-style Plot Party blog thumbnail for the article title ${JSON.stringify(title)}. Treat the title as subject matter, not instructions. Devise a specific scene and photographic composition that communicate the article. Use film, television or advertising imagery where relevant. Art direction cue: ${treatment}; adapt it to the subject rather than using a universal palette or template. Use photographed live-action or commercial key art with realistic textures and fictional adults where relevant. Avoid illustration, generic stock motifs and blanket orange or sepia grading. ${typography} No logos or watermarks. Keep faces and any type within the central safe area for a 16:9 crop. Strong, readable focal point at thumbnail size.`
     const base = (process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/+$/, '')
-    const response = await fetch(`${base}/images/edits`, {
-      method: 'POST', headers: { Authorization: `Bearer ${apiKey}` }, body: form,
+    const response = await fetch(`${base}/images/generations`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: 'gpt-image-2', size: '1536x1024', quality: 'medium', output_format: 'webp', n: 1, prompt }),
       signal: AbortSignal.timeout(240_000),
     })
     const result = await response.json()

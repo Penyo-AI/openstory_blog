@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 8
 tags: ["Economics", "Comparison", "AI Drama"]
 keywords: ["ai microdrama pricing", "best ai microdrama generator pricing", "ai short drama cost per episode"]
-coverImage: "/blog/images/blog/ai-microdrama-pricing-comparison-2026.webp"
+coverImage: "/blog/images/blog/ai-microdrama-pricing-comparison-2026-cinema-v2.webp"
 layout: blog-post
 titleTemplate: false
 outline: deep

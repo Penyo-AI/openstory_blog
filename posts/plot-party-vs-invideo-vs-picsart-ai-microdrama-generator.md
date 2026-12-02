@@ -21,7 +21,7 @@ faq:
     answer: "There is no universal per-minute price. The total depends on model settings, shot count, retries, voice work, editing and delivery. Measure the complete cost of a pilot and check current credit prices instead of treating the cost of one generation as the cost of a finished episode."
   - question: "Can enterprise studios discuss a custom production pipeline?"
     answer: "Yes. Plot Party's IP and studio solutions team can discuss catalog adaptation, hybrid production and workflow requirements. Bring a sample script, target episode length, visual references and delivery specifications to scope the project."
-coverImage: "/blog/images/blog/plot-party-vs-invideo-vs-picsart-ai-microdrama-generator.webp"
+coverImage: "/blog/images/blog/plot-party-vs-invideo-vs-picsart-ai-microdrama-generator-cinema-v2.webp"
 ---
 
 Choosing an AI microdrama generator means choosing how you will produce episode two after episode one is finished. **[Plot Party AI Microdrama Generator](https://plotparty.ai/tools/ai-microdrama-generator)** focuses on that serialized workflow: scripts, recurring cast references, storyboards and episode assets. InVideo and Picsart also provide AI video capabilities, so a useful comparison needs to examine the complete production process.

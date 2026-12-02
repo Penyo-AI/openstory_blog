@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["Distribution", "Producers", "AI Drama"]
 keywords: ["how to pitch microdrama to reelshort", "pitch ai microdrama dramabox shortmax", "vertical drama pitch package", "reelshort submission guidelines", "dramabox screenwriting competition", "sell ai short drama"]
-coverImage: "/blog/images/blog/how-to-pitch-ai-microdrama-reelshort-dramabox-shortmax.webp"
+coverImage: "/blog/images/blog/how-to-pitch-ai-microdrama-reelshort-dramabox-shortmax-cinema-v2.webp"
 layout: blog-post
 titleTemplate: false
 outline: deep

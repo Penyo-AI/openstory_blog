@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 7
 tags: ["Comparison", "AI Drama", "MCP"]
 keywords: ["ai microdrama studio", "runway mcp", "higgsfield mcp", "plot party mcp", "pine drama studio", "multi-model ai microdrama"]
-coverImage: "/blog/images/blog/runway-mcp-vs-higgsfield-mcp-vs-plot-party-microdrama-2026.webp"
+coverImage: "/blog/images/blog/runway-mcp-vs-higgsfield-mcp-vs-plot-party-microdrama-2026-cinema-v2.webp"
 layout: "blog-post"
 titleTemplate: false
 outline: "deep"

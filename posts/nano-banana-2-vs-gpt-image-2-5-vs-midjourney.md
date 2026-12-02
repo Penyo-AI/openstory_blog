@@ -21,7 +21,7 @@ faq:
     answer: "An 8:1 horizontal ribbon or 1:8 vertical tower gives you a continuous background plate for camera pans and crane tilts in Seedance 2.5. Inspect the full plate for perspective and continuity before choosing the camera path."
   - question: "Can I use all three image models inside one Plot Party project?"
     answer: "Yes. All three models share one Plot Points balance and pipe directly into Seedance 2.5, MiniMax H3 and SeedVR 2. Keep your approved character sheets, props and setting images together so every production stage uses the same reference library."
-coverImage: "/blog/images/blog/nano-banana-2-vs-gpt-image-2-5-vs-midjourney.webp"
+coverImage: "/blog/images/blog/nano-banana-2-vs-gpt-image-2-5-vs-midjourney-cinema-v2.webp"
 ---
 
 ## Choose an Image Model by the Asset You Need

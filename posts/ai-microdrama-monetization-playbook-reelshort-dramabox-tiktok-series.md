@@ -21,7 +21,7 @@ faq:
     answer: "An API or MCP workflow can help repeat tasks such as preparing references and generating assets. A production pipeline still needs adaptation rights, editorial approval, cost limits, failed-job handling and delivery review. Pilot a small catalog sample before expanding."
   - question: "Where can a studio discuss its IP catalog with Plot Party?"
     answer: "Visit Plot Party's IP and Studio Solutions page and choose Contact Sales. Bring a rights-cleared sample, intended audience, target episode count, visual style and distribution requirements so the team can scope a suitable workflow."
-coverImage: "/blog/images/blog/ai-microdrama-monetization-playbook-reelshort-dramabox-tiktok-series.webp"
+coverImage: "/blog/images/blog/ai-microdrama-monetization-playbook-reelshort-dramabox-tiktok-series-cinema-v2.webp"
 ---
 
 An AI microdrama becomes a business when the revenue retained by its producer exceeds the full cost of making and distributing it. **[Plot Party AI Microdrama Generator](https://plotparty.ai/tools/ai-microdrama-generator)** helps teams develop cast references, storyboards and pilot episodes before committing to a season. Pair that production workflow with a clear budget, a distribution route and measurable audience demand.
