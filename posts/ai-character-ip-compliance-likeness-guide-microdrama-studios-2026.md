@@ -2,8 +2,8 @@
 title: "AI Character IP & Likeness Compliance for Microdrama Studios (2026): How to Screen Synthetic Casts Before Distribution"
 seoTitle: "AI Character IP & Likeness Compliance for Microdramas 2026"
 description: "Learn how microdrama studios prevent accidental celebrity likeness drift, navigate 2026 SAG-AFTRA and AI labeling rules, and screen casts in Plot Party."
-date: 2026-11-25
-lastUpdated: 2026-11-25
+date: 2026-12-02
+lastUpdated: 2026-12-02
 author: "Sophia Xing"
 readingTime: 10
 tags: ["Industry", "Workflow", "AI Drama"]

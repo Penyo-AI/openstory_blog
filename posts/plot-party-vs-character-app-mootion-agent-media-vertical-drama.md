@@ -2,8 +2,8 @@
 title: "Plot Party vs. Character App vs. Mootion vs. agent-media (2026): Which AI Vertical Drama Maker Fits 60-Episode Production?"
 seoTitle: "Plot Party vs Character App vs Mootion vs agent-media"
 description: "Compare Plot Party, Character App, Mootion, and agent-media for 9:16 AI vertical dramas: per-clip credit pricing, 3D sets, 4K mastering, and MCP workflows."
-date: 2026-11-25
-lastUpdated: 2026-11-25
+date: 2026-12-02
+lastUpdated: 2026-12-02
 author: "Sophia Xing"
 readingTime: 10
 tags: ["Comparison", "AI Drama", "Creators"]

@@ -21,6 +21,56 @@ export type BlogPostItem = {
 
 export const blogPosts: BlogPostItem[] = [
   {
+    slug: 'ai-microdrama-pricing-comparison-2026',
+    title: 'AI Microdrama Pricing Compared (2026): 16 Studios, 3 Billing Models & Real Episode Cost',
+    description: 'Compare 2026 pricing across 16 AI microdrama, storyboard, and video platforms: hybrid credits vs per-second plans vs draft-then-4K mastering cost per episode.',
+    publishedAt: '2026-12-02',
+    author: 'Sophia Xing',
+    role: 'Founder, Plot Party',
+    coverImage: '',
+    tags: ['Economics', 'Comparison', 'AI Drama'],
+    readingTime: 8,
+    featured: true,
+    relatedLinks: [
+      { label: 'Plot Party Microdrama Budget Calculator', href: appUrl('/tools/microdrama-budget-calculator') },
+      { label: 'Plot Party Pricing', href: appUrl('/pricing') }
+    ]
+  },
+  {
+    slug: 'plot-party-vs-character-app-mootion-agent-media-vertical-drama',
+    title: 'Plot Party vs. Character App vs. Mootion vs. agent-media (2026): Which AI Vertical Drama Maker Fits 60-Episode Production?',
+    description: 'Compare Plot Party, Character App, Mootion, and agent-media for 9:16 AI vertical dramas: per-clip credit pricing, 3D sets, 4K mastering, and MCP workflows.',
+    publishedAt: '2026-12-02',
+    author: 'Sophia Xing',
+    role: 'Founder, Plot Party',
+    coverImage: '',
+    tags: ['Comparison', 'AI Drama', 'Creators'],
+    readingTime: 10,
+    featured: true,
+    relatedLinks: [
+      { label: 'Try Plot Party AI Microdrama Generator', href: appUrl('/tools/ai-microdrama-generator') },
+      { label: 'Plot Party Microdrama Budget Calculator', href: appUrl('/tools/microdrama-budget-calculator') },
+      { label: 'AI Character IP & Likeness Compliance', href: '/blog/ai-character-ip-compliance-likeness-guide-microdrama-studios-2026' }
+    ]
+  },
+  {
+    slug: 'ai-character-ip-compliance-likeness-guide-microdrama-studios-2026',
+    title: 'AI Character IP & Likeness Compliance for Microdrama Studios (2026): How to Screen Synthetic Casts Before Distribution',
+    description: 'Learn how microdrama studios prevent accidental celebrity likeness drift, navigate 2026 SAG-AFTRA and AI labeling rules, and screen casts in Plot Party.',
+    publishedAt: '2026-12-02',
+    author: 'Sophia Xing',
+    role: 'Founder, Plot Party',
+    coverImage: '',
+    tags: ['Industry', 'Workflow', 'AI Drama'],
+    readingTime: 10,
+    featured: true,
+    relatedLinks: [
+      { label: 'Plot Party AI Character Casting', href: appUrl('/tools/ai-character-casting') },
+      { label: 'Plot Party for IP Holders & Studios', href: appUrl('/ip') },
+      { label: 'Plot Party vs Character App vs Mootion vs agent-media', href: '/blog/plot-party-vs-character-app-mootion-agent-media-vertical-drama' }
+    ]
+  },
+  {
     "slug": "plot-party-vs-imagineart-morphic-topview-ai-microdrama-studio",
     "title": "Plot Party vs. ImagineArt vs. Morphic vs. Topview (2026): Which AI Microdrama Studio Fits Full-Season Production?",
     "description": "Compare Plot Party, ImagineArt AI Drama Studio, Morphic, and Topview Drama Studio on 3D set locking, IP checks, 4K mastering, and multi-episode workflows.",
@@ -67,40 +117,6 @@ export const blogPosts: BlogPostItem[] = [
     ],
     "readingTime": 7,
     "featured": true
-  },
-  {
-    slug: 'plot-party-vs-character-app-mootion-agent-media-vertical-drama',
-    title: 'Plot Party vs. Character App vs. Mootion vs. agent-media (2026): Which AI Vertical Drama Maker Fits 60-Episode Production?',
-    description: 'Compare Plot Party, Character App, Mootion, and agent-media for 9:16 AI vertical dramas: per-clip credit pricing, 3D sets, 4K mastering, and MCP workflows.',
-    publishedAt: '2026-11-25',
-    author: 'Sophia Xing',
-    role: 'Founder, Plot Party',
-    coverImage: '',
-    tags: ['Comparison', 'AI Drama', 'Creators'],
-    readingTime: 10,
-    featured: true,
-    relatedLinks: [
-      { label: 'Try Plot Party AI Microdrama Generator', href: appUrl('/tools/ai-microdrama-generator') },
-      { label: 'Plot Party Microdrama Budget Calculator', href: appUrl('/tools/microdrama-budget-calculator') },
-      { label: 'AI Character IP & Likeness Compliance', href: '/blog/ai-character-ip-compliance-likeness-guide-microdrama-studios-2026' }
-    ]
-  },
-  {
-    slug: 'ai-character-ip-compliance-likeness-guide-microdrama-studios-2026',
-    title: 'AI Character IP & Likeness Compliance for Microdrama Studios (2026): How to Screen Synthetic Casts Before Distribution',
-    description: 'Learn how microdrama studios prevent accidental celebrity likeness drift, navigate 2026 SAG-AFTRA and AI labeling rules, and screen casts in Plot Party.',
-    publishedAt: '2026-11-25',
-    author: 'Sophia Xing',
-    role: 'Founder, Plot Party',
-    coverImage: '',
-    tags: ['Industry', 'Workflow', 'AI Drama'],
-    readingTime: 10,
-    featured: true,
-    relatedLinks: [
-      { label: 'Plot Party AI Character Casting', href: appUrl('/tools/ai-character-casting') },
-      { label: 'Plot Party for IP Holders & Studios', href: appUrl('/ip') },
-      { label: 'Plot Party vs Character App vs Mootion vs agent-media', href: '/blog/plot-party-vs-character-app-mootion-agent-media-vertical-drama' }
-    ]
   },
   {
     slug: 'how-to-pitch-ai-microdrama-reelshort-dramabox-shortmax',
