@@ -21,6 +21,7 @@ faq:
     answer: "fully_preserved locks a character's face and outfit across cuts, while partially_preserved keeps room layout intact while restaging lighting. Assign each reference a clear role in the script, then review the resulting cuts for continuity."
   - question: "Can I share one character sheet across both models?"
     answer: "Yes. Inside Plot Party Studio and Consistent Character Video, your character sheet binds to both models in one click. Keep the same approved face, wardrobe and prop references as you move between dialogue and continuous-action shots."
+coverImage: "/blog/images/blog/minimax-h3-vs-seedance-2-5-comparison.webp"
 ---
 
 ## Choose the Model by the Shot

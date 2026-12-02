@@ -21,6 +21,7 @@ faq:
     answer: "Choose Veo 3.1 for short 4-to-8-second shots where optical realism matters most, such as water, glass, smoke and lens behavior, or for a clean first-frame-to-last-frame transition. Its 1080p and 4K outputs are tied to 8-second clips, and it accepts up to three reference images."
   - question: "Can I mix Kling 4.0, Seedance 2.5 and Veo 3.1 clips in one episode?"
     answer: "Yes, as long as every model works from the same approved character sheets and location frames. Kling 4.0 and Seedance 2.5 both run in Plot Party Generate under one Plot Points balance; bring Veo clips in as uploads, then match frame rate, aspect ratio and resolution with SeedVR 2 before the final cut."
+coverImage: "/blog/images/blog/kling-4-0-vs-seedance-2-5-vs-veo-3-1-comparison.webp"
 ---
 
 ## Route Each Shot by Its Hardest Requirement

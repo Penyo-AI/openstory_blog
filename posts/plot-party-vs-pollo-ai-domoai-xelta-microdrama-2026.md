@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 8
 tags: ["Comparison", "AI Drama", "Anime"]
 keywords: ["plot party vs pollo ai", "plot party vs domoai", "plot party vs xelta", "ai anime microdrama", "multi-model ai drama studio"]
-coverImage: ""
+coverImage: "/blog/images/blog/plot-party-vs-pollo-ai-domoai-xelta-microdrama-2026.webp"
 layout: "blog-post"
 titleTemplate: false
 outline: "deep"

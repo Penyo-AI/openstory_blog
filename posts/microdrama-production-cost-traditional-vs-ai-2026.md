@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["Economics", "Producers", "AI Drama"]
 keywords: ["microdrama production cost", "vertical drama production budget 2026", "how much does a microdrama cost", "ai microdrama production cost", "reelshort production budget", "vertical drama cost per episode"]
-coverImage: ""
+coverImage: "/blog/images/blog/microdrama-production-cost-traditional-vs-ai-2026.webp"
 layout: blog-post
 titleTemplate: false
 outline: deep

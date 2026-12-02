@@ -1,14 +1,18 @@
 {
   "devDependencies": {
-    "vitepress": "^2.0.0-alpha.17"
+    "vitepress": "^2.0.0-alpha.17",
+    "yaml": "^2.9.1"
   },
   "scripts": {
     "docs:dev": "vitepress dev",
     "docs:sitemap": "node scripts/generate-sitemap.cjs",
-    "prebuild": "npm run docs:nav && npm run docs:sitemap",
+    "prebuild": "npm run covers:check && npm run docs:nav && npm run docs:sitemap",
     "build": "vitepress build",
     "docs:build": "npm run build",
     "docs:preview": "vitepress preview",
-    "docs:nav": "node scripts/sync-nav.cjs"
+    "docs:nav": "node scripts/sync-nav.cjs",
+    "covers:check": "node scripts/blog-covers.mjs check",
+    "covers:generate": "node scripts/blog-covers.mjs generate",
+    "publish:prepare": "npm run covers:generate && npm run build"
   }
 }

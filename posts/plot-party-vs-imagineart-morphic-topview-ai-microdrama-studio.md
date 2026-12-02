@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["Comparison", "AI Drama", "Creators"]
 keywords: ["plot party vs imagineart", "plot party vs morphic", "plot party vs topview", "best ai microdrama studio 2026"]
-coverImage: ""
+coverImage: "/blog/images/blog/plot-party-vs-imagineart-morphic-topview-ai-microdrama-studio.webp"
 layout: "blog-post"
 titleTemplate: false
 outline: "deep"

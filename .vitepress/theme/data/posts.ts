@@ -1,3 +1,4 @@
+import { data as covers } from './covers.data'
 import { appUrl } from './site'
 
 export type BlogRelatedLink = {
@@ -19,7 +20,7 @@ export type BlogPostItem = {
   relatedLinks?: BlogRelatedLink[]
 }
 
-export const blogPosts: BlogPostItem[] = [
+const postDetails: Omit<BlogPostItem, 'coverImage'>[] = [
   {
     slug: 'ai-microdrama-pricing-comparison-2026',
     title: 'AI Microdrama Pricing Compared (2026): 16 Studios, 3 Billing Models & Real Episode Cost',
@@ -27,7 +28,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-12-02',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Economics', 'Comparison', 'AI Drama'],
     readingTime: 8,
     featured: true,
@@ -43,7 +43,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-12-02',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Comparison', 'AI Drama', 'Creators'],
     readingTime: 10,
     featured: true,
@@ -60,7 +59,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-12-02',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Industry', 'Workflow', 'AI Drama'],
     readingTime: 10,
     featured: true,
@@ -77,7 +75,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-12-01",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "Comparison",
       "AI Drama",
@@ -93,7 +90,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-12-01",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "Comparison",
       "AI Drama",
@@ -109,7 +105,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-12-01",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "Comparison",
       "AI Drama",
@@ -125,7 +120,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-23',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Distribution', 'Producers', 'AI Drama'],
     readingTime: 10,
     featured: true,
@@ -142,7 +136,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-23',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Economics', 'Producers', 'AI Drama'],
     readingTime: 10,
     featured: true,
@@ -159,7 +152,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-23',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://plotparty.ai/blog/images/blog/cover-vs-higgsfield.jpg',
     tags: ['Comparison', 'AI Drama', 'Creators'],
     readingTime: 9,
     featured: true,
@@ -176,7 +168,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-23',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://plotparty.ai/blog/images/blog/cover-vs-dreamina-ltx.jpg',
     tags: ['Comparison', 'AI Drama', 'Creators'],
     readingTime: 9,
     featured: true,
@@ -193,7 +184,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-21',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/snowglobe-cover.jpg',
     tags: ['AI Video', 'Creators', 'Filmmaking'],
     readingTime: 8,
     featured: true,
@@ -210,7 +200,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-11-18",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Comparison",
@@ -240,7 +229,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-11-18",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Image",
       "Comparison",
@@ -270,7 +258,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-11-18",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Comparison",
@@ -300,7 +287,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-11-18",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Anime",
       "Tutorial",
@@ -330,7 +316,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-11-18",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Workflow",
@@ -360,7 +345,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-11-18",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Image",
       "Comparison",
@@ -390,7 +374,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-10',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Comparison', 'AI Drama', 'Creators'],
     readingTime: 7,
     featured: true,
@@ -407,7 +390,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-10',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Comparison', 'AI Drama', 'Creators'],
     readingTime: 8,
     featured: true,
@@ -424,7 +406,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-11-10',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '',
     tags: ['Industry', 'Monetization', 'Microdrama'],
     readingTime: 9,
     featured: true,
@@ -441,7 +422,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-10-26",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Creators",
@@ -457,7 +437,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-10-26",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Creators",
@@ -473,7 +452,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-10-26",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Creators",
@@ -489,7 +467,6 @@ export const blogPosts: BlogPostItem[] = [
     "publishedAt": "2026-10-26",
     "author": "Sophia Xing",
     "role": "Founder, Plot Party",
-    "coverImage": "",
     "tags": [
       "AI Video",
       "Creators",
@@ -505,7 +482,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-09-19',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-plot-party-studio-agent.png',
     tags: ['AI Video', 'Creators', 'AI Drama'],
     readingTime: 12,
     featured: true,
@@ -522,7 +498,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-09-12',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-plot-party-mcp-director.png',
     tags: ['AI Video', 'Creators', 'AI Drama'],
     readingTime: 11,
     featured: true,
@@ -539,7 +514,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-09-12',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-sora-alternatives-2026.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 12,
     featured: true,
@@ -556,7 +530,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-09-12',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-best-ai-video-models-2026.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 12,
     featured: true,
@@ -573,7 +546,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-29',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-vs-krea-v2.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 8,
     featured: true,
@@ -590,7 +562,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-29',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-vs-midjourney-v2.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 7,
     featured: true,
@@ -607,7 +578,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-28',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-vs-pika-v2.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 7,
     featured: true,
@@ -624,7 +594,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-28',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-vs-runway-v2.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 8,
     featured: true,
@@ -641,7 +610,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-27',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-seedance-2-5-v3.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 10,
     featured: true,
@@ -658,7 +626,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-25',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-microdrama-industry-report-v2.png',
     tags: ['AI Drama', 'Microdrama', 'Landscape'],
     readingTime: 10,
     featured: true,
@@ -675,7 +642,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-24',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/ai-microdrama-adoption-cover-2026.png',
     tags: ['AI Drama', 'Microdrama', 'Landscape'],
     readingTime: 10,
     featured: true,
@@ -692,7 +658,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-23',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-character-consistency-2026.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 11,
     featured: true,
@@ -709,7 +674,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-22',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-microdrama-ads-vs-iap.png',
     tags: ['Monetization', 'Microdrama', 'Creators'],
     readingTime: 9,
     featured: true,
@@ -726,7 +690,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-21',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-ai-video-tools-4way.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 9,
     featured: true,
@@ -743,7 +706,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-17',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: '/page/blog/blogs/microdrama-feelings-01.jpg',
     tags: ['Microdrama', 'Strategy', 'Creators'],
     readingTime: 8,
     featured: true,
@@ -760,7 +722,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-07-09',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/3d-director-sudio.png',
     tags: ['AI Video', 'Creators', 'AI Drama'],
     readingTime: 7,
     featured: true,
@@ -777,7 +738,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-03-22',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-microdrama-101-v2.png',
     tags: ['AI Drama', 'Landscape', 'Creators'],
     readingTime: 12,
     featured: true,
@@ -794,7 +754,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-03-22',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-seedance-2-v3.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 9,
     featured: true,
@@ -811,7 +770,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-03-21',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/canvas-agent-mode.png',
     tags: ['AI Drama', 'Creators', 'AI Video'],
     readingTime: 6,
     featured: true,
@@ -828,7 +786,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-03-20',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-microdrama-how-to-create-v2.png',
     tags: ['AI Video', 'AI Drama', 'Creators'],
     readingTime: 8,
     featured: true,
@@ -845,7 +802,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-03-15',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/cover-ai-video-tools-2026-roundup-v2.png',
     tags: ['AI Video', 'Landscape', 'Creators'],
     readingTime: 10,
     featured: false,
@@ -861,7 +817,6 @@ export const blogPosts: BlogPostItem[] = [
     publishedAt: '2026-03-10',
     author: 'Sophia Xing',
     role: 'Founder, Plot Party',
-    coverImage: 'https://storage.googleapis.com/plotparty-storage-public/blogs/blog-cover-ip-world.png',
     tags: ['Monetization', 'Landscape', 'Creators'],
     readingTime: 7,
     featured: true,
@@ -872,3 +827,8 @@ export const blogPosts: BlogPostItem[] = [
     ]
   }
 ]
+
+export const blogPosts: BlogPostItem[] = postDetails.map((post) => ({
+  ...post,
+  coverImage: covers[post.slug] || '',
+}))

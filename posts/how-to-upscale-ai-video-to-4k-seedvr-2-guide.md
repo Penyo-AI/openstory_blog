@@ -21,6 +21,7 @@ faq:
     answer: "SeedVR 2 restores resolution, sharpness and temporal facial stability, but it does not alter choreography or remove extra limbs. Lock anatomy first at 480p draft resolution, then use SeedVR 2 as your final 4K mastering pass."
   - question: "Can I also upscale still images from Midjourney or Nano Banana 2 with SeedVR 2?"
     answer: "Yes. SeedVR 2 works on both video clips and static keyframes, making it useful for restoring ultra-fine 4K texture on character sheets and poster key art. Approve composition, identity and lettering before the final restoration pass."
+coverImage: "/blog/images/blog/how-to-upscale-ai-video-to-4k-seedvr-2-guide.webp"
 ---
 
 ## Why Draft at 480p and Master in 4K with SeedVR 2?

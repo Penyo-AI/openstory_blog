@@ -4,7 +4,7 @@
 流程: 生图 -> 保存到本地 (默认 /tmp/blog-covers) -> 上传到
 gs://plotparty-storage-public/blogs/<name>.png -> 打印公开 URL
 -> (可选) 更新文章 frontmatter 的 coverImage / og:image / twitter:image
-   以及 .vitepress/theme/data/posts.ts 里同 slug 的 coverImage。
+   (列表卡片也读取同一份 frontmatter)。
 
 依赖 (openai / google-cloud-storage) 复用后端仓库 openstory_backend 的 .venv,
 用系统 python3 直接运行即可, 脚本会自动切到那个虚拟环境。
@@ -186,19 +186,6 @@ def update_post(post_path: Path, url: str) -> None:
     post_path.write_text(fm + body)
     print(f"[post] 更新 {post_path.relative_to(BLOG_ROOT) if post_path.is_relative_to(BLOG_ROOT) else post_path}: "
           f"coverImage={'ok' if ok1 else '-'} og:image={'ok' if ok2 else '-'} twitter:image={'ok' if ok3 else '-'}")
-
-    slug = post_path.stem
-    posts_ts = BLOG_ROOT / ".vitepress" / "theme" / "data" / "posts.ts"
-    if not posts_ts.exists():
-        return
-    ts = posts_ts.read_text()
-    pattern = rf"(slug:\s*'{re.escape(slug)}',(?:(?!\n  \{{)[\s\S])*?coverImage:\s*)'[^']*'"
-    new_ts, count = re.subn(pattern, rf"\g<1>'{url}'", ts, count=1)
-    if count:
-        posts_ts.write_text(new_ts)
-        print(f"[posts.ts] 更新 slug={slug} 的 coverImage")
-    else:
-        print(f"[posts.ts] 未找到 slug={slug}, 请手动更新")
 
 
 # --------------------------------------------------------------------------- #

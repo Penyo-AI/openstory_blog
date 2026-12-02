@@ -21,6 +21,7 @@ faq:
     answer: "Request a 100% transparent background (alpha PNG) in your prompt and place the file over a dark node in Plot Party Canvas to confirm there is no baked-in checkerboard or white halo. Also check it over a light background and confirm the file contains an alpha channel."
   - question: "How do I animate a GPT Image 2.5 character turnaround sheet into a video?"
     answer: "Send your four-angle sheet with one click into MiniMax H3 for 11-language lip-synced dialogue or Seedance 2.5 for 30-second 1080p continuous motion. Reuse the approved face, wardrobe and prop references throughout the episode."
+coverImage: "/blog/images/blog/gpt-image-2-5-flare-vs-sunburst-character-sheet-guide.webp"
 ---
 
 ## What Is GPT Image 2.5, and Why Do Flare and Sunburst Matter?

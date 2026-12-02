@@ -21,6 +21,7 @@ faq:
     answer: "Use Happy Horse for energetic commercial motion, stylized characters, pets and product shots where prompt adherence and synchronized sound matter more than conversational editing. Alibaba's Happy Horse 1.0 reached the top of the Artificial Analysis video arena in April 2026, and version 1.1 followed in June."
   - question: "How do I keep one character consistent across all three models?"
     answer: "Build one approved character sheet and one set of location plates, then send the same files to every model. For photorealistic recurring human leads, Seedance 2.5 and MiniMax H3 inside Plot Party give you the largest reference budgets and keep the cast in one project."
+coverImage: "/blog/images/blog/gemini-omni-flash-vs-veo-3-1-vs-happy-horse-ai-video.webp"
 ---
 
 ## Why Google Now Has Two Video Lines

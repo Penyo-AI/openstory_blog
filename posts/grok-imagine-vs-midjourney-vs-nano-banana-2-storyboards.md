@@ -21,6 +21,7 @@ faq:
     answer: "No. Grok Imagine and Midjourney both run in the Plot Party browser workspace and API, alongside Nano Banana 2 and GPT Image 2.5, and use the same Plot Points balance. Approved frames go straight to a video model."
   - question: "How do I move storyboard frames into video?"
     answer: "Approve each storyboard frame at full resolution, then use it as the start frame or a reference in Seedance 2.5 or MiniMax H3 on Plot Party Generate. Keep the character sheet attached so the face stays consistent through the motion."
+coverImage: "/blog/images/blog/grok-imagine-vs-midjourney-vs-nano-banana-2-storyboards.webp"
 ---
 
 ## Three Image Models, Three Stages of Visual Development

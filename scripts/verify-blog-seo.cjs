@@ -22,6 +22,8 @@ const plainText = html => decodeHTML(html.replace(/<!--[\s\S]*?-->/g, '').replac
 async function main() {
   const hub = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
   for (const slug of slugs) assert(hub.includes(`href="/blog/${slug}"`), `Hub includes ${slug}`);
+  const coverBySlug = new Map([...hub.matchAll(/<a class="blog-card__image-link" href="\/blog\/([^"/]+)"[^>]*><img src="([^"]+)"/g)]
+    .map(([, slug, src]) => [slug, new URL(src, 'https://plotparty.ai').href]));
   for (const filename of ['index', ...slugs]) {
     const html = fs.readFileSync(path.join(dist, `${filename}.html`), 'utf8');
     const header = html.match(/<header[\s\S]*?<\/header>/)?.[0] || '';
@@ -56,7 +58,15 @@ async function main() {
     assert(!html.includes('src=""'), `${slug}: no empty image sources`);
     for (const model of models) assert(html.includes(`href="https://plotparty.ai${model}"`), `${slug}: model ${model}`);
     const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
-    assert(schemas.some(s => s['@graph']?.some(n => n['@type'] === 'BlogPosting')), `${slug}: article structured data`);
+    const posting = schemas.flatMap(s => s['@graph'] || []).find(n => n['@type'] === 'BlogPosting');
+    assert(posting, `${slug}: article structured data`);
+    const hero = html.match(/<img class="blog-post-cover-image" src="([^"]+)"/)?.[1];
+    assert(hero, `${slug}: article hero cover`);
+    const cover = new URL(hero, 'https://plotparty.ai').href;
+    assert.equal(coverBySlug.get(slug), cover, `${slug}: listing thumbnail matches article cover`);
+    assert.equal(html.match(/<meta property="og:image" content="([^"]+)"/)?.[1], cover, `${slug}: Open Graph image`);
+    assert.equal(html.match(/<meta name="twitter:image" content="([^"]+)"/)?.[1], cover, `${slug}: Twitter share image`);
+    assert.deepEqual(posting.image, [cover], `${slug}: structured cover image`);
     if (rewrittenSlugs.includes(slug)) {
       const graph = schemas.flatMap(schema => schema['@graph'] || [schema]);
       const article = graph.find(node => node['@type'] === 'BlogPosting');

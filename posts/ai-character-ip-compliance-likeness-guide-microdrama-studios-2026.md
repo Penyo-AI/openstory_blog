@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["Industry", "Workflow", "AI Drama"]
 keywords: ["ai character ip checker", "ai actor likeness compliance", "microdrama copyright clearance", "sag-aftra synthetic performers 2026", "consistent character casting", "celebrity lookalike ai video"]
-coverImage: ""
+coverImage: "/blog/images/blog/ai-character-ip-compliance-likeness-guide-microdrama-studios-2026.webp"
 layout: blog-post
 titleTemplate: false
 outline: deep

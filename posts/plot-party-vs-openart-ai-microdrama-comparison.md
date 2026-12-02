@@ -21,6 +21,7 @@ faq:
     answer: "Yes. The novel-to-video workflow helps turn chapters into a script and visual production plan. Review the adaptation, confirm your rights to the material, and approve the cast and storyboard before generating the episode."
   - question: "Does Plot Party offer enterprise or API workflows?"
     answer: "Plot Party provides enterprise IP solutions, API documentation and an MCP workflow. Discuss your catalog, delivery requirements, access needs and production volume with the team to establish the appropriate scope."
+coverImage: "/blog/images/blog/plot-party-vs-openart-ai-microdrama-comparison.webp"
 ---
 
 Creators looking for an OpenArt alternative usually want to solve a production problem: turning an appealing character into a recurring lead across a vertical series. **[Plot Party AI Microdrama Generator](https://plotparty.ai/tools/ai-microdrama-generator)** starts from that story workflow, connecting scripts, cast references, storyboards and episode production. The useful comparison with OpenArt is how each workspace handles the next revision and the next episode.

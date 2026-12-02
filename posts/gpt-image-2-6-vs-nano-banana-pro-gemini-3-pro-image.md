@@ -21,6 +21,7 @@ faq:
     answer: "GPT Image 2.5 exports alpha-channel PNG and WebP cutouts, which suits props and characters that will sit over video or a template. Nano Banana Pro and Nano Banana 2 produce opaque frames."
   - question: "How do I send these images into a video model?"
     answer: "Approve the character sheet, prop cutouts and location plates first, then attach them as references in Seedance 2.5 or MiniMax H3 inside Plot Party. Keep one clean front view of each character alongside the full turnaround so the video model has an unambiguous face reference."
+coverImage: "/blog/images/blog/gpt-image-2-6-vs-nano-banana-pro-gemini-3-pro-image.webp"
 ---
 
 ## Two Image Families, Two Different Jobs

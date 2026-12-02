@@ -8,7 +8,7 @@ author: "Sophia Xing"
 readingTime: 10
 tags: ["Comparison", "AI Drama", "Creators"]
 keywords: ["ai vertical drama maker", "plot party vs character app", "plot party vs mootion", "plot party vs agent-media", "vertical drama ads ai", "ai microdrama maker comparison"]
-coverImage: ""
+coverImage: "/blog/images/blog/plot-party-vs-character-app-mootion-agent-media-vertical-drama.webp"
 layout: blog-post
 titleTemplate: false
 outline: deep
