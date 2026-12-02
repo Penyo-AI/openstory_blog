@@ -83,7 +83,7 @@ if (header) {
       <details v-for="group in groups" :key="group.label" class="nav-group" @toggle="toggleGroup">
         <summary>{{ group.label }}<span aria-hidden="true">⌄</span></summary>
         <div class="mega-panel">
-          <section v-for="column in group.columns" :key="column.label"><h2>{{ column.label }}</h2>
+          <section v-for="column in group.columns" :key="column.label"><div class="mega-panel__label">{{ column.label }}</div>
             <a v-for="link in column.links" :key="link.href" :href="link.href" @click="closeMenus">{{ link.label }}<span v-if="link.badge" class="badge">{{ link.badge === 'hot' ? 'Hot' : 'New' }}</span></a>
           </section>
         </div>
@@ -105,7 +105,7 @@ if (header) {
 .nav-group summary::-webkit-details-marker { display: none; }
 .mega-panel { position: absolute; top: calc(100% - 8px); left: 50%; transform: translateX(-50%); display: flex; gap: 40px; width: max-content; max-width: calc(100vw - 48px); max-height: 75vh; overflow-y: auto; padding: 28px; background: #fff; border: 1px solid #e4e4e7; border-radius: 16px; box-shadow: 0 16px 40px #00000012; }
 .mega-panel section { min-width: 180px; }
-.mega-panel h2 { margin: 0 0 12px; padding: 0; border: 0; color: #71717a; font-size: 12px; font-weight: 500; }
+.mega-panel__label { margin: 0 0 12px; padding: 0; border: 0; color: #71717a; font-size: 12px; font-weight: 500; }
 .mega-panel a { display: block; padding: 9px 0; font-size: 14px; line-height: 1.5; }
 .mega-panel a:hover, .pricing:hover { color: #bd4511; }
 .pricing { font-size: 14px; font-weight: 500; }

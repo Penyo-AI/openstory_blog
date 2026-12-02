@@ -19,7 +19,7 @@ The Section 4 recommendations have been adapted to VitePress and the existing No
 ## Deployment and remaining dependencies
 
 1. Deploy the rebuilt blog service **and** the updated `nginx_server/nginx.prod.conf`. The `/blog` and `/blog/` proxy locations must reach the page service. Deploying only one side leaves either the redirects or destinations unavailable.
-2. The blog sitemap is served at `/blog/sitemap.xml` and lists only `/blog` URLs. `/page/sitemap.xml` (and `/page/blog/sitemap.xml`) return HTTP 301 to it, and `/page/seedance-2-5` returns HTTP 301 to `/seedance/2.5`. Legacy `/page/*` routes, including the `/page/news/*` issues, are no longer listed. The main site owns `sitemap-index.xml`; it must reference `https://plotparty.ai/blog/sitemap.xml` instead of `/page/sitemap.xml`.
+2. The blog sitemap is served at `/blog/sitemap.xml` and lists only `/blog` URLs. `/page/sitemap.xml` (and `/page/blog/sitemap.xml`) return HTTP 301 to it, and `/page/seedance-2-5` returns HTTP 301 to `/seedance/2.5`. Legacy `/page/*` routes are no longer listed; `/page/news/*` has its own sitemap (see Plot Party News below). The main site owns `sitemap-index.xml`; it must reference `https://plotparty.ai/blog/sitemap.xml` instead of `/page/sitemap.xml`.
 3. Request indexing for the launch articles after deployment. Google index status and rankings quoted by the PDF have not been independently verified here.
 4. Add reverse links from the main homepage and six model pages to the Studio launch guide; from `/midjourney` to its comparison article; from MCP/help/API pages to the MCP guide; and from `/ip` to the IP adaptation guide. Those source pages are maintained outside this repository.
 5. Supply the original self-hosted tutorial MP4/WebM, a poster and verified upload metadata to enable a native video player plus accurate VideoObject JSON-LD. No placeholder video URL or invented upload date has been added.
@@ -41,6 +41,19 @@ The pet courier template at `/templates/resident-evil-pet-raccoon-city` and `/to
 The live SeedVR 2 blog already rendered the shared five-entry navigation. All four local builds use `BlogPostLayout` and `MarketingHeader`; no separate header replacement or CDN purge was needed for this source change.
 
 These changes are local source changes; publishing the rebuilt blog service is a separate deployment step.
+
+## Plot Party News (`/page/news`)
+
+News is decoupled from the blog: its own sitemap, RSS feed, `<title>` suffix and JSON-LD.
+
+- **One data file.** Every issue lives in `.vitepress/theme/data/news.ts` (newest first). Issue pages (`news/[slug].md`), topic archives (`news/topic/[tag].md`), the index, the sitemap and the RSS feed are all generated from it. To publish, add one entry at the top and the banner under `public/images/news/`. Fields: `slug` (URL), `title` (SEO title for `<title>`/`<h1>`/headline), `editorialTitle` (magazine title for RSS/newsletter, shown as kicker when different), optional `emailSubject`, `description` (140–160 chars), `datePublished`/`dateModified` (ISO 8601 with timezone), `tags` (keys of `newsTopics`), optional `relatedLinks`. The build validates these.
+- **Sitemap** `/page/news/sitemap.xml` (index, issues, topic pages; `lastmod` from `dateModified`/`datePublished`), registered in the main site's `sitemap-index.xml`. Not listed in `/blog/sitemap.xml` or `sitemap-main.xml`.
+- **RSS 2.0** `/page/news/rss.xml`: item title from `emailSubject`/`editorialTitle`, canonical link/guid, RFC 822 `pubDate`, `description`, full issue HTML in `content:encoded`, banner as `enclosure` and `media:content`. Every News page links it with `rel="alternate"`.
+- **Meta.** Index `<title>` is `Plot Party News | AI Short Drama & Microdrama Weekly Brief`; issues and topics use `<title> | Plot Party News`. Issues output `og:type=article` and `NewsArticle` JSON-LD with `author` (Plot Party Editorial). Header mega-menu column labels are `<div>`, not `<h2>`.
+- **Issue footer.** Subscribe slot, Related Guides & Tools (`relatedLinks`, or the defaults in `news.ts`), Previous/Next issue, topic links. The subscribe slot is configured in `.vitepress/theme/data/site.ts` (`NEWSLETTER.embedUrl` for a Beehiiv embed, or `formAction` for a plain POST endpoint); it shows the RSS link only until one is set.
+- **Topic archives** `/page/news/topic/<tag>` with `CollectionPage` JSON-LD and unique titles; tags for the existing 20 issues were assigned by entity mentions in the issue text.
+
+Validate with `node scripts/verify-news-seo.cjs [origin]` after `npm run build`.
 
 ## Validation
 

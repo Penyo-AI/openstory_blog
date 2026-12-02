@@ -2,6 +2,7 @@ import fs from 'node:fs/promises'
 import path from 'node:path'
 import { transformWithEsbuild } from 'vite'
 import { defineConfig } from 'vitepress'
+import { applyNewsPageData, writeNewsFeeds } from './news-seo'
 
 const siteUrl = 'https://plotparty.ai'
 function canonicalUrl(relativePath: string): string {
@@ -9,8 +10,6 @@ function canonicalUrl(relativePath: string): string {
   if (slug === 'index') return `${siteUrl}/blog`
   // /page/seedance-2-5 now 301s to the main-site model page.
   if (slug === 'seedance-2-5') return `${siteUrl}/seedance/2.5`
-  if (slug === 'news') return `${siteUrl}/page/news`
-  if (slug.startsWith('news/')) return `${siteUrl}/page/${slug}`
   return `${siteUrl}/blog/${slug.replace(/^posts\//, '')}`
 }
 
@@ -31,6 +30,8 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#ffffff' }]
   ],
   transformPageData(pageData) {
+    // /page/news has its own titles, canonical URLs and JSON-LD (news-seo.ts).
+    if (applyNewsPageData(pageData)) return
     const fm = pageData.frontmatter
     const url = canonicalUrl(pageData.relativePath)
     const isPost = pageData.relativePath.startsWith('posts/') || fm.layout === 'blog-post'
@@ -124,6 +125,7 @@ export default defineConfig({
   },
   // Serve the analytics runtimes minified; the public/ sources stay readable.
   async buildEnd(siteConfig) {
+    await writeNewsFeeds(siteConfig.outDir)
     for (const name of ['blog-analytics.js', 'pp-analytics.js']) {
       const file = path.join(siteConfig.outDir, name)
       const source = await fs.readFile(file, 'utf8')

@@ -123,7 +123,9 @@ const server = http.createServer((request, response) => {
   const ext = path.extname(filePath);
   response.writeHead(200, {
     "Cache-Control": [".html", ".xml", ".txt"].includes(ext) ? "no-cache" : "public, max-age=31536000, immutable",
-    "Content-Type": contentTypes.get(ext) || "application/octet-stream",
+    "Content-Type": path.basename(filePath) === "rss.xml"
+      ? "application/rss+xml; charset=utf-8"
+      : contentTypes.get(ext) || "application/octet-stream",
   });
   fs.createReadStream(filePath).pipe(response);
 });
