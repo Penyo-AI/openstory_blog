@@ -22,6 +22,28 @@ export type BlogPostItem = {
 
 const postDetails: Omit<BlogPostItem, 'coverImage'>[] = [
   {
+    slug: "60-second-microdrama-prompts-shot-blueprints-seedance-kling-2026",
+    title: "60-Second Microdrama Prompts & 9:16 Shot Blueprints (2026): Seedance 2.5, Kling 4.0 & 3D Snowglobe Workflow",
+    description: "Copy 60-second 9:16 microdrama prompts using Seedance 2.5, Kling 4.0 @Frame1-@Frame3, and 3D Snowglobe reverse shots. Cut AI credit waste with 480p drafts.",
+    publishedAt: "2026-12-03",
+    author: "Sophia Xing",
+    role: "Founder, Plot Party",
+    tags: ["Workflows", "Prompts", "Models"],
+    readingTime: 8,
+    featured: false
+  },
+  {
+    slug: "microdrama-iap-drop-vs-93-percent-us-growth-ai-brand-localization-2026",
+    title: "Why Microdrama App IAP Revenue Dropped While US Users Grew 93%: 2026 AI Brand & Localization Economics",
+    description: "Sensor Tower reported 93% US user growth alongside falling in-app revenue. See how brand funding, localization, and AI production affect season budgets.",
+    publishedAt: "2026-12-03",
+    author: "Sophia Xing",
+    role: "Founder, Plot Party",
+    tags: ["Economics", "Brands", "Localization"],
+    readingTime: 7,
+    featured: false
+  },
+  {
     slug: 'ai-microdrama-pricing-comparison-2026',
     title: 'AI Microdrama Pricing Compared (2026): 16 Studios, 3 Billing Models & Real Episode Cost',
     description: 'Compare 2026 pricing across 16 AI microdrama, storyboard, and video platforms: hybrid credits vs per-second plans vs draft-then-4K mastering cost per episode.',
