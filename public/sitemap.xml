@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plotparty.ai/blog</loc>
-    <lastmod>2026-12-03T03:26:27.768Z</lastmod>
+    <lastmod>2026-12-04T02:12:41.893Z</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/fix-multi-scene-character-drift-ghosted-actors-ai-vertical-dramas-2026</loc>
+    <lastmod>2026-12-04T02:12:39.636Z</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/top-microdrama-apps-2026-downloads-revenue-market-share</loc>
+    <lastmod>2026-12-04T02:12:39.634Z</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://plotparty.ai/blog/60-second-microdrama-prompts-shot-blueprints-seedance-kling-2026</loc>

@@ -22,6 +22,28 @@ export type BlogPostItem = {
 
 const postDetails: Omit<BlogPostItem, 'coverImage'>[] = [
   {
+    slug: "top-microdrama-apps-2026-downloads-revenue-market-share",
+    title: "Top Microdrama Apps in 2026 by Volume, Downloads & Revenue: FreeReels, NetShort, ReelShort, DramaBox & PineDrama",
+    description: "Compare reported H1 2026 microdrama app downloads, in-app purchase revenue and market share, with separate sources for each measure.",
+    publishedAt: "2026-12-04",
+    author: "Sophia Xing",
+    role: "Founder, Plot Party",
+    tags: ["Industry", "Market Data", "Economics"],
+    readingTime: 8,
+    featured: false
+  },
+  {
+    slug: "fix-multi-scene-character-drift-ghosted-actors-ai-vertical-dramas-2026",
+    title: "How to Fix Multi-Scene Character Drift & \"Ghosted Actors\" in AI Vertical Dramas (2026 Workflow)",
+    description: "Fix multi-scene character drift & ghosted actors in 2026 AI vertical dramas using 3-view casting, IP checks, 3D Snowglobe 180° locks, Seedance 2.5 & Kling 4.0.",
+    publishedAt: "2026-12-04",
+    author: "Sophia Xing",
+    role: "Founder, Plot Party",
+    tags: ["Workflows", "Consistency", "3D Snowglobe"],
+    readingTime: 7,
+    featured: false
+  },
+  {
     slug: "60-second-microdrama-prompts-shot-blueprints-seedance-kling-2026",
     title: "60-Second Microdrama Prompts & 9:16 Shot Blueprints (2026): Seedance 2.5, Kling 4.0 & 3D Snowglobe Workflow",
     description: "Copy 60-second 9:16 microdrama prompts using Seedance 2.5, Kling 4.0 @Frame1-@Frame3, and 3D Snowglobe reverse shots. Cut AI credit waste with 480p drafts.",
