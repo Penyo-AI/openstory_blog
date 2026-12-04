@@ -1,7 +1,7 @@
 ---
 title: "How to Create an AI Microdrama: Step-by-Step Producer Guide"
-seoTitle: "How to Create an AI Micro Drama (2026 Guide) | Plot Party"
-description: "Learn how to create compelling AI-generated microdramas from scratch. Step-by-step guide covering story structure, AI video generation, character design, and publishing your first microdrama on Plot Party."
+seoTitle: "How to Make an AI Microdrama: 60-Ep Workflow | Plot Party"
+description: "Step-by-step 2026 workflow to produce 9:16 AI microdramas (micro dramas): script breakdown, 3-view casting, 3D Snowglobe sets, 4K rendering, and 40-lang dubbing."
 date: 2026-03-20
 lastUpdated: 2026-11-30
 author: "Sophia Xing"
@@ -126,6 +126,8 @@ Use this beat sheet as a starting point, then adjust it to your characters and a
 
 Give each beat a location, character reference and one camera instruction before generating shots. Start the draft in the [AI microdrama generator](https://plotparty.ai/tools/ai-microdrama-generator).
 
+
+**Produce it in Plot Party:** take a series from script to dubbed 9:16 episodes in [Plot Party AI Microdrama Studio](https://plotparty.ai/enterprise/ai-microdrama-studio), or chain 13 image and video models shot by shot on [Plot Party AI Video Canvas](https://plotparty.ai/tools/ai-video-canvas).
 
 ## FAQ
 

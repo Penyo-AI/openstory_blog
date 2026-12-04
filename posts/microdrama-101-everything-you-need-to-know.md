@@ -1,7 +1,7 @@
 ---
 title: "Microdrama 101: Complete Guide to the $20B Vertical Drama Market"
-seoTitle: "Microdrama 101 (2026): The $20B Vertical Drama Market"
-description: "The complete guide to the microdrama industry — market size, top platforms, revenue models, production costs, audience demographics, and how AI is transforming short-form drama creation."
+seoTitle: "What Is a Microdrama? Meaning, Apps & Guide | Plot Party"
+description: "Learn what a microdrama (micro drama) is in 2026: 9:16 vertical format, top apps, production budgets, and how to create 60-episode series in Plot Party Studio."
 date: 2026-03-22
 author: "Sophia Xing"
 readingTime: 12
@@ -166,6 +166,8 @@ Ready to be part of it? [Start creating on Plot Party →](https://plotparty.ai/
 For a hands-on walkthrough, check our [guide to creating a drama episode](./creating-drama-episode-plot-party-tutorial.md), or explore what [AI video tools are available](./ai-video-generation-tools-2026-comparison.md) to power your productions.
 
 *Sources: Omdia, Deloitte, Variety, Deadline, Sensor Tower, MPA/Ampere Analysis, World Screen, Hollywood Reporter.*
+
+**Produce it in Plot Party:** take a series from script to dubbed 9:16 episodes in [Plot Party AI Microdrama Studio](https://plotparty.ai/enterprise/ai-microdrama-studio), or chain 13 image and video models shot by shot on [Plot Party AI Video Canvas](https://plotparty.ai/tools/ai-video-canvas).
 
 ## FAQ
 

@@ -10,6 +10,7 @@ import BlogPostHeader from './components/BlogPostHeader.vue'
 import BlogPostFooter from './components/BlogPostFooter.vue'
 import PlotPartyCta from './components/PlotPartyCta.vue'
 import BlogTrackingConsent from './components/BlogTrackingConsent.vue'
+import StudioCanvasBanner from './components/StudioCanvasBanner.vue'
 import './custom.css'
 
 const theme: Theme = {
@@ -31,6 +32,8 @@ const theme: Theme = {
     app.component('PlotPartyCta', PlotPartyCta)
     app.component('InlineStudioCallout', InlineStudioCallout)
     app.component('BlogFaq', BlogFaq)
+    // Injected before each post's first H2 by the markdown-it rule in config.mts
+    app.component('StudioCanvasBanner', StudioCanvasBanner)
   }
 }
 

@@ -19,7 +19,21 @@ export default defineConfig({
   base: '/blog/',
   rewrites: { 'posts/:slug.md': ':slug.md' },
   mpa: true,
-  markdown: { headers: { level: [2] } },
+  markdown: {
+    headers: { level: [2] },
+    // SEO 12/04: Studio & Canvas banner right under each post's intro, before the first H2
+    // (BlogPostLayout renders it again under the article).
+    config(md) {
+      md.core.ruler.push('studio-canvas-banner', (state) => {
+        if (state.env.frontmatter?.layout !== 'blog-post') return
+        const index = state.tokens.findIndex((token) => token.type === 'heading_open' && token.tag === 'h2')
+        if (index < 0) return
+        const banner = new state.Token('html_block', '', 0)
+        banner.content = '<StudioCanvasBanner />\n'
+        state.tokens.splice(index, 0, banner)
+      })
+    }
+  },
   cleanUrls: true,
   vite: {
     server: { allowedHosts: ['plotparty.ai', 'app.plotparty.ai'] },

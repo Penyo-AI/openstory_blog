@@ -6,6 +6,7 @@ import MarketingFooter from './MarketingFooter.vue'
 import BlogPostHeader from './BlogPostHeader.vue'
 import BlogPostFooter from './BlogPostFooter.vue'
 import BlogToModelsInternalLinkBlock from './BlogToModelsInternalLinkBlock.vue'
+import StudioCanvasBanner from './StudioCanvasBanner.vue'
 const { page } = useData()
 const headings = computed(() => page.value.headers || [])
 </script>
@@ -25,6 +26,7 @@ const headings = computed(() => page.value.headers || [])
         </nav>
         <article id="article" class="vp-doc producer-article" tabindex="-1">
           <Content />
+          <StudioCanvasBanner />
           <BlogToModelsInternalLinkBlock />
         </article>
         <aside class="producer-tools" aria-label="Create in Plot Party Studio">
