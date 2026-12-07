@@ -97,6 +97,78 @@ export const defaultNewsRelatedLinks: NewsLink[] = [
 
 export const newsIssues: NewsIssue[] = [
   {
+    slug: "bbc-vertical-drama-overseas-microdrama-market-2026-w49",
+    title: "BBC Reworks TV Archives for Vertical Drama as the Overseas Market Nears $10B",
+    editorialTitle: "Mining the Vault",
+    description: "BBC Studios plans vertical cuts of EastEnders and Silent Witness, Shortee launches, and DataEye estimates a nearly $10 billion overseas microdrama market.",
+    datePublished: "2026-12-08T01:19:00+08:00",
+    week: "Week of November 30 – December 6, 2026",
+    banner: "/blog/images/news/mining-the-vault-banner-2026-w49.webp",
+    bannerAlt: "Mining the Vault — Plot Party Weekly, Nov 30–Dec 6, 2026. A silhouetted figure stands before a shaft of light in a rock vault.",
+    deck: "DataEye estimates the overseas microdrama market at nearly $10 billion, with AI-made dramas accounting for most of it. Yet some of the week’s biggest moves hinged on what companies already had: TV archives, established drama talent, or a way to bring viewers back.",
+    summary: "BBC Studios looks to its TV archives, public broadcasters commission a vertical thriller, and Shortee courts viewers with free episodes and arcade games.",
+    signals: [
+      "BBC Studios and RoseBerry will recut EastEnders and Silent Witness into vertical series from footage they already shot, using AI to reframe it for mobile.",
+      "ZDF, the BBC and BBC Studios put a BAFTA-winning director on a 31-part scripted microdrama thriller, Chef’s Kiss.",
+      "Shortee launched in the US as a free, ad-and-games microdrama app that lets filmmakers keep their IP and earn up to 70% of attributable net revenue, according to the company.",
+      "China’s NRTA told platforms to throttle formula genres, limit their presence on trending lists, and stop algorithms from favoring them.",
+      "DataEye estimates the 2026 overseas microdrama market at nearly $10 billion, with AI-made dramas accounting for about 70% of the total. DramaBox says margins haven’t improved."
+    ],
+    quickReads: [],
+    stories: [
+      {
+        date: "Dec 4, 2026",
+        title: "BBC Studios and RoseBerry will recut EastEnders and Silent Witness into vertical drama",
+        body: "BBC Studios’ digital-first label Pocket Screen Studios is partnering with vertical studio RoseBerry Media to turn existing EastEnders and Silent Witness storylines into smartphone-native series. The work reuses footage the shows already shot; RoseBerry’s in-house tool, RedSnapper, helps editors surface relevant scenes and reframe them for a vertical screen. The series debut in 2027 on epis, RoseBerry’s vertical streaming service, with wider distribution to follow. No episode counts or financial terms were disclosed.",
+        why: "Broadcasters can turn existing storylines into new vertical series without filming them from scratch.",
+        source: "The Hollywood Reporter",
+        sourceTitle: "‘EastEnders,’ ‘Silent Witness’ Stories to Get Vertical Drama Treatment From BBC Studios, RoseBerry",
+        href: "https://www.hollywoodreporter.com/tv/tv-news/eastenders-silent-witness-stories-vertical-drama-versions-1236768552/"
+      },
+      {
+        date: "Nov 30, 2026",
+        title: "ZDF, the BBC and BBC Studios back a prestige microdrama thriller",
+        body: "Chef’s Kiss, a thriller of 31 episodes running about two minutes each, pairs public broadcasters with scripted-TV craft: BAFTA-winning director Ruth Pickett, writer Judith King, and producer Witchery Pictures working with BBC Studios. It follows two private chefs at a country-house dinner that turns into a murder mystery. The series lands in 2027 on ZDF’s platform in Germany and BBC iPlayer in the UK, with BBC Studios handling global sales.",
+        why: "Public broadcasters are treating vertical as a home for original, commissioned storytelling with name directors — a premium lane that sits apart from the volume apps.",
+        source: "Señalnews",
+        sourceTitle: "ZDF, BBC, and BBC Studios Joined Forces on a Microdrama Thriller",
+        href: "https://senalnews.com/en/content/zdf-bbc-and-bbc-studios-joined-forces-on-a-microdrama-thriller"
+      },
+      {
+        date: "Dec 3, 2026",
+        title: "A former DramaBox executive launches Shortee — free, and built around games",
+        body: "Nelson Moses Lassiter, previously at Netflix, Tubi and DramaBox, launched Shortee, a free, ad-supported microdrama app for iOS and Android, out of Los Angeles. It opened with about 40 series and more than 30 games; viewers unlock chapters by watching short ads or spending tokens earned in arcade games, with an ad-free subscription also on offer. Independent filmmakers keep ownership of their IP and, the company says, can earn up to 70% of attributable net revenue. Funding was not disclosed.",
+        why: "The pitch competes on access and on talent — a no-paywall front door plus creator IP ownership — aimed squarely at the acquisition and retention problem the category keeps running into.",
+        source: "C21Media",
+        sourceTitle: "Ex-DramaBox exec launches free microdrama and gaming app Shortee",
+        href: "https://c21media.net/news/ex-dramabox-exec-launches-free-microdrama-and-gaming-app-shortee"
+      },
+      {
+        date: "Dec 1–3, 2026",
+        title: "China’s regulator moves to limit repetitive microdramas",
+        body: "The South China Morning Post reported that the National Radio and Television Administration told platforms to scale back the most repetitive genres — CEO romances, time-travel plots, underdog-comeback arcs — cap how many appear on trending lists, and stop recommendation and search systems from giving them preferential treatment, part of a wider move against vulgar content and engagement-maximizing design. One leading platform, Hongguo, said it removed more than 10,000 AI-generated and live-action titles in October alone.",
+        why: "The rules could make it harder for repetitive, low-cost series to reach viewers through recommendations.",
+        source: "South China Morning Post",
+        sourceTitle: "China tells platforms to rein in vulgar and repetitive microdramas, algorithmic addiction",
+        href: "https://www.scmp.com/economy/china-economy/article/3376556/china-tells-platforms-rein-vulgar-and-repetitive-microdramas-algorithmic-addiction"
+      },
+      {
+        date: "Dec 5–6, 2026",
+        title: "The overseas market nears $10 billion — mostly AI, margins still flat",
+        body: "DataEye estimates the overseas microdrama market reached nearly $10 billion in 2026, up from about $4 billion a year earlier, with roughly $7 billion — about 70% — coming from AI-made short dramas. The scale hasn’t made the money easier: DramaBox’s business head, Wu Kelei, says margins haven’t improved, because AI has lowered the barrier to making content and pushed supply up by dozens of times year over year. DataEye pegs user-acquisition ad spend at 60% to 80% of revenue.",
+        why: "More titles don’t guarantee better margins. DataEye’s ad-spend estimate underlines why finding and keeping viewers still matters.",
+        source: "Yicai (第一财经)",
+        sourceTitle: "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
+        href: "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml"
+      }
+    ],
+    sources: "The Hollywood Reporter · Señalnews · C21Media · South China Morning Post · Yicai (第一财经).",
+    tags: [
+      "dramabox",
+      "market-data"
+    ]
+  },
+  {
     slug: 'the-receipts-came-in',
     title: 'The Receipts Came In',
     editorialTitle: 'The Receipts Came In',
