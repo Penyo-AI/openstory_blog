@@ -21,6 +21,8 @@ export type BlogPostItem = {
 }
 
 const postDetails: Omit<BlogPostItem, 'coverImage'>[] = [
+  {"slug": "best-ai-video-canvas-tools-2026-plot-party-vs-krea-weavy-comfyui", "title": "Best AI Video Canvas Tools (2026): Plot Party vs Krea vs Weavy vs ComfyUI", "description": "Compare the best node-based AI video canvas tools in 2026: Plot Party AI Video Canvas vs Krea, Weavy, and ComfyUI for multi-model routing & character lock.", "publishedAt": "2026-12-07", "author": "Sophia Xing", "role": "Founder, Plot Party", "tags": ["Comparison", "Workflows", "AI Video Canvas"], "readingTime": 6, "featured": false},
+  {"slug": "plot-party-review-2026-ai-microdrama-studio-video-canvas", "title": "Plot Party Review 2026: AI Microdrama Studio & Node Canvas Tested", "description": "Honest Plot Party review (2026): we tested Drama Studio, AI Video Canvas, 13 models (Seedance 2.5, Kling 4.0), character consistency, pricing & pros/cons.", "publishedAt": "2026-12-07", "author": "Sophia Xing", "role": "Founder, Plot Party", "tags": ["Reviews", "AI Drama", "AI Video Canvas"], "readingTime": 6, "featured": false},
   {
     slug: "top-microdrama-apps-2026-downloads-revenue-market-share",
     title: "Top Microdrama Apps in 2026 by Volume, Downloads & Revenue: FreeReels, NetShort, ReelShort, DramaBox & PineDrama",

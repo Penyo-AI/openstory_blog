@@ -5,7 +5,7 @@ import { appUrl } from '../data/site'
 import BlogCard from './BlogCard.vue'
 import MarketingFooter from './MarketingFooter.vue'
 
-const POST_LIMIT = 50
+const POST_LIMIT = 52
 const activeTag = ref('All')
 const tags = computed(() => ['All', ...new Set(blogPosts.flatMap((post) => post.tags))])
 const filteredPosts = computed(() => {
