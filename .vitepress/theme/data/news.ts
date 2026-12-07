@@ -100,14 +100,14 @@ export const defaultNewsRelatedLinks: NewsLink[] = [
 export const newsIssues: NewsIssue[] = [
   {
     slug: "bbc-vertical-drama-overseas-microdrama-market-2026-w49",
-    title: "Mining the Vault",
+    title: "The Library Earns Its Keep",
     showHeadline: true,
-    editorialTitle: "Mining the Vault",
+    editorialTitle: "The Library Earns Its Keep",
     description: "BBC Studios plans vertical cuts of EastEnders and Silent Witness, Shortee launches, and DataEye estimates a nearly $10 billion overseas microdrama market.",
     datePublished: "2026-12-08T01:19:00+08:00",
     week: "Week of November 30 – December 6, 2026",
-    banner: "/blog/images/news/mining-the-vault-banner-2026-w49.webp",
-    bannerAlt: "Mining the Vault — Plot Party Weekly, Nov 30–Dec 6, 2026. A silhouetted figure stands before a shaft of light in a rock vault.",
+    banner: "/blog/images/news/the-library-earns-its-keep-banner-2026-w49.webp",
+    bannerAlt: "The Library Earns Its Keep — Plot Party Weekly, Nov 30–Dec 6, 2026. A silhouetted figure stands in a warehouse aisle lined with shelves, lit from behind by warm sunlight.",
     deck: "DataEye estimates the overseas microdrama market at nearly $10 billion, with AI-made dramas accounting for most of it. Yet some of the week’s biggest moves hinged on what companies already had: TV archives, established drama talent, or a way to bring viewers back.",
     summary: "BBC Studios looks to its TV archives, public broadcasters commission a vertical thriller, and Shortee courts viewers with free episodes and arcade games.",
     signals: [
