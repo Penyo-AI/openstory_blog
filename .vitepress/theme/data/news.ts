@@ -8,7 +8,8 @@
 // - slug: URL path, /page/news/<slug>. Keyword-rich for new issues
 //   (e.g. us-short-drama-revenue-20b-microdrama-market-2026-w48). Never change a
 //   published slug unless a 301 is added to server.cjs.
-// - title: SEO title, used for <title>, <h1> and the JSON-LD headline.
+// - title: issue headline, used for <title>, <h1> and the JSON-LD headline.
+// - showHeadline: display the H1 even when the banner repeats it.
 // - editorialTitle: magazine-style name, used as the RSS/newsletter subject and
 //   shown as the kicker above the H1 when it differs from `title`.
 //   emailSubject optionally overrides it for the RSS item title only.
@@ -39,6 +40,7 @@ export interface NewsLink {
 export interface NewsIssue {
   slug: string
   title: string
+  showHeadline?: boolean
   editorialTitle: string
   emailSubject?: string
   description: string
@@ -98,7 +100,8 @@ export const defaultNewsRelatedLinks: NewsLink[] = [
 export const newsIssues: NewsIssue[] = [
   {
     slug: "bbc-vertical-drama-overseas-microdrama-market-2026-w49",
-    title: "BBC Reworks TV Archives for Vertical Drama as the Overseas Market Nears $10B",
+    title: "Mining the Vault",
+    showHeadline: true,
     editorialTitle: "Mining the Vault",
     description: "BBC Studios plans vertical cuts of EastEnders and Silent Witness, Shortee launches, and DataEye estimates a nearly $10 billion overseas microdrama market.",
     datePublished: "2026-12-08T01:19:00+08:00",

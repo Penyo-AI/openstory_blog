@@ -77,7 +77,9 @@ async function main() {
       const article = schemas(html).find(s => s['@type'] === 'NewsArticle');
       assert(article, `${file}: NewsArticle JSON-LD`);
       assert(article.author?.name, `${file}: NewsArticle author`);
-      assert.equal(`${article.headline} | Plot Party News`, title.replace(/&amp;/g, '&'), `${file}: headline matches SEO title`);
+      const week = html.match(/<p class="news-hero__date">([^<]*)<\/p>/)?.[1];
+      const unqualifiedTitle = title.replace(` — ${week} | Plot Party News`, ' | Plot Party News');
+      assert.equal(`${article.headline} | Plot Party News`, unqualifiedTitle.replace(/&amp;/g, '&'), `${file}: headline matches SEO title`);
       assert(ISO_TZ.test(article.datePublished) && ISO_TZ.test(article.dateModified), `${file}: ISO 8601 dates with timezone`);
       // 5. Footer modules.
       assert(html.includes('class="news-subscribe"'), `${file}: subscribe slot`);

@@ -25,7 +25,7 @@ const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTi
       <div class="news-hero__masthead">
         <p class="news-hero__eyebrow">{{ hasSeoTitle ? issue.editorialTitle : 'Plot Party Dispatch' }}</p>
         <p class="news-hero__date">{{ issue.week }}</p>
-        <h1 :class="hasSeoTitle ? 'news-hero__headline' : 'news-hero__title'">{{ issue.title }}</h1>
+        <h1 :class="hasSeoTitle || issue.showHeadline ? 'news-hero__headline' : 'news-hero__title'">{{ issue.title }}</h1>
         <figure class="news-hero__banner">
           <img :src="issue.banner" :alt="issue.bannerAlt">
         </figure>

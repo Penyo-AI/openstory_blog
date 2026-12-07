@@ -93,7 +93,12 @@ export function applyNewsPageData(pageData: PageData): boolean {
     url = newsIssueUrl(slug)
     image = absolute(issue.banner)
     ogType = 'article'
-    pageData.titleTemplate = ':title | Plot Party News'
+    // Keep repeated headlines distinct in browser tabs without renaming older issues.
+    const repeatsOlderHeadline = newsIssues.some(other =>
+      other.title === issue.title && Date.parse(other.datePublished) < Date.parse(issue.datePublished))
+    pageData.titleTemplate = repeatsOlderHeadline
+      ? `:title — ${issue.week} | Plot Party News`
+      : ':title | Plot Party News'
     head.push(['meta', { property: 'article:published_time', content: issue.datePublished }])
     head.push(['meta', { property: 'article:modified_time', content: modifiedAt(issue) }])
     head.push(['meta', { property: 'article:author', content: NEWS_AUTHOR }])
