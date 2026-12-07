@@ -42,7 +42,7 @@ Runway MCP, Higgsfield MCP and Plot Party MCP offer remote access to media gener
 
 ## Quick Profiles: Four Agentic Microdrama Workflows
 
-### 1. Plot Party Studio & Remote MCP (https://plotparty.ai/mcp)
+### 1. Plot Party Studio & Remote MCP (`https://plotparty.ai/mcp`)
 
 [Plot Party’s AI microdrama studio](https://plotparty.ai/enterprise/ai-microdrama-studio) combines an episodic file tree with an optional remote connector. The [Plot Party MCP guide](https://plotparty.ai/guide/mcp) explains how to connect and use the model catalog, reference uploads and generation tools. Keep the show’s recurring cast, sets and shot approvals in Studio; use the connector when it helps generate or revise a particular asset.
 
@@ -117,7 +117,7 @@ Plot Party’s [Character IP Checker](https://plotparty.ai/tools/ai-character-ip
 
 - [Pine Drama Studio](https://github.com/PineComputer/pine-drama-studio) — Source code, setup and approval workflow.
 
-- [Plot Party MCP Guide](https://plotparty.ai/guide/mcp) & [AI Microdrama Studio](https://plotparty.ai/enterprise/ai-microdrama-studio) — Zero-install remote MCP endpoint (https://plotparty.ai/mcp) and 13-model episodic studio.
+- [Plot Party MCP Guide](https://plotparty.ai/guide/mcp) & [AI Microdrama Studio](https://plotparty.ai/enterprise/ai-microdrama-studio) — Zero-install remote MCP endpoint (`https://plotparty.ai/mcp`) and 13-model episodic studio.
 
 - [Plot Party vs. Higgsfield Alternatives](https://plotparty.ai/alternatives/higgsfield) — Detailed feature breakdown for serialized vertical drama teams.
 

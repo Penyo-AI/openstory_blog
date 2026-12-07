@@ -110,7 +110,7 @@ First-Frame vs. Tri-Keyframe Blocking (@Frame1–@Frame3): Use Kling 4.0 Flash (
 
 ### Step 5: Promote Locked Cuts to 4K Master, 11-Lang Lip-Sync & 40-Lang Dubbing
 
-Once draft edits pass creative review, promote only approved shots to Seedance 2.5 4K Master (or upscale via [SeedVR 2](https://plotparty.ai/seedvr/2)). For close-up emotional monologues requiring crisp mouth articulation, route shots to [MiniMax H3](https://plotparty.ai/minimax/h3) (supporting 11-language lip-sync), or use [Veo 3.1](https://plotparty.ai/veo/3.1) for atmospheric establishing beats—all inside one unified 13-model balance (/home?tab=studio) or via remote MCP (https://plotparty.ai/mcp, [MCP Guide](https://plotparty.ai/guide/mcp)).
+Once draft edits pass creative review, promote only approved shots to Seedance 2.5 4K Master (or upscale via [SeedVR 2](https://plotparty.ai/seedvr/2)). For close-up emotional monologues requiring crisp mouth articulation, route shots to [MiniMax H3](https://plotparty.ai/minimax/h3) (supporting 11-language lip-sync), or use [Veo 3.1](https://plotparty.ai/veo/3.1) for atmospheric establishing beats—all inside one unified 13-model balance (/home?tab=studio) or via remote MCP (`https://plotparty.ai/mcp`, [MCP Guide](https://plotparty.ai/guide/mcp)).
 
 Finally, batch-localize mastered episodes across 40 languages using [AI Subtitles & Dubbing](https://plotparty.ai/tools/ai-subtitles-and-dubbing) while preserving your original BGM and SFX stems. A separate [illustrative budget scenario](https://plotparty.ai/blog/microdrama-production-cost-traditional-vs-ai-2026) estimates $31,440 in-house, $78,600 outsourced, and $234,000 for live action. That estimate covers 60 90-second episodes with an English master and two dubs, not 40 languages.
 

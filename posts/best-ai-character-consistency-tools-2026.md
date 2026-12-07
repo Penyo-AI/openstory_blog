@@ -1,6 +1,6 @@
 ---
 title: "Best AI Character Consistency Tools 2026 (Video & Image Guide)"
-seoTitle: "7 Best AI Character Consistency Tools (2026) | Plot Party"
+seoTitle: "7 Best AI Character Consistency Tools (2026 Tested) | Plot Party"
 description: "Tested for 2026: compare 7 AI character consistency tools for multi-shot video—16:9 3-view turnaround sheets, Seedance 2.5 50-ref, Kling 4.0, and Soul ID."
 date: 2026-07-23
 author: "Sophia Xing"

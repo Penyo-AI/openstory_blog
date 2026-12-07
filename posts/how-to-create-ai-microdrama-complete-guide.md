@@ -1,6 +1,6 @@
 ---
 title: "How to Create an AI Microdrama: Step-by-Step Producer Guide"
-seoTitle: "How to Make an AI Microdrama: 60-Ep Workflow | Plot Party"
+seoTitle: "How to Create an AI Microdrama (2026 Step-by-Step) | Plot Party"
 description: "Step-by-step 2026 workflow to produce 9:16 AI microdramas (micro dramas): script breakdown, 3-view casting, 3D Snowglobe sets, 4K rendering, and 40-lang dubbing."
 date: 2026-03-20
 lastUpdated: 2026-11-30

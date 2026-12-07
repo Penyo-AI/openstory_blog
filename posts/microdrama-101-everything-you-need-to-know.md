@@ -1,6 +1,6 @@
 ---
 title: "Microdrama 101: Complete Guide to the $20B Vertical Drama Market"
-seoTitle: "What Is a Microdrama? Meaning, Apps & Guide | Plot Party"
+seoTitle: "What Is a Microdrama? 2026 Guide, Cost & Format | Plot Party"
 description: "Learn what a microdrama (micro drama) is in 2026: 9:16 vertical format, top apps, production budgets, and how to create 60-episode series in Plot Party Studio."
 date: 2026-03-22
 author: "Sophia Xing"

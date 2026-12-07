@@ -101,7 +101,7 @@ For platforms testing an unproven series, compare production costs separately fr
 | --- | --- | --- | --- |
 | Total 60-Episode Budget | $234,000 | $78,600 | $31,440 (86.6% below live-action) |
 | Average Cost per 60s Episode | ~$3,900 / episode | ~$1,310 / episode | ~$524 / episode |
-| Multi-Model Routing | Physical crew & cameras | Fragmented tools | 13 frontier models (/home?tab=studio & https://plotparty.ai/mcp) |
+| Multi-Model Routing | Physical crew & cameras | Fragmented tools | 13 frontier models (/home?tab=studio & `https://plotparty.ai/mcp`) |
 | Draft-to-Master Cost Control | Costly reshoots | Vendor revision fees | 480p Draft & Kling 4.0 Flash -&gt; 4K Master |
 | Spatial 180° Continuity | Physical set rentals | Manual 2D inpainting | [3D Snowglobe](https://plotparty.ai/tools/ai-3d-world-generator) browser 3D sets |
 | Casting & IP Clearance | Talent residuals | Ad-hoc manual checks | 3-view 16:9 [AI Character Casting](https://plotparty.ai/tools/ai-character-casting) + [IP Checker](https://plotparty.ai/tools/ai-character-ip-checker) |
@@ -109,7 +109,7 @@ For platforms testing an unproven series, compare production costs separately fr
 
 ## How Plot Party Powers High-Volume 2026 Microdrama Catalogs
 
-[Plot Party](https://plotparty.ai/microdrama) (/home?tab=studio) unifies 13 frontier models and a zero-install remote MCP (https://plotparty.ai/mcp, [MCP Guide](https://plotparty.ai/guide/mcp)) for serialized production:
+[Plot Party](https://plotparty.ai/microdrama) (/home?tab=studio) unifies 13 frontier models and a zero-install remote MCP (`https://plotparty.ai/mcp`, [MCP Guide](https://plotparty.ai/guide/mcp)) for serialized production:
 
 Multi-Model Scene Routing: Use [Seedance 2.5 4K](https://plotparty.ai/seedance/2.5-4k) (up to 50 references via @Reference1–@Reference50, 480p Draft -&gt; 4K Master), [Kling 4.0](https://plotparty.ai/kling/4.0) (@Frame1–@Frame3 keyframes after Kling 4.0 Flash timing tests), [MiniMax H3](https://plotparty.ai/minimax/h3) (11-language lip-sync), and [Veo 3.1](https://plotparty.ai/veo/3.1).
 

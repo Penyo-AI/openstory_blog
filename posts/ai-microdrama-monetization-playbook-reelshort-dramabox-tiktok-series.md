@@ -1,6 +1,6 @@
 ---
 title: "AI Microdrama Monetization Playbook 2026: ReelShort, DramaBox & TikTok ROI"
-seoTitle: "AI Microdrama Monetization & Budget Guide 2026 | Plot Party"
+seoTitle: "AI Microdrama Monetization (2026): ReelShort & TikTok | Plot Party"
 description: "Compare 2026 microdrama monetization across ReelShort, DramaBox, and TikTok Series—with coin-unlock ROI and USD 31,440 60-episode AI Studio cost benchmarks."
 date: 2026-11-10
 author: "Sophia Xing"
