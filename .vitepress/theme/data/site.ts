@@ -7,14 +7,8 @@ export function appUrl(path = '') {
   return `${APP_BASE_URL}${path}`
 }
 
-// Newsletter signup slot on /page/news. Pages are static (MPA, no hydration),
-// so wiring a provider is configuration only. Leave both empty to show RSS only.
-// - embedUrl: provider iframe embed (e.g. the Beehiiv subscribe embed URL).
-// - formAction: endpoint that accepts a plain HTML POST with `emailField`
-//   (Loops form endpoint, or an internal API later).
-export const NEWSLETTER = {
-  embedUrl: '',
-  embedHeight: 52,
-  formAction: '',
-  emailField: 'email'
-}
+// Newsletter signup on /page/news: POST JSON { email, source, page_url } to the
+// main site's API (openstory_backend app_v2/api/newsletter). Pages are static
+// (MPA, no hydration), so public/news-subscribe.js submits the form.
+// Subscribers show up in /admin/blog-subscriptions as "Guest".
+export const NEWSLETTER_SUBSCRIBE_API = '/api/v2/newsletter/subscribe'

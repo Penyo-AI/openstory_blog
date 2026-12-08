@@ -37,7 +37,7 @@ const otherTopics = computed(() => activeNewsTopics().filter(item => item.tag !=
 
         <NewsIssueCard v-for="issue in issues" :key="issue.slug" :issue="issue" />
 
-        <NewsSubscribe />
+        <NewsSubscribe source="news_topic" />
       </section>
 
       <aside class="news-sources" aria-label="More topics">

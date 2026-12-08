@@ -16,6 +16,10 @@
 // - description: meta description (140–160 chars).
 // - tags: keys of `newsTopics`; each gets a /page/news/topic/<tag> archive.
 // - relatedLinks: internal /blog/* posts or product pages. Defaults apply when empty.
+// - productionKit: optional "Production Kit of the Week" card above Sources. Its
+//   CTA opens /studio?template=<templateSlug> (the slug must exist in the main
+//   site's template registry, openstory_frontend_v2 src/lib/studio-templates.ts).
+//   The newsletter email (admin → Blog Subscriptions) gets the same CTA.
 
 export interface NewsSource {
   source: string
@@ -35,6 +39,15 @@ export interface NewsStory extends NewsSource {
 export interface NewsLink {
   title: string
   url: string
+}
+
+export interface NewsProductionKit {
+  badge: string
+  title: string
+  description: string
+  bullets: string[]
+  ctaText: string
+  templateSlug: string
 }
 
 export interface NewsIssue {
@@ -60,6 +73,7 @@ export interface NewsIssue {
   sources: string
   tags: string[]
   relatedLinks?: NewsLink[]
+  productionKit?: NewsProductionKit
 }
 
 export interface NewsTopic {
@@ -243,7 +257,19 @@ export const newsIssues: NewsIssue[] = [
       }
     ],
     sources: 'Net Influencer (Sensor Tower) · Media Partners Asia · CNBC · DramaBox via GlobeNewswire',
-    tags: ['reelshort', 'dramabox', 'tiktok', 'nbcuniversal', 'fox', 'holywater', 'market-data']
+    tags: ['reelshort', 'dramabox', 'tiktok', 'nbcuniversal', 'fox', 'holywater', 'market-data'],
+    productionKit: {
+      badge: 'Production Kit of the Week',
+      title: '60s Branded Vertical Microdrama Storyboard Template',
+      description: 'Turn a brand sponsorship pitch (like Toyota x DramaBox) into a playable 9:16 vertical pilot in Plot Party Studio.',
+      bullets: [
+        '60-second 9:16 beat sheet (3s hook -> organic product beat -> cliffhanger)',
+        '2 consistent Character Casting prompts + 6 storyboard shot prompts',
+        'Ready to edit and generate directly in Drama Studio'
+      ],
+      ctaText: 'Open 60s Branded Microdrama Template in Studio ->',
+      templateSlug: 'branded-60s-microdrama'
+    }
   },
   {
     slug: 'the-long-table',
@@ -1713,6 +1739,20 @@ export function adjacentNewsIssues(slug: string): { older?: NewsIssue; newer?: N
   return { older: newsIssues[index + 1], newer: index > 0 ? newsIssues[index - 1] : undefined }
 }
 
+/** Production Kit CTA on the issue page: the main site's /studio deep link with the
+ * template and UTM tags (the newsletter email builds its own, utm_source=newsletter). */
+export function productionKitHref(issue: NewsIssue): string | undefined {
+  const kit = issue.productionKit
+  if (!kit) return undefined
+  const params = new URLSearchParams({
+    template: kit.templateSlug,
+    utm_source: 'news_page',
+    utm_medium: 'web',
+    utm_campaign: issue.slug
+  })
+  return `/studio?${params}`
+}
+
 export function newsIssuesForTopic(tag: string): NewsIssue[] {
   return newsIssues.filter(issue => issue.tags.includes(tag))
 }
@@ -1742,6 +1782,13 @@ export function validateNewsIssues(): void {
     }
     for (const tag of issue.tags) {
       if (!newsTopics[tag]) throw new Error(`${where}: unknown tag "${tag}" (add it to newsTopics)`)
+    }
+    const kit = issue.productionKit
+    if (kit) {
+      for (const field of ['badge', 'title', 'description', 'ctaText', 'templateSlug'] as const) {
+        if (!kit[field]?.trim()) throw new Error(`${where}: productionKit.${field} is missing`)
+      }
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(kit.templateSlug)) throw new Error(`${where}: productionKit.templateSlug must be kebab-case`)
     }
   }
   const dates = newsIssues.map(issue => Date.parse(issue.datePublished))

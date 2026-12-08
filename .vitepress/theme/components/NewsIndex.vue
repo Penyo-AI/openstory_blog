@@ -21,7 +21,7 @@ const topics = activeNewsTopics()
       </div>
     </header>
 
-    <NewsSubscribe />
+    <NewsSubscribe source="news_index" />
 
     <main class="news-layout news-layout--index">
       <section class="news-main" aria-label="Latest news issues">

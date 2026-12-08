@@ -125,7 +125,18 @@ export function applyNewsPageData(pageData: PageData): boolean {
         breadcrumb([['Plot Party News', NEWS_URL], [issue.title, url]])
       ]
     }))
+    // Read by admin → Blog Subscriptions (openstory_backend admin/services.py
+    // _news_meta): email subject and the Production Kit CTA for the newsletter.
+    head.push(['script', { type: 'application/json', id: 'pp-newsletter' }, JSON.stringify({
+      slug: issue.slug,
+      title: issue.title,
+      editorialTitle: issue.editorialTitle,
+      subject: issue.editorialTitle || issue.title,
+      productionKit: issue.productionKit ?? null
+    }).replace(/</g, '\\u003c')])
   }
+  // Email signup on every News page (index, topics, issues); see NewsSubscribe.vue.
+  head.push(['script', { src: '/blog/news-subscribe.js', defer: '' }])
 
   pageData.title = title
   pageData.description = description

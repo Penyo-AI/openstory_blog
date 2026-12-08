@@ -2,8 +2,9 @@
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 import MarketingFooter from './MarketingFooter.vue'
+import NewsProductionKit from './NewsProductionKit.vue'
 import NewsSubscribe from './NewsSubscribe.vue'
-import { adjacentNewsIssues, defaultNewsRelatedLinks, findNewsIssue, newsTopics } from '../data/news'
+import { adjacentNewsIssues, defaultNewsRelatedLinks, findNewsIssue, newsTopics, productionKitHref } from '../data/news'
 
 const { params } = useData()
 
@@ -13,7 +14,12 @@ const issue = computed(() => {
   return found
 })
 const adjacent = computed(() => adjacentNewsIssues(issue.value.slug))
-const relatedLinks = computed(() => issue.value.relatedLinks?.length ? issue.value.relatedLinks : defaultNewsRelatedLinks)
+const kitHref = computed(() => productionKitHref(issue.value))
+// The Production Kit card replaces the generic "Plot Party Studio" (/home) link.
+const relatedLinks = computed(() => {
+  const links = issue.value.relatedLinks?.length ? issue.value.relatedLinks : defaultNewsRelatedLinks
+  return kitHref.value ? links.filter(link => !link.url.endsWith('plotparty.ai/home')) : links
+})
 // Pre-SEO issues share one title; the banner already shows it, so the H1 stays
 // visually hidden. Issues with a separate SEO title show both.
 const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTitle)
@@ -67,7 +73,7 @@ const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTi
           </div>
         </article>
 
-        <NewsSubscribe />
+        <NewsSubscribe source="news_issue" />
 
         <section class="news-related" aria-labelledby="news-related-heading">
           <h2 id="news-related-heading">Related Guides &amp; Tools</h2>
@@ -89,17 +95,20 @@ const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTi
         </nav>
       </section>
 
-      <aside class="news-sources" aria-label="Sources">
-        <h2>Sources</h2>
-        <p>{{ issue.sources }}</p>
-        <template v-if="issue.tags.length">
-          <h2 class="news-sources__topics-heading">Topics</h2>
-          <ul class="news-topic-list">
-            <li v-for="tag in issue.tags" :key="tag">
-              <a :href="`/page/news/topic/${tag}`">{{ newsTopics[tag].name }}</a>
-            </li>
-          </ul>
-        </template>
+      <aside class="news-aside">
+        <NewsProductionKit v-if="issue.productionKit && kitHref" :kit="issue.productionKit" :href="kitHref" />
+        <section class="news-sources" aria-label="Sources">
+          <h2>Sources</h2>
+          <p>{{ issue.sources }}</p>
+          <template v-if="issue.tags.length">
+            <h2 class="news-sources__topics-heading">Topics</h2>
+            <ul class="news-topic-list">
+              <li v-for="tag in issue.tags" :key="tag">
+                <a :href="`/page/news/topic/${tag}`">{{ newsTopics[tag].name }}</a>
+              </li>
+            </ul>
+          </template>
+        </section>
       </aside>
     </main>
 
