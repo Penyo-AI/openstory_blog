@@ -2,8 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plotparty.ai/blog</loc>
-    <lastmod>2026-12-07T07:47:00.432Z</lastmod>
+    <lastmod>2026-12-08T01:44:33.389Z</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/best-ai-storyboard-to-video-workflow-2026-9-grid-consistency</loc>
+    <lastmod>2026-12-08T01:44:24.078Z</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://plotparty.ai/blog/best-ai-video-canvas-tools-2026-plot-party-vs-krea-weavy-comfyui</loc>
