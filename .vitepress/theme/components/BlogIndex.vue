@@ -5,14 +5,12 @@ import { appUrl } from '../data/site'
 import BlogCard from './BlogCard.vue'
 import MarketingFooter from './MarketingFooter.vue'
 
-const POST_LIMIT = 53
 const activeTag = ref('All')
 const tags = computed(() => ['All', ...new Set(blogPosts.flatMap((post) => post.tags))])
 const filteredPosts = computed(() => {
-  const posts = activeTag.value === 'All'
+  return activeTag.value === 'All'
     ? blogPosts
     : blogPosts.filter((post) => post.tags.includes(activeTag.value))
-  return posts.slice(0, POST_LIMIT)
 })
 </script>
 
