@@ -7,7 +7,7 @@ import type { HeadConfig, PageData } from 'vitepress'
 import {
   NEWS_AUTHOR, NEWS_DESCRIPTION, NEWS_RSS_URL, NEWS_TITLE, NEWS_URL,
   activeNewsTopics, defaultNewsRelatedLinks, findNewsIssue, newsIssueUrl, newsIssues,
-  newsIssuesForTopic, newsTopics, newsTopicUrl, validateNewsIssues, type NewsIssue
+  newsIssuesForTopic, newsTopics, newsTopicUrl, scrollItems, validateNewsIssues, type NewsIssue
 } from './theme/data/news'
 
 const siteUrl = 'https://plotparty.ai'
@@ -185,7 +185,7 @@ function issueHtml(issue: NewsIssue): string {
     `<p><em>${escapeHtml(issue.week)}</em></p>`,
     `<p>${escapeHtml(issue.deck)}</p>`,
     '<h2>The 30-Second Scroll</h2>',
-    `<ol>${issue.quickReads.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ol>`,
+    `<ol>${scrollItems(issue).map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ol>`,
     '<h2>The Big Drop</h2>',
     ...issue.stories.map((story, index) => [
       `<h3>${index + 1}. ${escapeHtml(story.title)}</h3>`,

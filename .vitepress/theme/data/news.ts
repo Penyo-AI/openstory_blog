@@ -183,7 +183,19 @@ export const newsIssues: NewsIssue[] = [
     tags: [
       "dramabox",
       "market-data"
-    ]
+    ],
+    productionKit: {
+      badge: "Production Kit of the Week",
+      title: "Library Recut: 60s Vertical Spin-off Pilot Template",
+      description: "Do what BBC Studios is doing with EastEnders: take a storyline you already own and turn it into a 9:16 vertical pilot in Plot Party Studio.",
+      bullets: [
+        "60-second 9:16 beat sheet (3s hook -> one-look recap -> reveal -> cliffhanger)",
+        "2 consistent Character Casting prompts + 6 storyboard shot prompts",
+        "Swap in your own series or storyline, then generate directly in Drama Studio"
+      ],
+      ctaText: "Open Library Recut Template in Studio ->",
+      templateSlug: "library-recut-vertical-pilot"
+    }
   },
   {
     slug: 'the-receipts-came-in',
@@ -1753,6 +1765,11 @@ export function productionKitHref(issue: NewsIssue): string | undefined {
   return `/studio?${params}`
 }
 
+/** "The 30-Second Scroll" items. Newer issues may only fill `signals`. */
+export function scrollItems(issue: NewsIssue): string[] {
+  return issue.quickReads.length ? issue.quickReads : issue.signals
+}
+
 export function newsIssuesForTopic(tag: string): NewsIssue[] {
   return newsIssues.filter(issue => issue.tags.includes(tag))
 }
@@ -1783,6 +1800,7 @@ export function validateNewsIssues(): void {
     for (const tag of issue.tags) {
       if (!newsTopics[tag]) throw new Error(`${where}: unknown tag "${tag}" (add it to newsTopics)`)
     }
+    if (!scrollItems(issue).length) throw new Error(`${where}: quickReads and signals are both empty`)
     const kit = issue.productionKit
     if (kit) {
       for (const field of ['badge', 'title', 'description', 'ctaText', 'templateSlug'] as const) {

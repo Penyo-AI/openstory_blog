@@ -4,7 +4,7 @@ import { useData } from 'vitepress'
 import MarketingFooter from './MarketingFooter.vue'
 import NewsProductionKit from './NewsProductionKit.vue'
 import NewsSubscribe from './NewsSubscribe.vue'
-import { adjacentNewsIssues, defaultNewsRelatedLinks, findNewsIssue, newsTopics, productionKitHref } from '../data/news'
+import { adjacentNewsIssues, defaultNewsRelatedLinks, findNewsIssue, newsTopics, productionKitHref, scrollItems } from '../data/news'
 
 const { params } = useData()
 
@@ -14,6 +14,7 @@ const issue = computed(() => {
   return found
 })
 const adjacent = computed(() => adjacentNewsIssues(issue.value.slug))
+const scroll = computed(() => scrollItems(issue.value))
 const kitHref = computed(() => productionKitHref(issue.value))
 // The Production Kit card replaces the generic "Plot Party Studio" (/home) link.
 const relatedLinks = computed(() => {
@@ -41,10 +42,10 @@ const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTi
       <section class="news-scroll" aria-label="The 30-second scroll">
         <div class="news-scroll__header">
           <span>The 30-Second Scroll</span>
-          <span>{{ issue.quickReads.length }} signals</span>
+          <span>{{ scroll.length }} signals</span>
         </div>
         <ol>
-          <li v-for="item in issue.quickReads" :key="item">{{ item }}</li>
+          <li v-for="item in scroll" :key="item">{{ item }}</li>
         </ol>
       </section>
     </header>
