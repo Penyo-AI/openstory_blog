@@ -1,16 +1,16 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import { BLOG_CATEGORIES, getPostCategories, type BlogCategoryKey } from '../data/blog-categories'
 import { blogPosts } from '../data/posts'
 import { appUrl } from '../data/site'
 import BlogCard from './BlogCard.vue'
 import MarketingFooter from './MarketingFooter.vue'
 
-const activeTag = ref('All')
-const tags = computed(() => ['All', ...new Set(blogPosts.flatMap((post) => post.tags))])
+const activeCategory = ref<BlogCategoryKey>('all')
 const filteredPosts = computed(() => {
-  return activeTag.value === 'All'
+  return activeCategory.value === 'all'
     ? blogPosts
-    : blogPosts.filter((post) => post.tags.includes(activeTag.value))
+    : blogPosts.filter((post) => getPostCategories(post).includes(activeCategory.value))
 })
 </script>
 
@@ -26,14 +26,15 @@ const filteredPosts = computed(() => {
 
     <nav class="blog-filter-nav" aria-label="Blog categories">
       <button
-        v-for="tag in tags"
-        :key="tag"
+        v-for="category in BLOG_CATEGORIES"
+        :key="category.key"
         type="button"
         class="blog-filter-chip"
-        :class="{ 'is-active': activeTag === tag }"
-        @click="activeTag = tag"
+        :class="{ 'is-active': activeCategory === category.key }"
+        :aria-pressed="activeCategory === category.key"
+        @click="activeCategory = category.key"
       >
-        {{ tag }}
+        {{ category.label }}
       </button>
     </nav>
 
