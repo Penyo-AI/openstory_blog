@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plotparty.ai/blog</loc>
-    <lastmod>2026-12-08T02:21:19.956Z</lastmod>
+    <lastmod>2026-12-11T02:40:24.644Z</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,6 +13,11 @@
   <url>
     <loc>https://plotparty.ai/blog/multi-model-ai-video-canvas-future-proof-studio-workflow-2026</loc>
     <lastmod>2026-12-11T02:34:59.609Z</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/eastern-europe-microdrama-boom-2026-40-language-ai-dubbing</loc>
+    <lastmod>2026-12-11T02:40:11.759Z</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
