@@ -1922,6 +1922,7 @@
 .studio-widget a { display: block; margin-top: 16px; font-weight: 600; font-size: 14px; }
 .studio-callout { margin: 32px 0; }
 .studio-callout a { font-weight: 650; }
+.core-studio-links { margin-top: 48px; border-top: 1px solid #e5e7eb; padding-top: 16px; }
 .blog-model-links { margin-top: 48px; border-top: 1px solid #e5e7eb; padding-top: 16px; }
 .producer-skip { position: fixed; top: -100px; left: 20px; z-index: 1000; padding: 12px; background: white; }
 .producer-skip:focus { top: 12px; }
