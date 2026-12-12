@@ -5,6 +5,22 @@ import { defineConfig } from 'vitepress'
 import { applyNewsPageData, writeNewsFeeds } from './news-seo'
 
 const siteUrl = 'https://plotparty.ai'
+
+// Google Tag Manager, first thing in <head> on every page (same container and
+// Consent Mode default as openstory_frontend_v2 src/lib/gtm.ts): storage stays
+// denied until the visitor accepts optional cookies in the shared banner.
+const GTM_ID = 'GTM-K3G2Z26Q'
+const gtmHead = `<script>window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+(function(){var g='denied';try{var v=JSON.parse(localStorage.getItem('plotparty:tracking-consent:v1')||'null');
+if(v&&v.choice==='accepted'&&Date.now()-v.at>=0&&Date.now()-v.at<15552000000)g='granted';}catch(e){}
+gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g});})();
+gtag('js',new Date());
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','${GTM_ID}');</script>`
+const gtmBody = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`
 function canonicalUrl(relativePath: string): string {
   const slug = relativePath.replace(/\.md$/, '')
   if (slug === 'index') return `${siteUrl}/blog`
@@ -132,10 +148,13 @@ export default defineConfig({
   // which SEO crawlers report as links without anchor text. Give each one
   // visually hidden text taken from its existing aria-label.
   transformHtml(code) {
-    return code.replace(
-      /(<a class="header-anchor" href="#[^"]*" aria-label="([^"]*)">)\u200b<\/a>/g,
-      '$1<span class="visually-hidden">$2</span></a>'
-    )
+    return code
+      .replace(/<head>/, `<head>${gtmHead}`)
+      .replace(/<body([^>]*)>/, `<body$1>${gtmBody}`)
+      .replace(
+        /(<a class="header-anchor" href="#[^"]*" aria-label="([^"]*)">)\u200b<\/a>/g,
+        '$1<span class="visually-hidden">$2</span></a>'
+      )
   },
   // Serve the analytics runtimes minified; the public/ sources stay readable.
   async buildEnd(siteConfig) {
