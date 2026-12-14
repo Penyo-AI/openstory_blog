@@ -113,6 +113,94 @@ export const defaultNewsRelatedLinks: NewsLink[] = [
 
 export const newsIssues: NewsIssue[] = [
   {
+    "slug": "fencing-the-frontier-microdrama-weekly-2026-w50",
+    "title": "Fencing the Frontier",
+    "showHeadline": true,
+    "editorialTitle": "Fencing the Frontier",
+    "description": "Microdrama revenue is projected to reach $20B as ReelShort hits an App Store snag, Los Angeles backs local shoots, and BuzzFeed teams up with GammaTime.",
+    "datePublished": "2026-12-15T02:48:00+08:00",
+    "week": "Week of December 7–13, 2026",
+    "banner": "/blog/images/news/fencing-the-frontier-banner-2026-w50.webp",
+    "bannerAlt": "Fencing the Frontier — Plot Party Weekly, Dec 7–13, 2026. A lone figure stands between fences in a field under a break in the clouds.",
+    "deck": "The microdrama market is still growing, but this week’s news showed how much depends on who controls access. ReelShort temporarily lost its iOS storefront, Los Angeles backed a pilot to keep vertical shoots local, and BuzzFeed chose GammaTime as the home for a slate of original series.",
+    "summary": "A $20 billion global forecast, a temporary App Store setback for ReelShort, and new backing for vertical series from Los Angeles and BuzzFeed.",
+    "signals": [
+      "Media Partners Asia projects $20 billion in global microdrama revenue for 2026, while its US estimate fell 2% to $1.71 billion.",
+      "A talent manager estimates live-action output fell about 80% over the past year. Owl & Co separately found that about two-thirds of Q3 releases from leading apps outside China were AI-generated.",
+      "ReelShort was temporarily unavailable on Apple’s App Store, with no public explanation at the time.",
+      "Los Angeles approved $750,000 to develop and launch a grant pilot for local vertical productions.",
+      "BuzzFeed Studios will launch a dedicated hub for its brands and original series on GammaTime."
+    ],
+    "quickReads": [],
+    "stories": [
+      {
+        "date": "Dec 9, 2026",
+        "title": "Global microdrama revenue is projected to hit $20B as live-action output falls",
+        "body": "Media Partners Asia’s The Micro-Drama Economy 2026 projects global microdrama revenue rising 24% to $20 billion in 2026, with dedicated apps outside China generating about $4.87 billion. The US remains the largest market outside China at $1.71 billion, down 2% year over year.",
+        "context": "TheWrap reported that talent manager Jordan Holtzer estimates live-action output fell about 80% over the past year. Separately, Owl & Co found that live-action releases from ReelShort, DramaBox and DramaWave fell nearly 70% between July and November, and that roughly 67% of Q3 releases from leading apps outside China were AI-generated. The figures cover different groups and periods.",
+        "why": "Revenue can grow even as live-action releases fall. The shift toward AI changes how platforms budget for new titles and how often they can release them.",
+        "source": "TheWrap",
+        "sourceTitle": "The Microdrama Gold Rush Is Already Over",
+        "href": "https://www.thewrap.com/media-platforms/tv/microdrama-bubble-burst-live-action-productions-decline/",
+        "additionalSources": [
+          {
+            "source": "Deadline",
+            "sourceTitle": "Media Partners Asia’s 2026 microdrama revenue forecast",
+            "href": "https://deadline.com/2026/11/microdrama-revenues-boom-profits-outside-china-weak-report-1237233205/"
+          }
+        ]
+      },
+      {
+        "date": "Dec 11, 2026",
+        "title": "ReelShort temporarily disappears from Apple’s App Store",
+        "body": "TheWrap reported on Dec 11 that ReelShort was temporarily unavailable on Apple’s App Store. No public reason was given at the time. ReelShort said it was submitting an update for review. The app remained on Google Play and on devices where it had already been downloaded.",
+        "why": "An interruption at a single storefront can cut off a major source of new viewers, even when existing viewers can still watch.",
+        "source": "TheWrap",
+        "sourceTitle": "ReelShort Removed From Apple App Store, Reason Still Unclear",
+        "href": "https://www.thewrap.com/industry-news/tech/reelshort-removed-apple-app-store/"
+      },
+      {
+        "date": "Dec 8, 2026",
+        "title": "L.A. City Council approves $750K to launch a microdrama grant pilot",
+        "body": "The Los Angeles City Council unanimously approved $750,000 to develop and launch a grant pilot for vertical microdramas filmed locally. Councilmember Bob Blumenfield introduced the motion as a way to keep crews working in Los Angeles; productions at these budgets typically fall below California’s film and TV tax credit threshold. The vote funded the pilot, not individual productions.",
+        "why": "When a city treats micro-dramas as an industry worth subsidizing to keep, the format has crossed from novelty into local economic policy.",
+        "source": "Los Angeles Times",
+        "sourceTitle": "L.A. City Council wants to fund your next microdrama project",
+        "href": "https://www.latimes.com/california/story/2026-12-08/la-city-council-wants-to-fund-your-next-microdrama-project",
+        "additionalSources": [
+          {
+            "source": "FOX 11 Los Angeles",
+            "sourceTitle": "Could smartphone 'micro-dramas' save Hollywood? LA backs vertical series with $750K grant",
+            "href": "https://www.foxla.com/news/micro-drama-vertical-series-hollywood-grant-program"
+          }
+        ]
+      },
+      {
+        "date": "Dec 8, 2026",
+        "title": "BuzzFeed Studios Signs Multi-Project Vertical Deal With GammaTime",
+        "body": "BuzzFeed Studios and GammaTime announced a multi-project deal to develop original vertical series. BuzzFeed plans a dedicated hub on GammaTime, with projects drawing on brands including Tasty, BuzzFeed Celeb, Cocoa Butter and PlotTwist. The partners jointly wrote and produced the first title, Woke Up as the Quarterback’s Wife.",
+        "why": "A dedicated hub gives BuzzFeed a place to bring multiple brands into vertical series without building a standalone streaming app.",
+        "source": "BuzzFeed Studios",
+        "sourceTitle": "BuzzFeed Studios Taps Premium Vertical Platform GammaTime For Multi-Project Original Series Partnership",
+        "href": "https://www.buzzfeed.com/buzzfeedpress/buzzfeed-studios-partners-with-gammatime-multi-project"
+      },
+      {
+        "date": "Dec 8, 2026",
+        "title": "Cody Christian to Lead ReelShort Microdrama 'Only Love Can Hurt Like This'",
+        "body": "Deadline reported that Cody Christian (Teen Wolf, All American) stars opposite Julia Goldani Telles in Only Love Can Hurt Like This, ReelShort’s adaptation of the Paige Toon novel. The series was scheduled to debut Dec 20.",
+        "why": "Casting an actor known for Teen Wolf and All American shows how vertical producers are drawing on established television talent.",
+        "source": "Deadline",
+        "sourceTitle": "Cody Christian To Lead ReelShort Microdrama 'Only Love Can Hurt Like This'",
+        "href": "https://deadline.com/2026/12/cody-christian-reelshort-only-love-can-hurt-like-this-1237242427/"
+      }
+    ],
+    "sources": "TheWrap · Deadline · Los Angeles Times · FOX 11 Los Angeles · BuzzFeed Studios",
+    "tags": [
+      "reelshort",
+      "market-data"
+    ]
+  },
+  {
     slug: "bbc-vertical-drama-overseas-microdrama-market-2026-w49",
     title: "The Library Earns Its Keep",
     showHeadline: true,
