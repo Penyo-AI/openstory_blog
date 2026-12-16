@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plotparty.ai/blog</loc>
-    <lastmod>2026-12-11T02:40:24.644Z</lastmod>
+    <lastmod>2026-12-16T01:32:01.412Z</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/kling-4-5-preview-45-second-ai-video-480p-draft-mode-plot-party-2026</loc>
+    <lastmod>2026-12-16T01:31:25.870Z</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/kling-4-5-vs-pixverse-v7-vs-seedance-2-5-vs-happywan-prime-2026</loc>
+    <lastmod>2026-12-16T01:31:59.896Z</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://plotparty.ai/blog/heygen-vs-magiclight-vs-boords-vs-plot-party-storyboard-dubbing-2026</loc>
