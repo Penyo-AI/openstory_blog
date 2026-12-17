@@ -2,19 +2,22 @@
 // Studio & Canvas conversion banner (SEO 12/04 spec 01 §4). Same copy as the main site's
 // components/marketing/studio-canvas-banner.tsx. Injected before a post's first H2 by the
 // markdown-it rule in config.mts, and rendered again under the article in BlogPostLayout.
+import { usePageLocale } from '../composables/locale'
+
+const { t } = usePageLocale()
 </script>
 
 <template>
   <aside class="scb" aria-label="Create in Plot Party Studio and Canvas">
     <div class="scb-copy">
-      <p class="scb-eyebrow">Plot Party Studio &amp; Canvas</p>
-      <p class="scb-title">Create Multi-Shot AI Videos &amp; 9:16 Series in Plot Party</p>
-      <p class="scb-text">Go from script to 60-episode microdramas in Drama Studio, or wire 13 frontier image &amp; video models (Seedance 2.5 4K, Kling 4.0, Veo 3.1, Midjourney) on an infinite AI Canvas.</p>
+      <p class="scb-eyebrow">{{ t.bannerEyebrow }}</p>
+      <p class="scb-title">{{ t.bannerTitle }}</p>
+      <p class="scb-text">{{ t.bannerText }}</p>
     </div>
     <div class="scb-actions">
-      <a class="scb-primary" href="https://plotparty.ai/home?tab=studio">Open Drama Studio</a>
-      <a class="scb-secondary" href="https://plotparty.ai/home?tab=canvas">Open Free Canvas</a>
-      <a class="scb-link" href="https://plotparty.ai/tools/ai-video-canvas">Explore AI Video Canvas -&gt;</a>
+      <a class="scb-primary" href="https://plotparty.ai/home?tab=studio">{{ t.bannerStudio }}</a>
+      <a class="scb-secondary" href="https://plotparty.ai/home?tab=canvas">{{ t.bannerCanvas }}</a>
+      <a class="scb-link" href="https://plotparty.ai/tools/ai-video-canvas">{{ t.bannerExplore }}</a>
     </div>
   </aside>
 </template>

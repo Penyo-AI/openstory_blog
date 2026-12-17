@@ -24,7 +24,7 @@ const theme: Theme = {
         'doc-after': () => h(BlogPostFooter)
       })
     return h(Fragment, [layout,
-      isPost || page.value.relativePath === 'index.md' ? h(BlogTrackingConsent) : null
+      isPost || /^(?:i18n\/[a-z]{2}\/)?index\.md$/.test(page.value.relativePath) ? h(BlogTrackingConsent) : null
     ])
   },
   enhanceApp({ app }) {

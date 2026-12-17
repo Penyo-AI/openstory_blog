@@ -1,13 +1,17 @@
 <script setup lang="ts">
 import { withBase } from 'vitepress'
 import type { BlogPostItem } from '../data/posts'
+import { DATE_LOCALES, UI, type PageLocale } from '../data/i18n'
 
-defineProps<{
+// Translated cards pass their own href and locale; English cards keep /blog/<slug>.
+const props = withDefaults(defineProps<{
   post: BlogPostItem
-}>()
+  href?: string
+  locale?: PageLocale
+}>(), { href: undefined, locale: 'en' })
 
 function formatDate(date: string) {
-  return new Intl.DateTimeFormat('en-US', {
+  return new Intl.DateTimeFormat(DATE_LOCALES[props.locale], {
     month: 'short',
     day: 'numeric',
     year: 'numeric'
@@ -22,7 +26,7 @@ function initials(name: string) {
 }
 
 function postHref(slug: string) {
-  return withBase(`/${slug}`)
+  return props.href || withBase(`/${slug}`)
 }
 </script>
 
@@ -34,7 +38,7 @@ function postHref(slug: string) {
     </a>
 
     <div class="blog-card__body">
-      <div class="blog-card__tags">
+      <div v-if="locale === 'en'" class="blog-card__tags">
         <span v-for="tag in post.tags.slice(0, 3)" :key="tag">{{ tag }}</span>
       </div>
 
@@ -52,7 +56,7 @@ function postHref(slug: string) {
             <p class="blog-card__author-date">{{ formatDate(post.publishedAt) }}</p>
           </div>
         </div>
-        <span class="blog-card__reading-time">{{ post.readingTime }} min read</span>
+        <span class="blog-card__reading-time">{{ UI[locale].minRead(post.readingTime) }}</span>
       </div>
     </div>
   </article>

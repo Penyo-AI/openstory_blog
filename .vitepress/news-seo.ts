@@ -9,6 +9,10 @@ import {
   activeNewsTopics, defaultNewsRelatedLinks, findNewsIssue, newsIssueUrl, newsIssues,
   newsIssuesForTopic, newsTopics, newsTopicUrl, scrollItems, validateNewsIssues, type NewsIssue
 } from './theme/data/news'
+import { findNewsTranslation, newsIndexLocales, newsIssueLocales } from './i18n-content'
+import {
+  LOCALE_LABELS, OG_LOCALES, UI, isI18nLocale, localizeNewsIssue, newsIndexPath, newsIssuePath, type PageLocale
+} from './theme/data/i18n'
 
 const siteUrl = 'https://plotparty.ai'
 const publisher = { '@type': 'Organization', name: 'Plot Party', url: siteUrl }
@@ -29,6 +33,17 @@ function itemList(issues: NewsIssue[]) {
   }
 }
 
+/** Translated News (spec 01): i18n/[locale]/news.md and i18n/[locale]/news/[slug].md. */
+const I18N_NEWS = /^i18n\/([a-z]{2})\/news(?:\.md|\/([^/]+)\.md)$/
+
+function hreflangLinks(locales: PageLocale[], pathFor: (locale: PageLocale) => string): HeadConfig[] {
+  if (locales.length < 2) return []
+  return [
+    ...locales.map((locale): HeadConfig => ['link', { rel: 'alternate', hrefLang: locale, href: `${siteUrl}${pathFor(locale)}` }]),
+    ['link', { rel: 'alternate', hrefLang: 'x-default', href: `${siteUrl}${pathFor('en')}` }]
+  ]
+}
+
 function breadcrumb(items: Array<[string, string]>) {
   return {
     '@type': 'BreadcrumbList',
@@ -42,7 +57,12 @@ function breadcrumb(items: Array<[string, string]>) {
  */
 export function applyNewsPageData(pageData: PageData): boolean {
   const rel = pageData.relativePath
-  if (rel !== 'news.md' && !rel.startsWith('news/')) return false
+  const localized = I18N_NEWS.exec(rel)
+  if (!localized && rel !== 'news.md' && !rel.startsWith('news/')) return false
+  if (localized && !isI18nLocale(localized[1])) throw new Error(`${rel}: unsupported locale`)
+  const locale: PageLocale = localized && isI18nLocale(localized[1]) ? localized[1] : 'en'
+  let alternates: PageLocale[] = []
+  let pathFor: (code: PageLocale) => string = newsIndexPath
 
   let title: string
   let description: string
@@ -51,8 +71,74 @@ export function applyNewsPageData(pageData: PageData): boolean {
   let ogType = 'website'
   const head: HeadConfig[] = []
 
-  if (rel === 'news.md') {
+  if (localized && locale !== 'en') {
     validateNewsIssues()
+    const ui = UI[locale]
+    const slug = localized[2]
+    if (!slug) {
+      const issues = newsIssues.flatMap(issue => {
+        const t = findNewsTranslation(issue.slug, locale)
+        return t ? [localizeNewsIssue(issue, t)] : []
+      })
+      title = `${ui.newsIndexTitle} | Plot Party News`
+      description = ui.newsIndexDeck
+      url = `${siteUrl}${newsIndexPath(locale)}`
+      image = issues[0] && absolute(issues[0].banner)
+      pageData.titleTemplate = false
+      alternates = newsIndexLocales()
+      head.push(jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        '@id': url, url, name: 'Plot Party News', description, inLanguage: locale, publisher,
+        isPartOf: { '@type': 'WebSite', name: 'Plot Party', url: siteUrl },
+        mainEntity: {
+          '@type': 'ItemList',
+          itemListElement: issues.map((issue, index) => ({
+            '@type': 'ListItem', position: index + 1, url: `${siteUrl}${newsIssuePath(issue.slug, locale)}`, name: issue.title
+          }))
+        }
+      }))
+    } else {
+      const english = findNewsIssue(slug)
+      const t = findNewsTranslation(slug, locale)
+      if (!english || !t) throw new Error(`Unknown translated news issue page: ${rel}`)
+      const issue = localizeNewsIssue(english, t)
+      title = t.seoTitle
+      description = t.metaDescription
+      url = `${siteUrl}${newsIssuePath(slug, locale)}`
+      image = absolute(issue.banner)
+      ogType = 'article'
+      pageData.titleTemplate = ':title | Plot Party News'
+      alternates = newsIssueLocales(slug)
+      pathFor = (code) => newsIssuePath(slug, code)
+      head.push(['meta', { property: 'article:published_time', content: issue.datePublished }])
+      head.push(['meta', { property: 'article:modified_time', content: modifiedAt(issue) }])
+      head.push(jsonLd({
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'NewsArticle',
+            '@id': `${url}#article`,
+            headline: issue.title,
+            description,
+            url,
+            inLanguage: locale,
+            mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+            datePublished: issue.datePublished,
+            dateModified: modifiedAt(issue),
+            image: [image],
+            author,
+            publisher: { ...publisher, logo: { '@type': 'ImageObject', url: `${siteUrl}/blog/images/logo/logo-black-1.png` } },
+            isPartOf: { '@type': 'CollectionPage', name: 'Plot Party News', url: `${siteUrl}${newsIndexPath(locale)}` },
+            translationOfWork: { '@id': `${newsIssueUrl(slug)}#article` }
+          },
+          breadcrumb([['Plot Party News', `${siteUrl}${newsIndexPath(locale)}`], [issue.title, url]])
+        ]
+      }))
+    }
+  } else if (rel === 'news.md') {
+    validateNewsIssues()
+    alternates = newsIndexLocales()
     title = NEWS_TITLE
     description = NEWS_DESCRIPTION
     url = NEWS_URL
@@ -88,6 +174,8 @@ export function applyNewsPageData(pageData: PageData): boolean {
     const slug = String(pageData.params?.slug)
     const issue = findNewsIssue(slug)
     if (!issue) throw new Error(`Unknown news issue page: ${rel}`)
+    alternates = newsIssueLocales(slug)
+    pathFor = (code) => newsIssuePath(slug, code)
     title = issue.title
     description = issue.description
     url = newsIssueUrl(slug)
@@ -143,6 +231,11 @@ export function applyNewsPageData(pageData: PageData): boolean {
   const fm = pageData.frontmatter
   fm.title = title
   fm.description = description
+  if (locale === 'en') delete fm.locale
+  else fm.locale = locale
+  if (alternates.length > 1) {
+    fm.i18nAlternates = alternates.map((code) => ({ locale: code, label: LOCALE_LABELS[code], href: pathFor(code) }))
+  } else delete fm.i18nAlternates
   const og = (property: string, content: string): HeadConfig => ['meta', { property, content }]
   const twitter = (name: string, content: string): HeadConfig => ['meta', { name, content }]
   fm.head = [
@@ -153,11 +246,13 @@ export function applyNewsPageData(pageData: PageData): boolean {
     og('og:url', url),
     og('og:type', ogType),
     og('og:site_name', 'Plot Party'),
+    ...(locale !== 'en' ? [og('og:locale', OG_LOCALES[locale])] : []),
     ...(image ? [og('og:image', image)] : []),
     twitter('twitter:card', image ? 'summary_large_image' : 'summary'),
     twitter('twitter:title', title),
     twitter('twitter:description', description),
     ...(image ? [twitter('twitter:image', image)] : []),
+    ...hreflangLinks(alternates, pathFor),
     ...head
   ]
   return true

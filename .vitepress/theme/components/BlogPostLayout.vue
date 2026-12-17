@@ -8,20 +8,22 @@ import BlogPostFooter from './BlogPostFooter.vue'
 import BlogToModelsInternalLinkBlock from './BlogToModelsInternalLinkBlock.vue'
 import CoreStudioLinks from './CoreStudioLinks.vue'
 import StudioCanvasBanner from './StudioCanvasBanner.vue'
+import { usePageLocale } from '../composables/locale'
 const { page } = useData()
+const { t } = usePageLocale()
 const headings = computed(() => page.value.headers || [])
 </script>
 
 <template>
   <div class="Layout producer-layout">
-    <a class="producer-skip" href="#article">Skip to article</a>
+    <a class="producer-skip" href="#article">{{ t.skipToArticle }}</a>
     <MarketingHeader />
     <main>
       <BlogPostHeader />
       <div class="producer-grid">
-        <nav class="producer-toc" aria-label="On this page">
+        <nav class="producer-toc" :aria-label="t.onThisPage">
           <div class="producer-sticky">
-            <strong>On this page</strong>
+            <strong>{{ t.onThisPage }}</strong>
             <ul><li v-for="heading in headings" :key="heading.link"><a :href="heading.link">{{ heading.title }}</a></li></ul>
           </div>
         </nav>
@@ -34,10 +36,10 @@ const headings = computed(() => page.value.headers || [])
         <aside class="producer-tools" aria-label="Create in Plot Party Studio">
           <div class="producer-sticky studio-widget">
             <p class="studio-widget-label">PLOT PARTY STUDIO</p>
-            <h2>Turn your next idea into a story</h2>
-            <p>Plan characters, storyboard scenes and build your next episode with an AI agent.</p>
-            <a href="https://plotparty.ai/home">Open Studio →</a>
-            <a href="https://plotparty.ai/canvas">Explore the canvas →</a>
+            <h2>{{ t.studioTitle }}</h2>
+            <p>{{ t.studioText }}</p>
+            <a href="https://plotparty.ai/home">{{ t.openStudio }}</a>
+            <a href="https://plotparty.ai/canvas">{{ t.exploreCanvas }}</a>
           </div>
         </aside>
       </div>
