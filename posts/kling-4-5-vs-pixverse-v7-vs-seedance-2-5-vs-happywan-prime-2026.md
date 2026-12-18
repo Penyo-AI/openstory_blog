@@ -31,6 +31,8 @@ A single duration or resolution number won’t tell you which model to use for a
 
 PixVerse V7 is included here as a standalone comparison; this guide does not assume it is available in Plot Party’s model picker. The listed limits describe each platform’s published options, not a guarantee that every setting can be combined.
 
+**Editor’s update:** For ByteDance’s newer model, see [Seedance 2.6 Online](https://plotparty.ai/seedance/2.6) for native 4K output and up to 50 inputs in omni-reference mode. The four-way comparison above still describes the original models.
+
 ## How to Route Shots in a Multi-Model Canvas
 
 Keep your approved boards, cast references and camera plates upstream so they can follow the shot when you switch engines. Pass only the input types each model supports.

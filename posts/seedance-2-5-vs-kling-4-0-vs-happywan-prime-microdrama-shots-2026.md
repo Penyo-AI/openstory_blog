@@ -28,6 +28,9 @@ Use this routing matrix as a starting point, not a benchmark ranking. Here is ho
 | Action, Blocking & Dynamic Camera Pans | Kling 4.0 (@Frame1–@Frame3) | Start, middle, and end keyframes for blocking and camera moves | Pin start, mid, and end frames from 3D Snowglobe |
 | Long Continuous Takes + Native Audio | [HappyWan Prime](https://plotparty.ai/happywan/prime) | Up to 45 seconds at 1080p with native audio; choose first/last-frame control or up to 70 multimodal references | Ideal for uninterrupted confrontation or monologue beats |
 | Emotional Dialogue & Lip-Sync | MiniMax H3 | Scripted, lip-synced dialogue with image and voice references | Pair with clean 16:9 turnaround sheets (@Reference1/@Reference2) |
+
+**Editor’s update:** [Seedance 2.6 Online](https://plotparty.ai/seedance/2.6) is another option for 4–30-second takes and native 4K output. It offers up to 50 references in omni mode and a separate video-to-video editing mode.
+
 ## How to Keep One Visual Identity Across 4 Different Models
 Switching models across tabs usually breaks continuity—each vendor interprets text prompts differently, causing faces, outfits, and lighting to drift between cuts.
 

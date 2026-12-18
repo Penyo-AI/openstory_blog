@@ -44,6 +44,8 @@ Inside the [Plot Party AI Video Canvas](https://plotparty.ai/tools/ai-video-canv
 | 4K UHD hero close-ups & high-detail masters | [Seedance 2.5 4K](https://plotparty.ai/seedance/2.5-4k) | 480p drafts; up to 30-second renders with supported references, mastered from 1080p to 4K UHD with SeedVR 2 |
 | Long dialogue takes where native audio is supported | [HappyWan Prime](https://plotparty.ai/happywan/prime) | Up to 45 seconds; check resolution and audio availability for the selected input mode |
 
+For native 4K rather than a 1080p-to-UHD master, compare [Seedance 2.6](https://plotparty.ai/seedance/2.6) alongside Seedance 2.5 4K. It also offers separate editing and continuation modes.
+
 ## Step-by-Step: Producing a Consistent 9:16 Scene With Muse Video 2
 
 ### Step 1: Lock Your Cast & Oblique Set Plates First

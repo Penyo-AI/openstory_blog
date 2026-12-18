@@ -62,6 +62,8 @@ In Plot Party Studio, matching each beat to the right model across our 13 integr
 | 180° Reverse-Shot Spatial Continuity | [3D Snowglobe](https://plotparty.ai/tools/ai-3d-world-generator) + [Veo 3.1](https://plotparty.ai/veo/3.1) | Browser 3D set blocking (Camera A/B) fed as @Reference1 set plate into Veo 3.1 / Seedance | Eliminates hallway/furniture hallucination across reverse cuts on the very first take |
 | Manga / Webtoon Motion Cut | [Move Manga Panel](https://plotparty.ai/tools/move-manga-panel) + Kling 4.0 | Panel image as @Frame1, target action pose as @Frame2/@Frame3 | Preserves line-art ink fidelity without live-action texture drift |
 
+For a native 4K final take, try [Seedance 2.6](https://plotparty.ai/seedance/2.6) with your approved shot references. Keep the 480p blocking pass on Seedance 2.5; 2.6 has no 480p draft mode.
+
 <InlineStudioCallout href="/prompts/microdrama-prompts" title="Browse 30 AI Microdrama Prompts" description="Get ready-to-paste vertical prompts across six genres." />
 
 See also: [Novel to Video AI](https://plotparty.ai/tools/novel-to-video-ai).
