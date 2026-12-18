@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://plotparty.ai/blog</loc>
-    <lastmod>2026-12-17T01:54:52.025Z</lastmod>
+    <lastmod>2026-12-18T01:18:53.894Z</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/meta-muse-video-2-online-guide-20-image-5-audio-references-video-editing-2026</loc>
+    <lastmod>2026-12-18T01:18:52.327Z</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://plotparty.ai/blog/open-source-ai-screenplay-skills-claude-code-cursor-microdrama-2026</loc>
+    <lastmod>2026-12-18T01:18:52.327Z</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://plotparty.ai/blog/best-ai-dubbing-tools-2026-40-language-bgm-preserving-lip-sync</loc>
