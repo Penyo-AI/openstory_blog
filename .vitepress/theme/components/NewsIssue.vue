@@ -120,7 +120,7 @@ const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTi
       </section>
 
       <aside class="news-aside">
-        <NewsProductionKit v-if="issue.productionKit && kitHref" :kit="issue.productionKit" :href="kitHref" />
+        <NewsProductionKit v-if="issue.productionKit && kitHref" :kit="issue.productionKit" :href="kitHref" :issue-slug="issue.slug" />
         <section class="news-sources" :aria-label="t.sources">
           <h2>{{ t.sources }}</h2>
           <p>{{ issue.sources }}</p>

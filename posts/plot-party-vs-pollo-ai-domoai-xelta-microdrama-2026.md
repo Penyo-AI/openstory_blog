@@ -81,7 +81,7 @@ Four multi-model platforms dominate creator comparisons in late 2026: Plot Party
 | Draft-to-4K Control | 480p Draft → 4K UHD (3840×2160) via Seedance 2.5 4K & [SeedVR 2](https://plotparty.ai/seedvr/2) | Standard credit burn; monthly credits expire | Seedance/MiniMax require Fast credits (no Relax) | Tiered output caps (1080p standard max) |
 | 40-Language Dubbing | Batch 40-language dubbing preserving BGM & SFX stems | Timeline captions/audio; no 40-lang stem dubbing | Single-clip lip-sync; no 40-lang batch dubbing | Automated voiceovers; lacks 40-lang stem pipeline |
 | Entry Pricing (2026) | Freemium + Plot Points & non-expiring Boosters ($31,440 / 60-ep) | Free (20 cr); Lite ~$15/mo; Pro ~$25–$29/mo; Ultra ~$129/mo | Free (30 cr); Basic ~$9.99/mo; Standard ~$27.99/mo; Pro ~$69.99/mo | Free starter; $6 (600 cr) packs; Pro ~$19/mo |
-| Remote MCP | Zero-install remote server (`https://plotparty.ai/mcp`) | Remote connector (https://mcp.pollo.ai/mcp) | Web app & API; no studio MCP connector | Enterprise API; no public MCP connector |
+| Remote MCP | Zero-install remote server (`https://plotparty.ai/mcp`) | Remote connector (`https://mcp.pollo.ai/mcp`) | Web app & API; no studio MCP connector | Enterprise API; no public MCP connector |
 
 <InlineStudioCallout href="/tools/microdrama-budget-calculator" title="Estimate your 60-episode budget" />
 
@@ -109,7 +109,7 @@ DomoAI leads in quick video-to-anime restyling and Xelta's Comic Flow automates 
 
 ### 4. IP Compliance, Remote MCP & 40-Language Stem Dubbing
 
-While Pollo offers https://mcp.pollo.ai/mcp for clip calls, Plot Party pairs zero-install remote [Plot Party MCP](https://plotparty.ai/guide/mcp) (`https://plotparty.ai/mcp`) with [AI Character IP Checker](https://plotparty.ai/tools/ai-character-ip-checker) similarity scoring before platform delivery and batch 40-language dubbing via [AI Subtitles & Dubbing](https://plotparty.ai/tools/ai-subtitles-and-dubbing) that preserves original BGM and SFX stems.
+While Pollo offers `https://mcp.pollo.ai/mcp` for clip calls, Plot Party pairs zero-install remote [Plot Party MCP](https://plotparty.ai/guide/mcp) (`https://plotparty.ai/mcp`) with [AI Character IP Checker](https://plotparty.ai/tools/ai-character-ip-checker) similarity scoring before platform delivery and batch 40-language dubbing via [AI Subtitles & Dubbing](https://plotparty.ai/tools/ai-subtitles-and-dubbing) that preserves original BGM and SFX stems.
 
 <InlineStudioCallout href="/tools/ai-microdrama-generator" title="Explore the production workflow" />
 

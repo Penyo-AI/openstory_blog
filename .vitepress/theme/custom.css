@@ -986,6 +986,10 @@
 
 .news-page .news-production-kit__cta {
   display: block;
+  width: 100%;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
   padding: 12px 14px;
   border-radius: 6px;
   background: #f4f0e8;

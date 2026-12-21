@@ -11,6 +11,20 @@ import {
 } from './theme/data/i18n'
 
 const siteUrl = 'https://plotparty.ai'
+const DEFAULT_OG_IMAGE = `${siteUrl}/landing-page/opengraph.jpeg`
+// Same @id and sameAs as the main site's Organization node (frontend src/lib/seo/organization.ts).
+const ORGANIZATION = {
+  '@type': 'Organization',
+  '@id': `${siteUrl}/#organization`,
+  name: 'Plot Party',
+  url: siteUrl,
+  logo: `${siteUrl}/icon-512.png`,
+  sameAs: [
+    'https://x.com/plotpartyai',
+    'https://github.com/PlotPartyAI',
+    'https://github.com/PlotPartyAI/screenplay-skills'
+  ]
+}
 
 // Google Tag Manager, first thing in <head> on every page (same container and
 // Consent Mode default as openstory_frontend_v2 src/lib/gtm.ts): storage stays
@@ -122,9 +136,12 @@ export default defineConfig({
       pageData.title = title
       pageData.titleTemplate = false
     }
+    // The hub's own <title> is the full SEO title; no " | Plot Party Blog" suffix.
+    if (rel === 'index.md' && fm.seoTitle) pageData.titleTemplate = false
     const description = String(fm.description || pageData.description || '')
     pageData.description = description
-    const image = fm.coverImage ? new URL(fm.coverImage, siteUrl).href : undefined
+    // Blog hubs have no cover: fall back to the main site's share card (SEO 12/17 S8).
+    const image = fm.coverImage ? new URL(fm.coverImage, siteUrl).href : isIndex ? DEFAULT_OG_IMAGE : undefined
     fm.head ??= []
     // MPA pages do not hydrate the Vue theme. Load the consent-aware browser
     // runtime explicitly on the blog hub and articles, including direct visits.
@@ -214,7 +231,7 @@ export default defineConfig({
         '@id': url, url, name: seoTitle, description,
         ...(locale !== 'en' ? { inLanguage: locale } : {}),
         isPartOf: { '@type': 'WebSite', name: 'Plot Party', url: siteUrl },
-        publisher: { '@type': 'Organization', name: 'Plot Party', url: siteUrl }
+        publisher: ORGANIZATION
       }
       fm.head.push(['script', { type: 'application/ld+json' }, JSON.stringify(schema).replace(/</g, '\\u003c')])
     }

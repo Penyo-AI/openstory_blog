@@ -731,8 +731,8 @@ export const newsIssues: NewsIssue[] = [
         body: 'Fox Entertainment and Kevin Hart’s Hartbeat announced a pipeline launching with 25 live-action vertical series on Holywater’s My Drama app, released under the Codeblack, Essence and Revolt brands and anchored by a dedicated Codeblack destination — the first branded channel on My Drama. Fox secured first-look rights to adapt successful titles into traditional film and television projects. The arrangement extends an existing relationship: Fox took an equity stake in Holywater in 2025, and already works with the company’s microdrama operation.',
         why: 'Using vertical series as a low-cost testing ground for IP that can graduate to film and TV gives a legacy studio an early read on demand before it commits development dollars.',
         source: 'The Hollywood Reporter',
-        sourceTitle: 'Fox Entertainment and Hartbeat Ink Deal to Mine Microdramas for Film and TV Adaptation',
-        href: 'https://www.hollywoodreporter.com/business/business-news/fox-entertainment-hartbeat-microdramas-film-tv-adaptation-1236728410/'
+        sourceTitle: 'Fox Entertainment, Kevin Hart’s Hartbeat Sign Vertical Drama Deal',
+        href: 'https://www.hollywoodreporter.com/tv/tv-news/kevin-hart-hartbeat-sign-vertical-drama-deal-fox-1236728521/'
       },
       {
         date: 'OCTOBER 14, 2026',
@@ -1839,18 +1839,15 @@ export function adjacentNewsIssues(slug: string): { older?: NewsIssue; newer?: N
   return { older: newsIssues[index + 1], newer: index > 0 ? newsIssues[index - 1] : undefined }
 }
 
-/** Production Kit CTA on the issue page: the main site's /studio deep link with the
- * template and UTM tags (the newsletter email builds its own, utm_source=newsletter). */
+/** Production Kit CTA on the issue page: the main site's Studio deep link with the template.
+ * No utm_* on this internal link (SEO 12/17 S4: they cut GA4 attribution and added a 307
+ * hop via /studio); the click is reported as the `news_cta_click` event instead. The
+ * newsletter email builds its own link with utm_source=newsletter. */
 export function productionKitHref(issue: NewsIssue): string | undefined {
   const kit = issue.productionKit
   if (!kit) return undefined
-  const params = new URLSearchParams({
-    template: kit.templateSlug,
-    utm_source: 'news_page',
-    utm_medium: 'web',
-    utm_campaign: issue.slug
-  })
-  return `/studio?${params}`
+  const params = new URLSearchParams({ tab: 'studio', template: kit.templateSlug })
+  return `/home?${params}`
 }
 
 /** "The 30-Second Scroll" items. Newer issues may only fill `signals`. */

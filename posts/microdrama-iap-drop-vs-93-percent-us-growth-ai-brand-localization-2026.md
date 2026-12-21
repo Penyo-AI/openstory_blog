@@ -47,7 +47,7 @@ Within a single week in late November 2026, three headline campaigns proved that
 
 Macy Gray × ReelShort (Music Album Launch Inside a Microdrama): Reported by [Stereogum](https://www.stereogum.com/2387192/macy-gray-is-releasing-her-new-album-in-a-microdrama/news/), Grammy-winning artist Macy Gray partnered with ReelShort's Sunflower Studio to star in The Trouble With the Truth (filming January 2027 for Q1 release), debuting her new album directly inside the scripted vertical drama. Stereogum notes that ReelShort users average nearly 36 minutes of daily watch time—far exceeding standard social video feeds.
 
-Crocs × ReelShort & TikTok Shop (Dual Free-to-Watch & Shoppable Models): Ahead of Black Friday, [Forbes](https://www.forbes.com/sites/digital-assets/2026/11/24/crocs-heads-into-black-friday-testing-two-microdrama-models/) documented how Crocs tested two distinct monetization paths: owning and funding a free, ad-free rom-com series (Charmed to Meet You, now in Season 3) on ReelShort for pure brand affinity, alongside a directly shoppable vertical comedy (Déjà Shoe) on TikTok Shop.
+Crocs × ReelShort & TikTok Shop (Dual Free-to-Watch & Shoppable Models): Ahead of Black Friday, [Forbes](https://www.forbes.com/sites/maureenkerr/2026/11/24/crocs-is-testing-two-microdrama-business-models/) documented how Crocs tested two distinct monetization paths: owning and funding a free, ad-free rom-com series (Charmed to Meet You, now in Season 3) on ReelShort for pure brand affinity, alongside a directly shoppable vertical comedy (Déjà Shoe) on TikTok Shop.
 
 Toyota × DramaBox (Culturally Targeted Branded Series): As covered by [Netinfluencer](https://www.netinfluencer.com/toyota-commissions-microdrama-from-dramabox-to-reach-asian-indian-audiences/), Toyota and Intertrend Communications commissioned DramaBox to produce 3 Days Till I Do, a human-created rom-com set around an Asian Indian wedding integrating Toyota vehicles naturally into high-emotion story beats.
 
@@ -125,7 +125,7 @@ No. Plot Party's AI Subtitles & Dubbing and Microdrama Localization Studio separ
 
 - [Stereogum: Macy Gray Is Releasing Her New Album in a Microdrama](https://www.stereogum.com/2387192/macy-gray-is-releasing-her-new-album-in-a-microdrama/news/) — The Trouble With the Truth with ReelShort Sunflower Studio and ~36-minute daily watch time.
 
-- [Forbes: Crocs Heads Into Black Friday Testing Two Microdrama Models](https://www.forbes.com/sites/digital-assets/2026/11/24/crocs-heads-into-black-friday-testing-two-microdrama-models/) — Free ReelShort series Charmed to Meet You vs. shoppable TikTok Shop Déjà Shoe.
+- [Forbes: Crocs Heads Into Black Friday Testing Two Microdrama Models](https://www.forbes.com/sites/maureenkerr/2026/11/24/crocs-is-testing-two-microdrama-business-models/) — Free ReelShort series Charmed to Meet You vs. shoppable TikTok Shop Déjà Shoe.
 
 - [Netinfluencer: Toyota Commissions Microdrama From DramaBox](https://www.netinfluencer.com/toyota-commissions-microdrama-from-dramabox-to-reach-asian-indian-audiences/) — 3 Days Till I Do cultural brand integration.
 
