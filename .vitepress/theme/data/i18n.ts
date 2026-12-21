@@ -171,11 +171,13 @@ export interface UiStrings {
   readFullIssue: string
 }
 
+// SEO 12/21 A2: the main site's five exact-anchor core commercial links (CoreStudioLinks), same order.
 const CORE_LINK_PATHS = [
-  'https://plotparty.ai/tools/ai-storyboard-generator',
-  'https://plotparty.ai/tools/ai-video-canvas',
   'https://plotparty.ai/tools/ai-microdrama-generator',
-  'https://plotparty.ai/tools/node-based-ai-video-editor'
+  'https://plotparty.ai/microdrama',
+  'https://plotparty.ai/tools/ai-video-canvas',
+  'https://plotparty.ai/tools/ai-storyboard-generator',
+  'https://plotparty.ai/license'
 ]
 const coreLinks = (items: Array<[string, string]>) =>
   items.map(([label, text], index) => ({ href: CORE_LINK_PATHS[index], label, text }))
@@ -207,10 +209,11 @@ export const UI: Record<PageLocale, UiStrings> = {
     languages: 'Read in',
     coreLinksTitle: 'Core Plot Party Studio Workflows',
     coreLinks: coreLinks([
-      ['AI Storyboard Generator', 'Turn scripts into consistent 9-grid storyboards before rendering video'],
-      ['AI Video Canvas', 'Route 13 frontier video models on one visual node canvas'],
-      ['AI Microdrama Generator', 'Produce 60–90 episode 9:16 series from 480p drafts to 4K masters'],
-      ['Node-Based AI Video Editor', 'Lock characters, 3D sets & 40-language dubbing in reusable graphs']
+      ['Plot Party AI Microdrama Studio', 'Produce 20–60 episode 9:16 series from 480p drafts to 4K masters with a locked cast'],
+      ['What Is a Microdrama (2026 Guide)', 'Formats, episode structure, platforms and economics of vertical short dramas'],
+      ['Plot Party AI Video Canvas', 'Route 13 frontier video models on one visual node canvas'],
+      ['9-Grid AI Storyboard Generator', 'Turn scripts into consistent 9-grid storyboards before rendering video'],
+      ['License Completed Vertical Microdramas', 'Browse finished 9:16 series ready for platforms, channels and brands']
     ]),
     bannerEyebrow: 'Plot Party Studio & Canvas',
     bannerTitle: 'Create Multi-Shot AI Videos & 9:16 Series in Plot Party',
@@ -267,10 +270,11 @@ export const UI: Record<PageLocale, UiStrings> = {
     languages: '他の言語で読む',
     coreLinksTitle: 'Plot Party Studio の主要ワークフロー',
     coreLinks: coreLinks([
-      ['AI絵コンテ生成', '動画をレンダリングする前に、台本から一貫性のある9グリッド絵コンテを作成'],
-      ['AI Video Canvas', '13種類の最先端動画モデルを1つのノードキャンバスで使い分け'],
-      ['AIショートドラマ生成', '480pドラフトから4Kマスターまで、60〜90話の9:16シリーズを制作'],
-      ['ノードベースAI動画エディター', 'キャラクター・3Dセット・40言語吹き替えを再利用可能なグラフで固定']
+      ['Plot Party AIショートドラマスタジオ', '480pドラフトから4Kマスターまで、キャストを固定して20〜60話の9:16シリーズを制作'],
+      ['ショートドラマとは？（2026年ガイド）', '縦型ショートドラマのフォーマット、話数構成、配信先、制作費の基本'],
+      ['Plot Party AI動画キャンバス', '13種類の最先端動画モデルを1つのノードキャンバスで使い分け'],
+      ['9コマAI絵コンテ生成', '動画をレンダリングする前に、台本から一貫性のある9コマ絵コンテを作成'],
+      ['完成済み縦型ショートドラマのライセンス', 'プラットフォーム・チャンネル・ブランド向けの完成済み9:16シリーズを探す']
     ]),
     bannerEyebrow: 'Plot Party Studio & Canvas',
     bannerTitle: 'Plot PartyでマルチショットAI動画と9:16シリーズを制作',
@@ -327,10 +331,11 @@ export const UI: Record<PageLocale, UiStrings> = {
     languages: '다른 언어로 읽기',
     coreLinksTitle: 'Plot Party Studio 핵심 워크플로',
     coreLinks: coreLinks([
-      ['AI 스토리보드 생성기', '영상 렌더링 전에 대본을 일관된 9컷 스토리보드로 변환'],
-      ['AI Video Canvas', '13개 최신 영상 모델을 하나의 노드 캔버스에서 활용'],
-      ['AI 숏드라마 생성기', '480p 초안부터 4K 마스터까지 60~90화 9:16 시리즈 제작'],
-      ['노드 기반 AI 영상 편집기', '캐릭터, 3D 세트, 40개 언어 더빙을 재사용 가능한 그래프로 고정']
+      ['Plot Party AI 숏드라마 스튜디오', '캐스팅을 고정한 채 480p 초안부터 4K 마스터까지 20~60화 9:16 시리즈 제작'],
+      ['숏드라마란? (2026 가이드)', '세로형 숏드라마의 포맷, 회차 구성, 플랫폼, 제작비 기초'],
+      ['Plot Party AI 비디오 캔버스', '13개 최신 영상 모델을 하나의 노드 캔버스에서 활용'],
+      ['9컷 AI 스토리보드 생성기', '영상 렌더링 전에 대본을 일관된 9컷 스토리보드로 변환'],
+      ['완성된 세로형 숏드라마 라이선스', '플랫폼·채널·브랜드용 완성 9:16 시리즈 둘러보기']
     ]),
     bannerEyebrow: 'Plot Party Studio & Canvas',
     bannerTitle: 'Plot Party에서 멀티샷 AI 영상과 9:16 시리즈 제작',
@@ -387,10 +392,11 @@ export const UI: Record<PageLocale, UiStrings> = {
     languages: 'Leer en',
     coreLinksTitle: 'Flujos de trabajo clave de Plot Party Studio',
     coreLinks: coreLinks([
-      ['Generador de storyboards con IA', 'Convierte guiones en storyboards coherentes de 9 viñetas antes de renderizar video'],
-      ['AI Video Canvas', 'Combina 13 modelos de video de vanguardia en un solo lienzo de nodos'],
-      ['Generador de microdramas con IA', 'Produce series 9:16 de 60 a 90 episodios, de borradores en 480p a másteres en 4K'],
-      ['Editor de video con IA basado en nodos', 'Fija personajes, sets 3D y doblaje en 40 idiomas en grafos reutilizables']
+      ['Plot Party AI Microdrama Studio', 'Produce series 9:16 de 20 a 60 episodios, de borradores 480p a másteres 4K, con el reparto fijado'],
+      ['¿Qué es un microdrama? (Guía 2026)', 'Formatos, estructura de episodios, plataformas y economía de los dramas verticales'],
+      ['Plot Party AI Video Canvas', 'Combina 13 modelos de video de vanguardia en un solo lienzo de nodos'],
+      ['Generador de storyboards IA de 9 viñetas', 'Convierte guiones en storyboards coherentes de 9 viñetas antes de renderizar video'],
+      ['Licencia microdramas verticales terminados', 'Explora series 9:16 terminadas para plataformas, canales y marcas']
     ]),
     bannerEyebrow: 'Plot Party Studio & Canvas',
     bannerTitle: 'Crea videos con IA de varias tomas y series 9:16 en Plot Party',
