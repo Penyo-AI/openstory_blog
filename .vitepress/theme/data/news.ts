@@ -113,6 +113,72 @@ export const defaultNewsRelatedLinks: NewsLink[] = [
 
 export const newsIssues: NewsIssue[] = [
   {
+    "slug": "the-stockroom-microdrama-weekly-2026-w52",
+    "title": "The Stockroom",
+    "showHeadline": true,
+    "editorialTitle": "The Stockroom",
+    "description": "Grande closes a $200M short-drama acquisition without cash, Datasea outlines a potential content pool, and Inkitt’s CEO talks IPO ambitions.",
+    "datePublished": "2026-12-29T04:25:00+08:00",
+    "week": "Week of December 21–27, 2026",
+    "banner": "/blog/images/news/the-stockroom-banner-2026-w52.webp",
+    "bannerAlt": "The Stockroom — Plot Party Weekly, Dec 21–27, 2026. A person stands beside towering rows of illuminated shelves.",
+    "deck": "This week the industry paid in paper and promises: a $200 million studio acquisition closed without cash, Datasea outlined a potential pool of more than 3,000 videos it hasn’t secured rights to, and Inkitt’s founder said the name out loud: Disney.",
+    "summary": "A $200M acquisition paid in shares and notes, Datasea’s potential content pool, Inkitt’s IPO ambitions, and an NPR segment on microdramas.",
+    "signals": [
+      "A $200 million acquisition of an AI short-drama studio closed with no cash changing hands — all shares and convertible notes.",
+      "Datasea started applying for YouTube, TikTok, Facebook and X accounts. Its partner identified more than 3,000 videos and microdramas, but Datasea has not secured distribution rights.",
+      "Inkitt’s CEO told Semafor the roughly $400M startup fields regular buyout offers and wants to go public.",
+      "NPR’s 1A gave microdrama a general-audience hearing on Dec 23.",
+      "The week’s value moved as equity and catalog while cash mostly stayed in the drawer."
+    ],
+    "quickReads": [],
+    "stories": [
+      {
+        "date": "Dec 21, 2026",
+        "title": "Grande Group Closes $200M Qidian Media Culture Acquisition With Shares and Convertible Notes",
+        "body": "On December 21, Hong Kong–based Grande Group told the SEC it had completed its acquisition of Qidian Media Culture, taking full ownership of the company. Qidian produces, licenses and distributes AI-generated short-drama content for overseas markets, runs a content-creation and trading platform, and commercializes licensed children’s picture-book IP.",
+        "why": "The deal values the whole company, including its content library and production pipeline. The sellers received shares and convertible notes rather than cash.",
+        "source": "SEC / EDGAR",
+        "sourceTitle": "Grande Group Ltd — Form 6-K, Completion of Acquisition of Qidian Media Culture",
+        "href": "https://www.sec.gov/Archives/edgar/data/2027722/000121390026131338/0001213900-26-131338-index.htm",
+        "context": "The US$200 million consideration was settled entirely in paper: US$100 million in Class A ordinary shares (about 90.9 million shares at a US$1.10 reference price) and US$100 million in two interest-free convertible notes, one to each selling shareholder. No cash and no deposit changed hands."
+      },
+      {
+        "date": "Dec 24, 2026",
+        "title": "Datasea Applies for US Social Accounts and Identifies a Potential Pool of 3,000-Plus Videos",
+        "body": "Datasea (Nasdaq: DTSS) said its wholly owned US subsidiary, Datasea Acoustics, has started applying for accounts on YouTube, Facebook, TikTok and X to distribute AI video and microdrama content in the United States. Its US partner, Deepwater Asian Investment Consulting, has identified content tied to more than 240 creators and more than 3,000 completed digital videos and microdramas for phased evaluation and possible distribution.",
+        "why": "The move treats distribution access and a ready-made content pool as the opening position, and the stack of caveats shows how much of the AI-microdrama land grab still rests on optionality, with the licenses yet to be signed.",
+        "source": "PR Newswire",
+        "sourceTitle": "Datasea Accelerates U.S. AI Microdrama Commercialization as Potential Content Pool Expands to Over 240 Creators and More Than 3,000 Videos",
+        "href": "https://www.prnewswire.com/news-releases/datasea-accelerates-us-ai-microdrama-commercialization-as-potential-content-pool-expands-to-over-240-creators-and-more-than-3-000-videos-302974833.html",
+        "context": "Datasea noted the figures have not been independently verified by the company, that identifying the content does not grant ownership or distribution rights, and that it has made no minimum purchase or spending commitments."
+      },
+      {
+        "date": "Dec 23, 2026",
+        "title": "Inkitt CEO Tells Semafor the ~$400M Startup Fields Buyout Offers and Wants to Go Public",
+        "body": "In a Semafor interview, Inkitt founder and CEO Ali Albazaz said the company — valued at roughly $400 million and now running the action-focused microdrama app Ironblood — is regularly approached by would-be investors and buyers, and that he would like to take it public one day. Albazaz pointed to the format’s leaders as candidates to build the next Disney.",
+        "why": "A founder naming Disney and the public markets out loud marks a shift in US microdrama ambition, from proving the format works to building a durable, standalone company around it.",
+        "source": "Semafor",
+        "sourceTitle": "Microdramas pursue their Disney moment",
+        "href": "https://www.semafor.com/article/12/23/2026/microdramas-pursue-their-disney-moment",
+        "context": "The piece is a founder profile and reports no new transaction, funding round or filing."
+      },
+      {
+        "date": "Dec 23, 2026",
+        "title": "NPR’s 1A Airs a Feature on the Rise of Microdramas",
+        "body": "Public-radio program 1A ran a segment on the rise of microdramas and what the format says about the entertainment industry, giving the vertical-video business a general-audience hearing on NPR.",
+        "why": "A slot on a mainstream public-radio show puts microdrama in front of an audience well beyond the trade press, a marker of how far the format has carried into the cultural mainstream.",
+        "source": "NPR",
+        "sourceTitle": "What The Rise Of Microdramas Tells Us About The Entertainment Industry (1A)",
+        "href": "https://www.npr.org/2026/12/23/nx-s1-6088022/what-the-rise-of-microdramas-tells-us-about-the-entertainment-industry"
+      }
+    ],
+    "sources": "SEC / EDGAR · PR Newswire · Semafor · NPR",
+    "tags": [
+      "market-data"
+    ]
+  },
+  {
     "slug": "fencing-the-frontier-microdrama-weekly-2026-w50",
     "title": "Fencing the Frontier",
     "showHeadline": true,
