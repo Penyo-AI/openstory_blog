@@ -129,7 +129,7 @@ Casting uses Gemini 3 Pro Image by default, and you can switch to any image mode
 
 Before any video is generated, run the **Character IP check** on the card. It asks AI whether the character looks like a known IP character or celebrity and shows a similarity flag, for example *"94% similar · flagged in casting."*
 
-If a card is flagged, edit it instead of starting over. Open the card in [GPT Image 2.5](https://plotparty.ai/gpt-image/2.5) or Nano Banana 2 and change a few defining features (jawline, hairstyle, eyebrow shape, wardrobe colors) while keeping the rest of the design, then check it again. The IP check is a screening tool that catches lookalikes early; it does not replace a legal review for a commercial release.
+If a card is flagged, edit it instead of starting over. Open the card in [GPT Image 2.5](https://plotparty.ai/gpt-image/2.5) or Nano Banana 2 and change a few defining features (jawline, hairstyle, eyebrow shape, wardrobe colors) while keeping the rest of the design, then check it again. The IP check is a screening tool that catches lookalikes early; it does not replace a legal review for a commercial release. For studios that also want an independent visual audit across the open web before locking distribution deals, running final character sheets through an [AI reverse image search](https://lenso.ai/en) tool lets legal and production teams double-check faces, duplicate imagery, and potential copyright overlaps across public sources.
 
 ### Step 3: Attach the Approved Card Across Sets and Video Models
 
