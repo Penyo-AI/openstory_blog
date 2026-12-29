@@ -114,6 +114,18 @@ export const defaultNewsRelatedLinks: NewsLink[] = [
 export const newsIssues: NewsIssue[] = [
   {
     "slug": "the-stockroom-microdrama-weekly-2026-w52",
+    productionKit: {
+      badge: 'Production Kit of the Week',
+      title: '60s Branded Vertical Microdrama Storyboard Template',
+      description: 'Turn a brand pitch into a playable 9:16 vertical pilot in Plot Party Studio.',
+      bullets: [
+        '60-second 9:16 beat sheet (3s hook -> reveal -> cliffhanger)',
+        '2 consistent Character Casting prompts + 6 storyboard shot prompts',
+        'Swap placeholders and generate directly in Drama Studio'
+      ],
+      ctaText: 'Open Template in Studio ->',
+      templateSlug: 'branded-60s-microdrama'
+    },
     "title": "The Stockroom",
     "showHeadline": true,
     "editorialTitle": "The Stockroom",
@@ -1912,8 +1924,13 @@ export function adjacentNewsIssues(slug: string): { older?: NewsIssue; newer?: N
 export function productionKitHref(issue: NewsIssue): string | undefined {
   const kit = issue.productionKit
   if (!kit) return undefined
-  const params = new URLSearchParams({ tab: 'studio', template: kit.templateSlug })
-  return `/home?${params}`
+  const params = new URLSearchParams({
+    template: kit.templateSlug,
+    utm_source: 'news_page',
+    utm_medium: 'web',
+    utm_campaign: issue.slug
+  })
+  return `/studio?${params}`
 }
 
 /** "The 30-Second Scroll" items. Newer issues may only fill `signals`. */
