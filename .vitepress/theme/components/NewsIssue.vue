@@ -5,7 +5,7 @@ import MarketingFooter from './MarketingFooter.vue'
 import NewsProductionKit from './NewsProductionKit.vue'
 import NewsSubscribe from './NewsSubscribe.vue'
 import LanguageSwitcher from './LanguageSwitcher.vue'
-import { adjacentNewsIssues, defaultNewsRelatedLinks, findNewsIssue, newsIssues, newsTopics, productionKitHref, scrollItems } from '../data/news'
+import { adjacentNewsIssues, defaultNewsRelatedLinks, findNewsIssue, newsIssues, newsTopics, scrollItems } from '../data/news'
 import { localizeNewsIssue, localizeSiteHref, newsIndexPath, newsIssuePath } from '../data/i18n'
 import { data as translations } from '../data/i18n.data'
 import { usePageLocale } from '../composables/locale'
@@ -35,12 +35,15 @@ const adjacent = computed(() => {
 })
 const issueHref = (slug: string) => newsIssuePath(slug, locale.value)
 const scroll = computed(() => scrollItems(issue.value))
-const kitHref = computed(() => productionKitHref(issue.value))
-// The Production Kit card replaces the generic "Plot Party Studio" (/home) link.
+// Written in news.ts, or loaded in the browser by public/news-production-kit.js (English only).
+const kit = computed(() => issue.value.productionKit || undefined)
+const loadsKit = computed(() => locale.value === 'en' && issue.value.productionKit === undefined)
+// The Production Kit card replaces the generic "Plot Party Studio" (/home) link; the script
+// hides that link when it loads a card.
 const relatedLinks = computed(() => {
   const english = findNewsIssue(issue.value.slug)
   const links = english?.relatedLinks?.length ? english.relatedLinks : defaultNewsRelatedLinks
-  const filtered = kitHref.value ? links.filter(link => !link.url.endsWith('plotparty.ai/home')) : links
+  const filtered = kit.value ? links.filter(link => !link.url.endsWith('plotparty.ai/home')) : links
   return filtered.map(link => ({ ...link, url: localizeSiteHref(link.url, locale.value) }))
 })
 // Pre-SEO issues share one title; the banner already shows it, so the H1 stays
@@ -120,7 +123,7 @@ const hasSeoTitle = computed(() => issue.value.title !== issue.value.editorialTi
       </section>
 
       <aside class="news-aside">
-        <NewsProductionKit v-if="issue.productionKit && kitHref" :kit="issue.productionKit" :href="kitHref" :issue-slug="issue.slug" />
+        <NewsProductionKit v-if="kit || loadsKit" :kit="kit" :issue-slug="issue.slug" />
         <section class="news-sources" :aria-label="t.sources">
           <h2>{{ t.sources }}</h2>
           <p>{{ issue.sources }}</p>

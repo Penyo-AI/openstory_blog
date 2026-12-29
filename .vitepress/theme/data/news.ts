@@ -16,9 +16,12 @@
 // - description: meta description (140–160 chars).
 // - tags: keys of `newsTopics`; each gets a /page/news/topic/<tag> archive.
 // - relatedLinks: internal /blog/* posts or product pages. Defaults apply when empty.
-// - productionKit: optional "Production Kit of the Week" card above Sources. Its
-//   CTA opens /studio?template=<templateSlug> (the slug must exist in the main
-//   site's template registry, openstory_frontend_v2 src/lib/studio-templates.ts).
+// - productionKit: the "Production Kit of the Week" card above Sources. Leave it
+//   out: the backend writes a kit for each new issue within minutes of the deploy
+//   (openstory_backend app_v2/utils/production_kit.py) and the page loads it in the
+//   browser; until then, and for old issues, it shows the default kit.
+//   Set it to write the card by hand (templateSlug must exist in the backend's
+//   studio_templates), or to `false` for no card at all.
 //   The newsletter email (admin → Blog Subscriptions) gets the same CTA.
 
 export interface NewsSource {
@@ -73,7 +76,7 @@ export interface NewsIssue {
   sources: string
   tags: string[]
   relatedLinks?: NewsLink[]
-  productionKit?: NewsProductionKit
+  productionKit?: NewsProductionKit | false
 }
 
 export interface NewsTopic {
@@ -1918,17 +1921,14 @@ export function adjacentNewsIssues(slug: string): { older?: NewsIssue; newer?: N
 }
 
 /** Production Kit CTA on the issue page: the main site's Studio deep link with the template.
- * No utm_* on this internal link (SEO 12/17 S4: they cut GA4 attribution and added a 307
- * hop via /studio); the click is reported as the `news_cta_click` event instead. The
- * newsletter email builds its own link with utm_source=newsletter. */
-export function productionKitHref(issue: NewsIssue): string | undefined {
-  const kit = issue.productionKit
-  if (!kit) return undefined
+ * The click is also reported as the `news_cta_click` event. The newsletter email builds its
+ * own link with utm_source=newsletter. */
+export function productionKitHref(issueSlug: string, kit: NewsProductionKit): string {
   const params = new URLSearchParams({
     template: kit.templateSlug,
     utm_source: 'news_page',
     utm_medium: 'web',
-    utm_campaign: issue.slug
+    utm_campaign: issueSlug
   })
   return `/studio?${params}`
 }

@@ -222,6 +222,8 @@ export function applyNewsPageData(pageData: PageData): boolean {
       subject: issue.editorialTitle || issue.title,
       productionKit: issue.productionKit ?? null
     }).replace(/</g, '\\u003c')])
+    // Loads the Production Kit card and handles its button; see NewsProductionKit.vue.
+    head.push(['script', { src: '/blog/news-production-kit.js', defer: '' }])
   }
   // Email signup on every News page (index, topics, issues); see NewsSubscribe.vue.
   head.push(['script', { src: '/blog/news-subscribe.js', defer: '' }])
