@@ -42,7 +42,7 @@ Tracking upcoming releases? Plot Party maintains transparent, unannounced releas
 
 ## 2. The 8 Unedited Short-Drama Stress Tests (Real First-Take Results)
 
-Commercial vertical dramas fail in predictable places: crowded backgrounds, water/rain physics, fast melee choreography, facial identity during kisses, and VFX transformations. Plot Party's public [**Video Model Compare**](https://plotparty.ai/video-model-compare) suite tests `Seedance 2.6`, `Kling 4.0`, `MiniMax H3`, `HappyWan Prime`, and `Meta Muse Video 2` side by side on **8 reproducible dramatic prompts**:
+Commercial vertical dramas fail in predictable places: crowded backgrounds, water/rain physics, fast melee choreography, facial identity during kisses, and VFX transformations. Plot Party's public [**Video Model Compare**](https://plotparty.ai/video-model-compare) suite tests `Seedance 2.6`, `Kling 4.0`, `MiniMax H3`, `HappyWan Prime`, and `Meta Muse Video 2` side by side on **8 reproducible dramatic prompts**. Six of the eight tests show all five models; Boathouse Kiss in the Rain and Villain Energy Awakening currently show four, without Seedance 2.6.
 
 | **#** | **Stress-Test Scenario** | **Primary Production Challenge** | **Direct Unedited Benchmark Page** |
 | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Studios that combine multiple frontier video models (`Seedance 2.6`, `Kling 4.5`
 
 ### Where can I watch real unedited AI video model comparisons before subscribing?
 
-Plot Party publishes **8 unedited first-take short-drama stress tests**—covering rain kisses, stadium crowds, action duels, water rescues, and VFX—at [**plotparty.ai/video-model-compare**](https://plotparty.ai/video-model-compare) with identical prompts and character references across 5 leading models.
+Plot Party publishes **8 unedited first-take short-drama stress tests**—covering rain kisses, stadium crowds, action duels, water rescues, and VFX—at [**plotparty.ai/video-model-compare**](https://plotparty.ai/video-model-compare) with identical prompts and character references across up to 5 leading models.
 
 ### How much does it cost to license a finished AI vertical microdrama instead of producing one?
 
