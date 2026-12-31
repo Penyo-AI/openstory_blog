@@ -22,10 +22,21 @@ const isQuestion = (text: string) => /[?？]$/.test(text) && !/^ready to /i.test
 
 const clean = (text: string) => text.replace(/\u200b/g, '').replace(/\s+/g, ' ').trim()
 
+// VitePress text tokens keep entities as written ("-&gt;"). One pass, so "&amp;gt;" becomes "&gt;", not ">".
+const NAMED_ENTITIES: Record<string, string> = { gt: '>', lt: '<', quot: '"', nbsp: ' ', amp: '&' }
+const decodeEntities = (text: string) =>
+  text.replace(/&(?:#x([\da-f]{1,6})|#(\d{1,7})|(gt|lt|quot|nbsp|amp));/gi, (entity, hex, dec, name) => {
+    if (name) return NAMED_ENTITIES[name.toLowerCase()]
+    const code = hex ? parseInt(hex, 16) : Number(dec)
+    return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : entity
+  })
+
 function inlineText(token?: MdToken): string {
   return clean((token?.children || []).map((child) => {
     if (child.type === 'softbreak' || child.type === 'hardbreak') return ' '
-    return child.type === 'html_inline' || child.type === 'image' ? '' : child.content
+    if (child.type === 'html_inline' || child.type === 'image') return ''
+    // Inline code shows entities literally on the page.
+    return child.type === 'code_inline' ? child.content : decodeEntities(child.content)
   }).join(''))
 }
 
