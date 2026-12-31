@@ -61,7 +61,9 @@ function bodyFaq(tokens: MdToken[]): FaqItem[] {
 
 /** Frontmatter `faq` counts only where the post renders it with <BlogFaq />. */
 export function visibleFaq(tokens: MdToken[], frontmatterFaq: unknown): FaqItem[] {
-  const rendersFrontmatter = tokens.some((token) => token.type === 'html_block' && /<BlogFaq\b/.test(token.content))
+  // VitePress parses a component on its own line as a top-level html_inline token, not html_block.
+  const rendersFrontmatter = tokens.some((token) =>
+    (token.type === 'html_block' || token.type === 'html_inline') && /<BlogFaq\b/.test(token.content))
   return [
     ...(rendersFrontmatter && Array.isArray(frontmatterFaq) ? frontmatterFaq as FaqItem[] : []),
     ...bodyFaq(tokens)
