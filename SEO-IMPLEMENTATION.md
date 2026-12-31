@@ -13,6 +13,8 @@ The Section 4 recommendations have been adapted to VitePress and the existing No
 - Add the script beat sheet, an explicitly hypothetical unit-economics table, a ten-point Pika comparison checklist, reference-workflow links and trope-template links.
 - Add four model-focused guides dated 2026-10-26, expanded on 2026-11-04 into full production guides with specification tables, worked prompts and finishing workflows. Preserve their original URLs and publication dates.
 - Give each of those four guides five visible FAQs and matching FAQPage JSON-LD generated from the same frontmatter. Render answers into the static HTML through `BlogFaq`, including in MPA builds without hydration.
+- Generate FAQPage JSON-LD on every post (all languages) from the questions visible on the page: `<BlogFaq />`, or `###` headings ending in a question mark under a FAQ `##` heading (`.vitepress/blog-faq.ts`). Frontmatter `faq` that the post does not render is ignored.
+- Add one `WorkflowCta` card after the second H2 section of every post; slugs containing `dubbing` link the dubbing tool, all others the short drama generator.
 - Synchronize article and listing titles, descriptions, Sophia Xing bylines, SX initials and reading times. Include revision dates in BlogPosting metadata.
 - Remove the broken YouTube iframe. Preserve the original video as a normal link and keep the full written tutorial accessible.
 

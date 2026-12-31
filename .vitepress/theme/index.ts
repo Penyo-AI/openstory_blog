@@ -11,6 +11,7 @@ import BlogPostFooter from './components/BlogPostFooter.vue'
 import PlotPartyCta from './components/PlotPartyCta.vue'
 import BlogTrackingConsent from './components/BlogTrackingConsent.vue'
 import StudioCanvasBanner from './components/StudioCanvasBanner.vue'
+import WorkflowCta from './components/WorkflowCta.vue'
 import './custom.css'
 
 const theme: Theme = {
@@ -34,6 +35,8 @@ const theme: Theme = {
     app.component('BlogFaq', BlogFaq)
     // Injected before each post's first H2 by the markdown-it rule in config.mts
     app.component('StudioCanvasBanner', StudioCanvasBanner)
+    // Injected after each post's second H2 section by the markdown-it rule in config.mts
+    app.component('WorkflowCta', WorkflowCta)
   }
 }
 

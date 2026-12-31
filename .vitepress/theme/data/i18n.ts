@@ -37,6 +37,7 @@ const MAIN_SITE_LOCALIZED_PATHS = new Set([
   '/tools/ai-anime-microdrama-generator',
   '/tools/move-manga-panel',
   '/tools/ai-subtitles-and-dubbing',
+  '/tools/ai-short-drama-generator',
   '/tools/novel-to-video-ai',
   '/tools/consistent-character-video',
   '/tools/ai-storyboard-generator',
@@ -149,6 +150,8 @@ export interface UiStrings {
   bannerStudio: string
   bannerCanvas: string
   bannerExplore: string
+  workflowCtaText: string
+  workflowCtaButton: string
   modelsTitle: string
   newsTagline: string
   newsIndexTitle: string
@@ -223,6 +226,8 @@ export const UI: Record<PageLocale, UiStrings> = {
     bannerStudio: 'Open Drama Studio',
     bannerCanvas: 'Open Free Canvas',
     bannerExplore: 'Explore AI Video Canvas ->',
+    workflowCtaText: 'Turn this workflow into a 9:16 short drama across 13 models',
+    workflowCtaButton: 'Start Free',
     modelsTitle: 'Run Top AI Video & Image Models in Plot Party Studio',
     newsTagline: 'Weekly microdrama market brief',
     newsIndexTitle: 'AI Short Drama News, Microdrama Trends, and Creator Platform Signals',
@@ -284,6 +289,8 @@ export const UI: Record<PageLocale, UiStrings> = {
     bannerStudio: 'Drama Studioを開く',
     bannerCanvas: '無料でCanvasを開く',
     bannerExplore: 'AI Video Canvasを見る ->',
+    workflowCtaText: 'このワークフローを、13種類のモデルで9:16ショートドラマに',
+    workflowCtaButton: '無料で始める',
     modelsTitle: 'Plot Party Studioで使える主要なAI動画・画像モデル',
     newsTagline: '週刊ショートドラマ市場ブリーフ',
     newsIndexTitle: 'AIショートドラマ・ニュース、マイクロドラマの動向とプラットフォームの最新シグナル',
@@ -345,6 +352,8 @@ export const UI: Record<PageLocale, UiStrings> = {
     bannerStudio: 'Drama Studio 열기',
     bannerCanvas: '무료 Canvas 열기',
     bannerExplore: 'AI Video Canvas 둘러보기 ->',
+    workflowCtaText: '이 워크플로를 13개 모델로 9:16 숏드라마로 만들어 보세요',
+    workflowCtaButton: '무료로 시작하기',
     modelsTitle: 'Plot Party Studio에서 쓸 수 있는 주요 AI 영상·이미지 모델',
     newsTagline: '주간 숏드라마 시장 브리프',
     newsIndexTitle: 'AI 숏드라마 뉴스, 마이크로드라마 트렌드와 크리에이터 플랫폼 동향',
@@ -406,6 +415,8 @@ export const UI: Record<PageLocale, UiStrings> = {
     bannerStudio: 'Abrir Drama Studio',
     bannerCanvas: 'Abrir Canvas gratis',
     bannerExplore: 'Explorar AI Video Canvas ->',
+    workflowCtaText: 'Convierte este flujo de trabajo en un drama corto 9:16 con 13 modelos',
+    workflowCtaButton: 'Empieza gratis',
     modelsTitle: 'Los principales modelos de video e imagen con IA en Plot Party Studio',
     newsTagline: 'Resumen semanal del mercado de microdramas',
     newsIndexTitle: 'Noticias de microdramas con IA, tendencias y señales de las plataformas de creadores',

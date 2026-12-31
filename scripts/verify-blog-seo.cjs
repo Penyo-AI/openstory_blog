@@ -19,7 +19,46 @@ const rewrittenSlugs = [
   'grok-imagine-vs-midjourney-vs-nano-banana-2-storyboards'
 ];
 const plainText = html => decodeHTML(html.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+// Keep in sync with FAQ_HEADING / isQuestion in .vitepress/blog-faq.ts.
+const FAQ_HEADING = /^(?:faqs?|frequently asked questions|よくある質問|자주 묻는 질문|preguntas frecuentes)\s*(?:[（(]faqs?[)）])?$/i;
+const isQuestion = text => /[?？]$/.test(text) && !/^ready to /i.test(text);
+// Tags become spaces in plainText, so compare without whitespace.
+const compact = text => text.replace(/[\s\u200b]+/g, '');
+/** Questions and answers a reader sees in the built article: <BlogFaq /> or `###` under a FAQ `##`. */
+function visibleFaq(html) {
+  const article = (html.match(/<article\b[\s\S]*?<\/article>/)?.[0] || '').replace(/<a class="header-anchor"[\s\S]*?<\/a>/g, '');
+  const component = /<section aria-labelledby="faq-question-\d+"><h3 id="faq-question-\d+">([\s\S]*?)<\/h3><p>([\s\S]*?)<\/p><\/section>/g;
+  const body = article.replace(component, '').split(/(?=<h2\b)/)
+    .filter(part => FAQ_HEADING.test(plainText(part.match(/^<h2\b[^>]*>([\s\S]*?)<\/h2>/)?.[1] || '')))
+    .flatMap(part => [...part.matchAll(/<h3\b[^>]*>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h[1-3]\b|<aside\b|<section\b|<\/article>|$)/g)])
+    .filter(([, question, answer]) => isQuestion(plainText(question)) && plainText(answer));
+  return [...article.matchAll(component), ...body]
+    .map(([, question, answer]) => ({ question: plainText(question), answer: plainText(answer) }));
+}
+function checkFaqAndCard(page, slug, locale) {
+  const html = fs.readFileSync(path.join(dist, page), 'utf8');
+  const faqs = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map(m => JSON.parse(m[1])).flatMap(schema => schema['@graph'] || [schema]).filter(node => node['@type'] === 'FAQPage');
+  const visible = visibleFaq(html);
+  assert.equal(faqs.length, visible.length ? 1 : 0, `${page}: one FAQPage when questions are visible, none otherwise`);
+  assert.deepEqual((faqs[0]?.mainEntity || []).map(item => [compact(item.name), compact(item.acceptedAnswer.text)]),
+    visible.map(item => [compact(item.question), compact(item.answer)]), `${page}: FAQPage matches the visible questions`);
+  const cards = html.match(/<aside class="workflow-cta"[\s\S]*?<\/aside>/g) || [];
+  assert.equal(cards.length, 1, `${page}: one workflow card`);
+  const tool = /(?:^|-)dubbing(?:-|$)/.test(slug) ? 'ai-subtitles-and-dubbing' : 'ai-short-drama-generator';
+  assert(cards[0].includes(`href="https://plotparty.ai${locale ? `/${locale}` : ''}/tools/${tool}"`), `${page}: workflow card link`);
+  assert(!cards[0].includes('nofollow'), `${page}: workflow card link is followed`);
+}
 async function main() {
+  for (const slug of slugs) checkFaqAndCard(`${slug}.html`, slug);
+  for (const locale of ['ja', 'ko', 'es']) {
+    const dir = path.join('i18n', locale, 'posts');
+    if (!fs.existsSync(dir)) continue;
+    for (const file of fs.readdirSync(dir).filter(f => f.endsWith('.md'))) {
+      const slug = file.slice(0, -3);
+      checkFaqAndCard(path.join('i18n', locale, 'posts', `${slug}.html`), slug, locale);
+    }
+  }
   const hub = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
   for (const slug of slugs) assert(hub.includes(`href="/blog/${slug}"`), `Hub includes ${slug}`);
   const coverBySlug = new Map([...hub.matchAll(/<a class="blog-card__image-link" href="\/blog\/([^"/]+)"[^>]*><img src="([^"]+)"/g)]

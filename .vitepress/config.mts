@@ -3,6 +3,7 @@ import path from 'node:path'
 import { transformWithEsbuild } from 'vite'
 import { defineConfig } from 'vitepress'
 import type { HeadConfig } from 'vitepress'
+import { visibleFaq, type FaqItem } from './blog-faq'
 import { applyNewsPageData, writeNewsFeeds } from './news-seo'
 import { blogIndexLocales, blogPostLocales, i18nContent, i18nManifest } from './i18n-content'
 import { findNewsIssue } from './theme/data/news'
@@ -89,6 +90,20 @@ export default defineConfig({
         const banner = new state.Token('html_block', '', 0)
         banner.content = '<StudioCanvasBanner />\n'
         state.tokens.splice(index, 0, banner)
+      })
+      // SEO 12/31 §3.4: one conversion card after the second H2 section (end of the body when there is no third H2).
+      md.core.ruler.push('workflow-cta', (state) => {
+        if (state.env.frontmatter?.layout !== 'blog-post') return
+        const sections = state.tokens.flatMap((token, index) =>
+          token.type === 'heading_open' && token.tag === 'h2' && token.level === 0 ? [index] : [])
+        const card = new state.Token('html_block', '', 0)
+        card.content = '<WorkflowCta />\n'
+        state.tokens.splice(sections[2] ?? state.tokens.length, 0, card)
+      })
+      // SEO 12/31 §3.4: questions visible on the page, read by transformPageData for FAQPage.
+      md.core.ruler.push('visible-faq', (state) => {
+        const fm = state.env.frontmatter
+        if (fm?.layout === 'blog-post') fm.visibleFaq = visibleFaq(state.tokens, fm.faq)
       })
     }
   },
@@ -184,6 +199,7 @@ export default defineConfig({
       ))) {
         throw new Error(`Invalid FAQ content in ${pageData.relativePath}`)
       }
+      const pageFaq: FaqItem[] = fm.visibleFaq || []
       const schema = {
         '@context': 'https://schema.org',
         '@graph': [
@@ -211,10 +227,10 @@ export default defineConfig({
             { '@type': 'ListItem', position: 1, name: 'Blog', item: `${siteUrl}/blog` },
             { '@type': 'ListItem', position: 2, name: title, item: url }
           ] },
-          ...(faq?.length ? [{
+          ...(pageFaq.length ? [{
             '@type': 'FAQPage',
             '@id': `${url}#faq`,
-            mainEntity: faq.map(item => ({
+            mainEntity: pageFaq.map(item => ({
               '@type': 'Question',
               name: item.question,
               acceptedAnswer: { '@type': 'Answer', text: item.answer }
