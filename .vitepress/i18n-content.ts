@@ -45,10 +45,18 @@ function readBlog(locale: I18nLocale): BlogTranslation[] {
     const slug = file.replace(/\.md$/, '')
     const where = path.relative(root, path.join(dir, file))
     if (!SLUG.test(slug)) throw new Error(`${where}: slug must be kebab-case`)
-    if (!fs.existsSync(path.join(POSTS_DIR, `${slug}.md`))) {
+    const { data, body } = frontmatterOf(path.join(dir, file))
+    // `native: true`: written for this language, with no English original (I18N.md).
+    const native = data.native === true
+    const hasEnglish = fs.existsSync(path.join(POSTS_DIR, `${slug}.md`))
+    if (!native && !hasEnglish) {
       throw new Error(`${where}: no English post posts/${slug}.md (translations reuse the English slug)`)
     }
-    const { data, body } = frontmatterOf(path.join(dir, file))
+    if (native && hasEnglish) throw new Error(`${where}: posts/${slug}.md exists, remove "native: true"`)
+    const coverImage = text(data.coverImage)
+    const author = text(data.author)
+    const tags = Array.isArray(data.tags) ? data.tags.map(text).filter(Boolean) : []
+    if (native && (!coverImage || !author || !tags.length)) throw new Error(`${where}: native posts need coverImage, author and tags`)
     if (data.layout !== 'blog-post') throw new Error(`${where}: layout must be "blog-post"`)
     if (data.locale !== undefined && data.locale !== locale) throw new Error(`${where}: locale must be "${locale}" or omitted`)
     const description = text(data.metaDescription) || text(data.description)
@@ -64,7 +72,8 @@ function readBlog(locale: I18nLocale): BlogTranslation[] {
     const readingTime = Number(data.readingTime) > 0 ? Number(data.readingTime) : undefined
     return {
       slug, locale, title: required.title, seoTitle: required.seoTitle, description,
-      excerpt: required.excerpt, date, ...(lastUpdated ? { lastUpdated } : {}), ...(readingTime ? { readingTime } : {})
+      excerpt: required.excerpt, date, ...(lastUpdated ? { lastUpdated } : {}), ...(readingTime ? { readingTime } : {}),
+      ...(native ? { native: { coverImage, author, tags } } : {})
     }
   })
 }
@@ -138,9 +147,10 @@ export function i18nContent(): I18nContent {
   return (cached ??= loadI18nContent())
 }
 
-/** Languages a blog post exists in, English first. */
+/** Languages a blog post exists in, English first (native posts have no English page). */
 export function blogPostLocales(slug: string, content = i18nContent()): PageLocale[] {
-  return ['en', ...I18N_LOCALES.filter((locale) => content.blog.some((t) => t.slug === slug && t.locale === locale))]
+  const locales = I18N_LOCALES.filter((locale) => content.blog.some((t) => t.slug === slug && t.locale === locale))
+  return content.blog.some((t) => t.slug === slug && t.native) ? locales : ['en', ...locales]
 }
 
 export function newsIssueLocales(slug: string, content = i18nContent()): PageLocale[] {

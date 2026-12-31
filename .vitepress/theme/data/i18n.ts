@@ -89,6 +89,8 @@ export interface BlogTranslation {
   date: string
   lastUpdated?: string
   readingTime?: number
+  /** Set on posts written for one language, without an English original. */
+  native?: { coverImage: string; author: string; tags: string[] }
 }
 
 export function localizeNewsIssue(issue: NewsIssue, t: NewsTranslation): NewsIssue {

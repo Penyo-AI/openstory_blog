@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useData, useRoute } from 'vitepress'
-import { blogPosts } from '../data/posts'
+import { postsForLocale } from '../data/native-posts'
 import { blogIndexPath, DATE_LOCALES } from '../data/i18n'
 import { usePageLocale } from '../composables/locale'
 import LanguageSwitcher from './LanguageSwitcher.vue'
@@ -12,7 +12,7 @@ const { locale, t } = usePageLocale()
 
 // config.mts sets postSlug (also on translated posts, whose route is /blog/i18n/<locale>/posts/<slug>).
 const slug = computed(() => frontmatter.value.postSlug || route.path.replace(/^.*\/blog\//, '').replace(/\.html$/, '').replace(/\/$/, ''))
-const post = computed(() => blogPosts.find((item) => item.slug === slug.value))
+const post = computed(() => postsForLocale(locale.value).find((item) => item.slug === slug.value))
 const isPostPage = computed(() => Boolean(post.value))
 const isTranslation = computed(() => locale.value !== 'en')
 const readingTime = computed(() => Number(frontmatter.value.readingTime) || post.value?.readingTime || 1)

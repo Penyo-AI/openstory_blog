@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import { BLOG_CATEGORIES, getPostCategories, type BlogCategoryKey } from '../data/blog-categories'
 import { blogPosts, type BlogPostItem } from '../data/posts'
+import { postsForLocale } from '../data/native-posts'
 import { appUrl } from '../data/site'
 import { blogPostPath } from '../data/i18n'
 import { data as translations } from '../data/i18n.data'
@@ -13,7 +14,7 @@ const { locale, t } = usePageLocale()
 const isTranslation = computed(() => locale.value !== 'en')
 
 /** /<locale>/blog lists only that language's translations, newest English post first. */
-const translatedPosts = computed(() => blogPosts.flatMap((post): Array<{ post: BlogPostItem; href: string }> => {
+const translatedPosts = computed(() => postsForLocale(locale.value).flatMap((post): Array<{ post: BlogPostItem; href: string }> => {
   const tr = translations.blog.find((entry) => entry.slug === post.slug && entry.locale === locale.value)
   return tr ? [{
     post: { ...post, title: tr.title, description: tr.excerpt, publishedAt: tr.date, readingTime: tr.readingTime || post.readingTime },

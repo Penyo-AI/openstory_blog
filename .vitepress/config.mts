@@ -59,7 +59,7 @@ export function alternateLinks(locales: PageLocale[], pathFor: (locale: PageLoca
   if (locales.length < 2) return []
   return [
     ...locales.map((locale): HeadConfig => ['link', { rel: 'alternate', hrefLang: locale, href: `${siteUrl}${pathFor(locale)}` }]),
-    ['link', { rel: 'alternate', hrefLang: 'x-default', href: `${siteUrl}${pathFor('en')}` }]
+    ...(locales.includes('en') ? [['link', { rel: 'alternate', hrefLang: 'x-default', href: `${siteUrl}${pathFor('en')}` }] as HeadConfig] : [])
   ]
 }
 
@@ -195,7 +195,7 @@ export default defineConfig({
             author: { '@type': 'Person', name: fm.author || 'Plot Party' },
             publisher: { '@type': 'Organization', name: 'Plot Party', url: siteUrl },
             ...(image ? { image: [image] } : {}),
-            ...(postSlug ? { translationOfWork: { '@id': `${siteUrl}/blog/${postSlug}` } } : {})
+            ...(postSlug && fm.native !== true ? { translationOfWork: { '@id': `${siteUrl}/blog/${postSlug}` } } : {})
           } : { '@type': 'BlogPosting', headline: title, description, url,
             mainEntityOfPage: { '@type': 'WebPage', '@id': url },
             datePublished: new Date(fm.date).toISOString(),

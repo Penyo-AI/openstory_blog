@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useData, useRoute, withBase } from 'vitepress'
-import { blogPosts, type BlogPostItem } from '../data/posts'
+import type { BlogPostItem } from '../data/posts'
+import { postsForLocale } from '../data/native-posts'
 import { appUrl, SUBSCRIBE_URL } from '../data/site'
 import { blogPostPath, localizeSiteHref } from '../data/i18n'
 import { data as translations } from '../data/i18n.data'
@@ -12,7 +13,7 @@ const { frontmatter } = useData()
 const route = useRoute()
 const { locale, t } = usePageLocale()
 const slug = computed(() => frontmatter.value.postSlug || route.path.replace(/^.*\/blog\//, '').replace(/\.html$/, '').replace(/\/$/, ''))
-const post = computed(() => blogPosts.find((item) => item.slug === slug.value))
+const post = computed(() => postsForLocale(locale.value).find((item) => item.slug === slug.value))
 const isPostPage = computed(() => Boolean(post.value))
 
 type RelatedPost = { post: BlogPostItem; href: string; locale: typeof locale.value }
@@ -22,7 +23,7 @@ const relatedPosts = computed<RelatedPost[]>(() => {
   if (!post.value) return []
   const current = post.value
   const score = (item: BlogPostItem) => item.tags.filter((tag) => current.tags.includes(tag)).length
-  const ranked = blogPosts
+  const ranked = postsForLocale(locale.value)
     .filter((item) => item.slug !== current.slug)
     .map((item) => ({ item, score: score(item) }))
     .sort((a, b) => b.score - a.score)
