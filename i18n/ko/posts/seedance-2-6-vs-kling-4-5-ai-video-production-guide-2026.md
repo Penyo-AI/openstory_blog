@@ -9,8 +9,8 @@ native: true
 titleTemplate: false
 outline: "deep"
 category: "guides"
-metaDescription: "2026년 무료 AI 영상 제작 사이트 비교: 시댄스 2.6(4K·50장 레퍼런스)과 클링 4.5(480p 초안·45초 1080p)를 Plot Party에서 한 번에 테스트하고 9:16 AI 숏드라마를 제작하세요."
-excerpt: "2026년 무료 AI 영상 제작 사이트 비교: 시댄스 2.6(4K·50장 레퍼런스)과 클링 4.5(480p 초안·45초 1080p)를 Plot Party에서 한 번에 테스트하고 9:16 AI 숏드라마를 제작하세요."
+metaDescription: "2026년 무료 AI 영상 제작 사이트 비교: 시댄스 2.6(4K·50개 레퍼런스)과 클링 4.5(480p 초안·45초 1080p)를 Plot Party에서 한 번에 테스트하고 9:16 AI 숏드라마를 제작하세요."
+excerpt: "2026년 무료 AI 영상 제작 사이트 비교: 시댄스 2.6(4K·50개 레퍼런스)과 클링 4.5(480p 초안·45초 1080p)를 Plot Party에서 한 번에 테스트하고 9:16 AI 숏드라마를 제작하세요."
 author: "Sophia Xing"
 tags: ["Guides"]
 keywords: "시댄스, 클링 ai, ai 영상 제작, 무료 ai 영상 제작 사이트, ai 숏드라마 제작, ai 웹툰"
